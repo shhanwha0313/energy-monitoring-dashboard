@@ -1,59 +1,59 @@
 ﻿{
-  "generated_at": "2026.11.28 21:32:58",
+  "generated_at": "2026.11.29 02:33:31",
   "base_date": "2026.11.29",
-  "total_articles": 1746,
-  "today_articles": 20,
+  "total_articles": 1755,
+  "today_articles": 29,
   "archive_articles": 1726,
   "important_articles": 0,
-  "normal_articles": 16,
-  "reference_articles": 4,
+  "normal_articles": 24,
+  "reference_articles": 5,
   "top_keywords": [
-    "AI데이터센터",
     "ESS",
     "가스발전",
-    "송전망",
-    "1.2GW"
+    "석유화학",
+    "12차 전기본",
+    "AI데이터센터"
   ],
   "priority_counts": {
-    "보통": 16,
-    "참고": 4
+    "보통": 24,
+    "참고": 5
   },
   "category_counts": {
-    "산업·고객": 2,
-    "정책·제도": 3,
-    "AI·데이터센터": 3,
-    "계통·인프라": 3,
-    "LNG·에너지안보": 4,
+    "산업·고객": 6,
+    "계통·인프라": 4,
+    "정책·제도": 4,
+    "LNG·에너지안보": 6,
+    "AI·데이터센터": 4,
     "전력시장": 4,
     "탄소·ESG": 1
   },
   "key_issues": [
     {
-      "id": "N20261129-2186",
+      "id": "N20261129-2192",
       "issue_order": 1,
-      "title": "공급과잉 뚫을까…에쓰오일, 9조원 '샤힌 프로젝트' 본격화",
-      "summary": "중국발 공급과잉으로 국내 석유화학업계가 생산시설 감축에 나서는 가운데 에쓰오일은 9조원대 샤힌 프로젝트를 완공하고 내년부터 생산에 들어간다는 내용이다.",
-      "implication": "석화업계 구조조정과 증설이 엇갈리는 업황으로, 여수 고객사의 증기·전력 수요 점검에 참고할 수 있다.",
+      "title": "현대엔지니어링, 발전사업 2조2840억원 잇단 수주…용인·호남 건설",
+      "summary": "현대엔지니어링이 여수국가산업단지 옛 호남화력발전소 터에 500MW 규모 LNG 복합발전소를 짓는 공사를 수주했다는 내용이다.",
+      "implication": "여수산단 내 신규 LNG 발전 공급이 늘면 지역 전력·열 공급 경쟁 환경과 LNG 수급에 영향을 줄 수 있다.",
       "category": "산업·고객",
-      "url": "http://www.issuenbiz.com/news/articleView.html?idxno=82097"
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3766424"
     },
     {
-      "id": "N20261128-2183",
+      "id": "N20261129-2191",
       "issue_order": 2,
-      "title": "디지털바이오클러스터 RE100 특구 추진 촉구...",
-      "summary": "지역 의원이 디지털바이오클러스터의 RE100 특구 지정과 재생에너지 공급 대책을 촉구했고, 지역별 전기요금 차등제가 입주기업 전력 비용에 영향을 미친다고 짚었다는 내용이다.",
-      "implication": "지역별 요금제와 분산에너지 도입이 산단 전력비용 논의와 연결되는 흐름으로, LMP 영향 검토 시 참고할 만하다.",
-      "category": "정책·제도",
-      "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2394888"
+      "title": "3차 ESS 1194MW 삼성SDI 63%·SK온 37% 양분..내달 4일 최종 확정",
+      "summary": "제3차 ESS 중앙계약시장 우선협상 결과 삼성SDI가 751MW(62.9%)를 확보했고 SK온과 물량을 나눴으며 다음 달 4일 최종 확정된다는 내용이다.",
+      "implication": "ESS 대규모 확대는 계통 혼잡과 유연성 자원 구성에 영향을 줘 SMP·LMP 환경 변화를 가늠하는 참고가 된다.",
+      "category": "계통·인프라",
+      "url": "https://kpenews.com/View.aspx?No=4334308"
     },
     {
-      "id": "N20261128-2182",
+      "id": "N20261129-2195",
       "issue_order": 3,
-      "title": "GS, 동해에 1.2GW급 AI 데이터센터 착공…최대 120조원 사업 첫발",
-      "summary": "GS가 동해에 1.2GW급 AI 데이터센터를 착공했으며, 8월 전력계통영향평가 최종 심의를 통과하고 10월 건축허가를 완료했다는 내용이다.",
-      "implication": "대규모 데이터센터의 전력공급·계통 절차 사례로, 당사 데이터센터 전력공급 모델 검토에 참고할 수 있다.",
-      "category": "AI·데이터센터",
-      "url": "https://www.ddaily.co.kr/page/view/2026112820364757081"
+      "title": "여수, 기업 투자 검토 단계부터 행정지원…기업 초기 투자 부담 완화",
+      "summary": "여수시가 석유화학 침체에 대응해 기업의 본사·공장·연구시설 이전과 투자 검토 단계부터 맞춤형 행정지원을 제공한다는 내용이다.",
+      "implication": "여수 지역 신규 투자 유치는 잠재 열·전력 수요와 연결될 수 있어 지원 성과를 관찰할 만하다.",
+      "category": "산업·고객",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011030"
     }
   ]
 }
