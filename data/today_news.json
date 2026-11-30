@@ -1,5 +1,313 @@
 ﻿[
   {
+    "id": "N20261130-2215",
+    "date": "2026.11.30",
+    "datetime": "2026.11.30 12:00",
+    "title": "2040년까지 모든 석탄발전 폐지…고용불안 해소 '노사정 대화기구' 출범",
+    "source": "머니투데이",
+    "priority": "중요",
+    "category": "정책·제도",
+    "detail_category": "석탄발전 폐지",
+    "summary": "정부가 2040년까지 모든 석탄화력발전소 조기폐지를 추진하는 가운데 석탄발전 노동자 고용안정과 일자리 전환을 논의할 노사정 협의체가 출범한다는 내용이다.",
+    "implication": "석탄 폐지 시점이 공식 절차로 구체화되는 만큼 여수 석탄발전의 LNG 전환과 군산 바이오매스 전환 계획의 정책 환경을 점검할 필요가 있다.",
+    "tags": [
+      "석탄발전 폐지",
+      "2040",
+      "노사정 협의체"
+    ],
+    "url": "https://www.mt.co.kr/economy/2026/11/30/2026113009492669488",
+    "is_today": "Y",
+    "display_order": 1,
+    "is_key_issue": "Y",
+    "issue_order": 1
+  },
+  {
+    "id": "N20261130-2222",
+    "date": "2026.11.30",
+    "datetime": "2026.11.30 15:54",
+    "title": "탄소 배출권 줄고 값은 뛰고…정유·석화업계 탄소비용 부담 가중",
+    "source": "아시아투데이",
+    "priority": "보통",
+    "category": "탄소·ESG",
+    "detail_category": "배출권 비용",
+    "summary": "무상 배출권이 줄고 배출권 가격이 올해 들어 3배 가까이 뛰어 정유·석화업계의 탄소비용 부담이 커지고 있다는 내용이다.",
+    "implication": "배출권 가격 상승은 당사 비용과 석화 고객사의 수익성 양쪽에 영향을 준다.",
+    "tags": [
+      "배출권",
+      "무상할당 축소",
+      "석유화학"
+    ],
+    "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011674",
+    "is_today": "Y",
+    "display_order": 2,
+    "is_key_issue": "Y",
+    "issue_order": 2
+  },
+  {
+    "id": "N20261130-2227",
+    "date": "2026.11.30",
+    "datetime": "2026.11.30 15:52",
+    "title": "카타르, LNG 수출 전쟁 이전 5% 수준 회복",
+    "source": "투데이에너지",
+    "priority": "보통",
+    "category": "LNG·에너지안보",
+    "detail_category": "LNG 수급",
+    "summary": "Kpler 집계 기준 카타르의 11월 LNG 선적이 호르무즈 통항 차질 속에서도 전쟁 이전의 5% 수준까지 회복됐다는 내용이다.",
+    "implication": "중동 LNG 공급 회복 속도는 발전용 LNG 도입가격과 조달 안정성에 영향을 준다.",
+    "tags": [
+      "카타르 LNG",
+      "호르무즈",
+      "Kpler"
+    ],
+    "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306261",
+    "is_today": "Y",
+    "display_order": 3,
+    "is_key_issue": "Y",
+    "issue_order": 3
+  },
+  {
+    "id": "N20261130-2225",
+    "date": "2026.11.30",
+    "datetime": "2026.11.30 15:48",
+    "title": "신안군, 3조5000억 원 규모 데이터센터 투자협약",
+    "source": "중앙뉴스",
+    "priority": "보통",
+    "category": "AI·데이터센터",
+    "detail_category": "남부권 데이터센터 투자",
+    "summary": "신안군이 3조5000억원 규모 데이터센터 투자협약을 맺었고 기후부의 전력계통영향평가 시범운영에서 데이터센터 입지가 비수도권에 몰린 것으로 나타났다는 내용이다.",
+    "implication": "호남권 대규모 수요는 지역 전력수요와 데이터센터 전력공급 검토의 참고 사례다.",
+    "tags": [
+      "신안",
+      "데이터센터",
+      "전력계통영향평가"
+    ],
+    "url": "https://www.joongangenews.com/news/articleView.html?idxno=567602",
+    "is_today": "Y",
+    "display_order": 4,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261130-2216",
+    "date": "2026.11.30",
+    "datetime": "2026.11.30 15:40",
+    "title": "대태협 곽영주 회장, \"RPS 폐지, 기존 사업자 희생 위에 새 시...",
+    "source": "산업일보",
+    "priority": "보통",
+    "category": "전력시장",
+    "detail_category": "RPS 폐지",
+    "summary": "대태협 회장이 RPS 폐지가 기존 사업자의 희생 위에 새 시장을 만드는 것이라며, LMP 도입 시 계통 접속 지연·출력제어·SMP 하락과 겹쳐 수익성이 악화될 수 있다고 주장했다는 내용이다.",
+    "implication": "RPS 폐지와 LMP가 겹칠 경우 바이오매스 발전 수익에 미칠 영향을 업계 시각에서 참고할 수 있다.",
+    "tags": [
+      "RPS 폐지",
+      "LMP",
+      "기존 사업자"
+    ],
+    "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=90454",
+    "is_today": "Y",
+    "display_order": 5,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261130-2226",
+    "date": "2026.11.30",
+    "datetime": "2026.11.30 15:40",
+    "title": "현대차 9조원 투자 새만금 RE100 산단, 전력망·환경 해법 찾는다",
+    "source": "경향신문",
+    "priority": "보통",
+    "category": "계통·인프라",
+    "detail_category": "새만금 RE100 산단",
+    "summary": "현대차 9조원 투자가 예정된 새만금 RE100 산단의 전력망·환경 과제를 논의하는 정책포럼이 12월 2일 열린다는 내용이다.",
+    "implication": "군산 인근 대규모 산단의 전력 조달 방식은 신규 열·전력 수요와 재생에너지 연계 기회를 가늠하는 지표다.",
+    "tags": [
+      "새만금",
+      "RE100 산단",
+      "전력망"
+    ],
+    "url": "https://www.khan.co.kr/article/202611301540001",
+    "is_today": "Y",
+    "display_order": 6,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261130-2223",
+    "date": "2026.11.30",
+    "datetime": "2026.11.30 15:32",
+    "title": "재경부, 태양광·저장장치 묶는 '가상발전소' 육성...전력 효율성 확보...",
+    "source": "뉴스핌",
+    "priority": "보통",
+    "category": "계통·인프라",
+    "detail_category": "가상발전소(VPP)",
+    "summary": "재경부 전략경제자문단이 태양광과 저장장치를 묶는 가상발전소를 국가 인프라로 육성해야 한다고 제언했다는 내용이다.",
+    "implication": "분산자원·유연성 자원 육성 기조는 집단에너지 사업자의 시장 참여 기회로 연결될 수 있다.",
+    "tags": [
+      "가상발전소",
+      "ESS",
+      "분산자원"
+    ],
+    "url": "https://www.newspim.com/news/view/20261130001048",
+    "is_today": "Y",
+    "display_order": 7,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261130-2228",
+    "date": "2026.11.30",
+    "datetime": "2026.11.30 15:32",
+    "title": "충남 천안아산열병합발전소·동면 폐기물매립장 반대 주민대책위, '녹색...",
+    "source": "충청매일",
+    "priority": "보통",
+    "category": "정책·제도",
+    "detail_category": "열병합발전 입지 갈등",
+    "summary": "아산 배방읍에 추진 중인 500MW LNG 열병합발전소 건설에 대해 천안아산열병합발전소 주민대책위가 건강권·환경권을 이유로 시민활동에 나섰다는 내용이다.",
+    "implication": "열병합 신설 사업의 주민수용성 갈등 사례로 당사 LNG 전환 사업의 주민 소통에 참고할 만하다.",
+    "tags": [
+      "열병합발전소",
+      "주민 반대",
+      "LNG"
+    ],
+    "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1114523",
+    "is_today": "Y",
+    "display_order": 8,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261130-2217",
+    "date": "2026.11.30",
+    "datetime": "2026.11.30 15:19",
+    "title": "\"2040년까지 전력망 투자 179조 필요\"…한전이 '전기료 인상' 외치는 이...",
+    "source": "머니투데이",
+    "priority": "보통",
+    "category": "정책·제도",
+    "detail_category": "전기요금·전력망 투자",
+    "summary": "한전이 2040년까지 전력망 투자에 179조원이 필요하다며 전기요금 인상 필요성을 제기하고 있고, 정부는 12차 전기본 확정을 위한 논의를 진행 중이라는 내용이다.",
+    "implication": "전력망 투자 재원 논의가 전기요금 인상 압력으로 이어질 수 있어 향후 산업용 요금 방향을 살펴볼 필요가 있다.",
+    "tags": [
+      "12차 전기본",
+      "전력망 투자",
+      "전기요금 인상"
+    ],
+    "url": "https://www.mt.co.kr/economy/2026/11/30/2026113015151888134",
+    "is_today": "Y",
+    "display_order": 9,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261130-2220",
+    "date": "2026.11.30",
+    "datetime": "2026.11.30 15:19",
+    "title": "삼중고에 허덕이는 K철강…전기료 10% 오르면 1867억 추가 부담",
+    "source": "이데일리",
+    "priority": "보통",
+    "category": "전력시장",
+    "detail_category": "산업용 전기요금",
+    "summary": "한국은행 포항본부 보고서에 따르면 산업용 전기요금이 10% 추가 인상될 경우 주요 철강업체의 연간 전력비 부담이 1867억원 늘어난다는 내용이다.",
+    "implication": "산업용 요금 인상은 고객사의 에너지 비용과 가동에 영향을 주므로 증기·전력 수요 관점에서 점검이 필요하다.",
+    "tags": [
+      "산업용 전기요금",
+      "철강",
+      "한국은행"
+    ],
+    "url": "https://www.edaily.co.kr/News/Read?newsId=02870006645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "is_today": "Y",
+    "display_order": 10,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261130-2224",
+    "date": "2026.11.30",
+    "datetime": "2026.11.30 14:50",
+    "title": "AI 데이터센터, 자리는 동났는데 전기가 병목…2030년까지 최대 4.2배 확...",
+    "source": "플래텀",
+    "priority": "보통",
+    "category": "AI·데이터센터",
+    "detail_category": "데이터센터 전력수요",
+    "summary": "AI 데이터센터가 2030년까지 최대 4.2배 늘 전망이며 2027년 3월 시행 예정인 특별법이 인허가를 일괄 처리하고 비수도권 계통영향평가를 면제하지만 전용 전기요금제는 미정이라는 내용이다.",
+    "implication": "비수도권 데이터센터 입지 유도와 전용 요금제 미정은 전력공급 모델 검토의 변수다.",
+    "tags": [
+      "데이터센터",
+      "전력 병목",
+      "특별법"
+    ],
+    "url": "https://platum.kr/archives/299776",
+    "is_today": "Y",
+    "display_order": 11,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261130-2219",
+    "date": "2026.11.30",
+    "datetime": "2026.11.30 14:34",
+    "title": "AI 전력 투자 바쁜데…에너지가격 정책 딜레마",
+    "source": "매일일보",
+    "priority": "보통",
+    "category": "LNG·에너지안보",
+    "detail_category": "에너지 요금",
+    "summary": "가스공사 민수용 미수금이 3분기 말 13조8277억원에 달하고 중동 전쟁 여파로 산업용 도시가스 도매요금이 4월부터 8개월 연속 올랐다는 내용이다.",
+    "implication": "LNG 도입 비용 상승과 미수금 누적은 연료비와 향후 요금 조정 압력으로 이어질 수 있다.",
+    "tags": [
+      "가스공사 미수금",
+      "산업용 도시가스",
+      "전기요금"
+    ],
+    "url": "https://www.m-i.kr/news/articleView.html?idxno=2024736",
+    "is_today": "Y",
+    "display_order": 12,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261130-2218",
+    "date": "2026.11.30",
+    "datetime": "2026.11.30 14:32",
+    "title": "가스배관위원회 출범…\"LNG 직수입 확대, 시설이용 권한·공급책임 균형...",
+    "source": "에너지데일리",
+    "priority": "보통",
+    "category": "LNG·에너지안보",
+    "detail_category": "LNG 직수입·배관 공동이용",
+    "summary": "민간 LNG 직수입 확대로 가스 배관망 공동이용을 둘러싼 갈등이 커지는 가운데 가스배관위원회가 출범해 시설이용 권한과 공급책임의 균형을 논의했다는 내용이다.",
+    "implication": "직수입 사업자의 공급책임 강화 논의는 발전용 LNG 조달 구조와 비용에 영향을 줄 수 있다.",
+    "tags": [
+      "가스배관위원회",
+      "LNG 직수입",
+      "공동이용"
+    ],
+    "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205596",
+    "is_today": "Y",
+    "display_order": 13,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261130-2221",
+    "date": "2026.11.30",
+    "datetime": "2026.11.30 12:15",
+    "title": "GS칼텍스, 여수 NCC 통합 '연내 결단' 앞으로…2.7조 MFC 셈...",
+    "source": "폴리뉴스",
+    "priority": "보통",
+    "category": "산업·고객",
+    "detail_category": "여수 석유화학 구조조정",
+    "summary": "GS칼텍스와 LG화학의 여수 NCC 통합 논의가 연말 시한을 앞두고 막바지에 접어들었다는 내용이다.",
+    "implication": "여수 NCC 통합 결과에 따라 주요 고객의 설비 가동과 열·전력 수요가 달라질 수 있다.",
+    "tags": [
+      "GS칼텍스",
+      "여수 NCC",
+      "사업재편"
+    ],
+    "url": "https://www.polinews.co.kr/news/articleView.html?idxno=749563",
+    "is_today": "Y",
+    "display_order": 14,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
     "id": "N20261130-2207",
     "date": "2026.11.30",
     "datetime": "2026.11.30 05:40",
@@ -17,9 +325,9 @@
     ],
     "url": "https://www.mt.co.kr/industry/2026/11/30/2026112714401562526",
     "is_today": "Y",
-    "display_order": 1,
-    "is_key_issue": "Y",
-    "issue_order": 1
+    "display_order": 15,
+    "is_key_issue": "N",
+    "issue_order": 9999
   },
   {
     "id": "N20261130-2213",
@@ -39,9 +347,9 @@
     ],
     "url": "https://www.chosun.com/international/international_general/2026/11/30/64SBFVTSLRG5LIT2V5KISBESFI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
     "is_today": "Y",
-    "display_order": 2,
-    "is_key_issue": "Y",
-    "issue_order": 2
+    "display_order": 16,
+    "is_key_issue": "N",
+    "issue_order": 9999
   },
   {
     "id": "N20261129-2211",
@@ -61,9 +369,9 @@
     ],
     "url": "https://www.khan.co.kr/article/202611292031005",
     "is_today": "Y",
-    "display_order": 3,
-    "is_key_issue": "Y",
-    "issue_order": 3
+    "display_order": 17,
+    "is_key_issue": "N",
+    "issue_order": 9999
   },
   {
     "id": "N20261129-2210",
@@ -83,7 +391,7 @@
     ],
     "url": "https://www.namdonews.com/news/articleView.html?idxno=930787",
     "is_today": "Y",
-    "display_order": 4,
+    "display_order": 18,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -105,7 +413,7 @@
     ],
     "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2317235",
     "is_today": "Y",
-    "display_order": 5,
+    "display_order": 19,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -127,7 +435,7 @@
     ],
     "url": "https://www.edaily.co.kr/News/Read?newsId=01977846645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
     "is_today": "Y",
-    "display_order": 6,
+    "display_order": 20,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -150,7 +458,7 @@
     ],
     "url": "https://www.sedaily.com/article/20120315?ref=naver",
     "is_today": "Y",
-    "display_order": 7,
+    "display_order": 21,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -172,7 +480,7 @@
     ],
     "url": "https://www.namdonews.com/news/articleView.html?idxno=930744",
     "is_today": "Y",
-    "display_order": 8,
+    "display_order": 22,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -194,7 +502,7 @@
     ],
     "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205603",
     "is_today": "Y",
-    "display_order": 9,
+    "display_order": 23,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -216,7 +524,7 @@
     ],
     "url": "https://www.hankyung.com/article/202611297043i",
     "is_today": "Y",
-    "display_order": 10,
+    "display_order": 24,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -238,7 +546,7 @@
     ],
     "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498386",
     "is_today": "Y",
-    "display_order": 11,
+    "display_order": 25,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -260,7 +568,7 @@
     ],
     "url": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=54912",
     "is_today": "Y",
-    "display_order": 12,
+    "display_order": 26,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -282,7 +590,7 @@
     ],
     "url": "https://www.g-enews.com/view.php?ud=202611291317436074c3b051da3b_1",
     "is_today": "Y",
-    "display_order": 13,
+    "display_order": 27,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -304,7 +612,7 @@
     ],
     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042465",
     "is_today": "Y",
-    "display_order": 14,
+    "display_order": 28,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -326,7 +634,7 @@
     ],
     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447091",
     "is_today": "Y",
-    "display_order": 15,
+    "display_order": 29,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -348,7 +656,7 @@
     ],
     "url": "https://www.imaeil.com/page/view/2026112712322741601",
     "is_today": "Y",
-    "display_order": 16,
+    "display_order": 30,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -370,7 +678,7 @@
     ],
     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3766424",
     "is_today": "Y",
-    "display_order": 17,
+    "display_order": 31,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -393,7 +701,7 @@
     ],
     "url": "https://kpenews.com/View.aspx?No=4334308",
     "is_today": "Y",
-    "display_order": 18,
+    "display_order": 32,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -415,7 +723,7 @@
     ],
     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011030",
     "is_today": "Y",
-    "display_order": 19,
+    "display_order": 33,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -436,7 +744,7 @@
     ],
     "url": "https://biz.newdaily.co.kr/site/data/html/2026/11/27/2026112750093.html",
     "is_today": "Y",
-    "display_order": 20,
+    "display_order": 34,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -458,7 +766,7 @@
     ],
     "url": "https://biz.heraldcorp.com/article/10952114?ref=naver",
     "is_today": "Y",
-    "display_order": 21,
+    "display_order": 35,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -480,7 +788,7 @@
     ],
     "url": "https://www.huffingtonpost.kr/article/262482",
     "is_today": "Y",
-    "display_order": 22,
+    "display_order": 36,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -502,7 +810,7 @@
     ],
     "url": "https://www.g-enews.com/view.php?ud=2026112822001699850c8c1c064d_1",
     "is_today": "Y",
-    "display_order": 23,
+    "display_order": 37,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -524,7 +832,7 @@
     ],
     "url": "https://www.yna.co.kr/view/AKR20261127128000530?input=1195m",
     "is_today": "Y",
-    "display_order": 24,
+    "display_order": 38,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -546,7 +854,29 @@
     ],
     "url": "http://www.issuenbiz.com/news/articleView.html?idxno=82097",
     "is_today": "Y",
-    "display_order": 25,
+    "display_order": 39,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261130-2229",
+    "date": "2026.11.30",
+    "datetime": "2026.11.30 14:56",
+    "title": "송전망 지연에 전력망 혼잡비용 3배 뛴 英…한국은?",
+    "source": "뉴시스",
+    "priority": "참고",
+    "category": "계통·인프라",
+    "detail_category": "계통 혼잡비용",
+    "summary": "송전망 지연으로 영국의 전력망 혼잡비용이 3배 뛰었고 국내 동해안~신가평 HVDC도 66개월 지연됐다는 내용이다.",
+    "implication": "송전망 지연에 따른 혼잡비용은 향후 LMP·지역별 가격 논의의 배경으로 참고할 수 있다.",
+    "tags": [
+      "송전망 지연",
+      "혼잡비용",
+      "HVDC"
+    ],
+    "url": "https://www.newsis.com/view/NISX20261130_0003888858",
+    "is_today": "Y",
+    "display_order": 40,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -568,7 +898,7 @@
     ],
     "url": "https://www.etoday.co.kr/news/view/2654126",
     "is_today": "Y",
-    "display_order": 26,
+    "display_order": 41,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -590,7 +920,7 @@
     ],
     "url": "https://www.bloter.net/news/articleView.html?idxno=679944",
     "is_today": "Y",
-    "display_order": 27,
+    "display_order": 42,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -612,7 +942,7 @@
     ],
     "url": "https://www.ytn.co.kr/_ln/0115_202611290230403234",
     "is_today": "Y",
-    "display_order": 28,
+    "display_order": 43,
     "is_key_issue": "N",
     "issue_order": 9999
   }
