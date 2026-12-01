@@ -1,32 +1,32 @@
 ﻿{
-  "generated_at": "2026.12.01 02:35:28",
+  "generated_at": "2026.12.01 07:34:58",
   "base_date": "2026.12.01",
-  "total_articles": 1809,
-  "today_articles": 40,
+  "total_articles": 1817,
+  "today_articles": 48,
   "archive_articles": 1769,
   "important_articles": 3,
-  "normal_articles": 33,
-  "reference_articles": 4,
+  "normal_articles": 38,
+  "reference_articles": 7,
   "top_keywords": [
-    "ESS",
     "데이터센터",
+    "ESS",
+    "LNG",
     "석유화학",
-    "전력계통영향평가",
-    "HVDC"
+    "전력계통영향평가"
   ],
   "priority_counts": {
     "중요": 3,
-    "보통": 33,
-    "참고": 4
+    "보통": 38,
+    "참고": 7
   },
   "category_counts": {
-    "산업·고객": 5,
+    "산업·고객": 6,
     "탄소·ESG": 5,
-    "정책·제도": 5,
-    "계통·인프라": 8,
-    "LNG·에너지안보": 7,
+    "정책·제도": 6,
+    "AI·데이터센터": 6,
+    "LNG·에너지안보": 10,
+    "계통·인프라": 9,
     "전력시장": 5,
-    "AI·데이터센터": 4,
     "기타": 1
   },
   "key_issues": [
