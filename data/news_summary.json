@@ -1,37 +1,47 @@
 ﻿{
-  "generated_at": "2026.12.02 07:35:25",
-  "base_date": "2026.12.02",
-  "total_articles": 1851,
-  "today_articles": 55,
-  "archive_articles": 1796,
-  "important_articles": 6,
-  "normal_articles": 37,
-  "reference_articles": 12,
+  "generated_at": "2026.12.02 21:36:45",
+  "base_date": "2026.12.03",
+  "total_articles": 1864,
+  "today_articles": 37,
+  "archive_articles": 1827,
+  "important_articles": 5,
+  "normal_articles": 24,
+  "reference_articles": 8,
   "top_keywords": [
-    "데이터센터",
     "ESS",
+    "데이터센터",
     "석유화학",
-    "LNG",
-    "가스공사"
+    "12차 전기본",
+    "CCUS"
   ],
   "priority_counts": {
-    "중요": 6,
-    "보통": 37,
-    "참고": 12
+    "중요": 5,
+    "보통": 24,
+    "참고": 8
   },
   "category_counts": {
-    "산업·고객": 12,
-    "정책·제도": 11,
-    "탄소·ESG": 6,
-    "LNG·에너지안보": 8,
+    "탄소·ESG": 4,
+    "산업·고객": 7,
+    "정책·제도": 6,
+    "LNG·에너지안보": 4,
+    "전력시장": 3,
     "계통·인프라": 7,
-    "전력시장": 5,
-    "AI·데이터센터": 6
+    "AI·데이터센터": 5,
+    "기타": 1
   },
   "key_issues": [
     {
-      "id": "N20261202-2282",
+      "id": "N20261202-2294",
       "issue_order": 1,
+      "title": "탄소 포집·저장·활용·제거도 ‘감축 실적’ 인정…신규 방법론 9건 등...",
+      "summary": "기후에너지환경부가 제72차 배출량 인증위원회에서 CCUS·탄소제거(CDR) 기술을 배출권거래제 외부사업 감축 실적으로 인정하는 활성화 방안을 발표했다는 내용이다.",
+      "implication": "군산 바이오매스 CO₂ 포집·판매(CCU) 추진 시 감축 실적의 배출권 인정 가능성을 검토할 근거가 될 수 있다.",
+      "category": "탄소·ESG",
+      "url": "https://www.sedaily.com/article/20121811?ref=naver"
+    },
+    {
+      "id": "N20261202-2282",
+      "issue_order": 2,
       "title": "롯데·한화·DL·여천NCC, 10일 동시 이사회 개최… 여수 1호 석유...",
       "summary": "롯데케미칼·한화솔루션·DL케미칼·여천NCC가 10일 동시에 이사회를 열어 여수 1호 석유화학 사업재편의 후속 절차를 추진하고 내년 4월 통합법인 출범을 목표로 한다는 내용이다.",
       "implication": "여수 주요 고객사의 통합·설비 재편이 구체화되고 있어 당사 증기·전력 수요 변화 가능성을 점검할 필요가 있다.",
@@ -40,21 +50,12 @@
     },
     {
       "id": "N20261202-2283",
-      "issue_order": 2,
+      "issue_order": 3,
       "title": "해상풍력 이어 육상풍력 입찰에도 공공주도형 시장 신설",
       "summary": "한국에너지공단이 설명회에서 RPS 체계의 마지막 육상풍력 고정가격 경쟁입찰에 공공주도형 시장을 신설한다고 밝혔고, 상한가격 등은 입찰 공고 때 공개된다는 내용이다.",
       "implication": "RPS 일몰과 계약시장 전환의 공식 절차가 진행되고 있어 바이오매스 수익에 미칠 영향을 지속 확인할 필요가 있다.",
       "category": "정책·제도",
       "url": "http://www.e2news.com/news/articleView.html?idxno=336711"
-    },
-    {
-      "id": "N20261202-2281",
-      "issue_order": 3,
-      "title": "배출권 가격 예측가능성 높인다…기후부, 한국형 시장안정화예비분 설...",
-      "summary": "기후에너지환경부가 배출권 가격 급등락을 막기 위한 '한국형 시장안정화예비분(K-MSR)' 운영방안을 설명회에서 공개한다는 내용이다.",
-      "implication": "배출권 가격 변동 완화 장치의 세부 기준이 확정되는 만큼 당사 배출권 비용·전략 검토에 반영할 필요가 있다.",
-      "category": "탄소·ESG",
-      "url": "https://www.newsis.com/view/NISX20261202_0003891916"
     }
   ]
 }
