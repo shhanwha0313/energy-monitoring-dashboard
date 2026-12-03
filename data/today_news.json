@@ -112,6 +112,227 @@
     "issue_order": 9999
   },
   {
+    "id": "N20261203-2309",
+    "date": "2026.12.03",
+    "datetime": "2026.12.03 11:14",
+    "title": "기후솔루션 \"재생에너지 내건 통합 발전기업, 투자 계획 80%는 가스발전...",
+    "source": "비즈니스포스트",
+    "priority": "보통",
+    "category": "LNG·에너지안보",
+    "detail_category": "석탄→LNG 전환",
+    "summary": "기후솔루션이 통합 발전공기업의 2036년까지 폐쇄 예정 석탄발전소 27기가 모두 LNG 발전소로 전환되고 투자 계획의 80%가 가스발전이라며 LNG 전환 계획 재검토를 주장했다는 내용이다.",
+    "implication": "석탄의 LNG 전환에 대한 비판 논리가 제기되고 있어 여수 LNG 전환 추진 시 연료 가격·재무 위험 관련 대응 논리를 점검할 필요가 있다.",
+    "tags": [
+      "LNG 전환",
+      "석탄발전 폐쇄",
+      "가스발전"
+    ],
+    "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453568",
+    "is_today": "Y",
+    "display_order": 6,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261203-2314",
+    "date": "2026.12.03",
+    "datetime": "2026.12.03 11:00",
+    "title": "‘난제’ 데이터센터 해법",
+    "source": "문화일보",
+    "priority": "보통",
+    "category": "AI·데이터센터",
+    "detail_category": "데이터센터 전력계통",
+    "summary": "강원도·동해시·한전 등이 패스트트랙협의체를 꾸려 전력계통 영향평가, 관리기본계획, 건축허가를 일괄 협의해 데이터센터를 추진했다는 내용이다.",
+    "implication": "데이터센터 입지·전력공급 인허가 방식의 사례로 데이터센터 전력공급 과제 검토에 참고할 수 있다.",
+    "tags": [
+      "데이터센터",
+      "전력계통 영향평가",
+      "패스트트랙"
+    ],
+    "url": "https://www.munhwa.com/article/11635942?ref=naver",
+    "is_today": "Y",
+    "display_order": 7,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261203-2313",
+    "date": "2026.12.03",
+    "datetime": "2026.12.03 10:14",
+    "title": "당진 아산부곡산단에 에너지 자립 기반 구축…320억원 투입",
+    "source": "연합뉴스",
+    "priority": "보통",
+    "category": "정책·제도",
+    "detail_category": "산단 분산에너지",
+    "summary": "충남도가 당진 아산부곡산단에 320억원을 투입해 17.9MW 태양광, ESS, 통합에너지관리 플랫폼을 구축한다는 내용이다.",
+    "implication": "산업단지 내 자가 에너지 확대 사례로 산단 고객의 열·전력 수요 대체 가능성을 볼 참고 사례다.",
+    "tags": [
+      "산업단지",
+      "에너지 자립",
+      "태양광",
+      "ESS"
+    ],
+    "url": "https://www.yna.co.kr/view/AKR20261203065900063?input=1195m",
+    "is_today": "Y",
+    "display_order": 8,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261203-2311",
+    "date": "2026.12.03",
+    "datetime": "2026.12.03 10:13",
+    "title": "\"미·이란 전쟁에 아태 원유 수입 15.6% 감소…한국, 나프타 32.7% 급감 직...",
+    "source": "데일리안",
+    "priority": "보통",
+    "category": "LNG·에너지안보",
+    "detail_category": "호르무즈·나프타",
+    "summary": "미·이란 전쟁과 호르무즈 봉쇄 장기화로 아태 원유 수입이 15.6% 줄었고 한국은 석유화학 원료인 나프타 수입이 크게 감소했다는 내용이다.",
+    "implication": "나프타 수급 차질은 여수 석유화학 고객사의 가동률과 열·전력 수요에 영향을 줄 수 있다.",
+    "tags": [
+      "호르무즈",
+      "나프타",
+      "석유화학"
+    ],
+    "url": "https://www.dailian.co.kr/news/view/1722898/?sc=Naver",
+    "is_today": "Y",
+    "display_order": 9,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261203-2316",
+    "date": "2026.12.03",
+    "datetime": "2026.12.03 09:58",
+    "title": "서울에너지공사, 열수송관 사고 재발방지대책 추진…한파 대비 안전점검",
+    "source": "데일리스마트",
+    "priority": "보통",
+    "category": "기타",
+    "detail_category": "열병합·열수송관 안전",
+    "summary": "서울에너지공사가 열수송관 사고 재발방지대책을 추진하고 목동·노원 열병합발전시설 등 주요 사업장의 한파 대비 안전점검에 나선다는 내용이다.",
+    "implication": "동종 집단에너지 사업자의 열수송관 안전관리 강화 사례로 당사 겨울철 설비 점검 시 참고할 수 있다.",
+    "tags": [
+      "열수송관",
+      "열병합발전",
+      "안전점검"
+    ],
+    "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133555",
+    "is_today": "Y",
+    "display_order": 10,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261203-2315",
+    "date": "2026.12.03",
+    "datetime": "2026.12.03 09:40",
+    "title": "임실 송전선로 백지화 대책위, 12개 읍·면 범군민 연대 본격화",
+    "source": "hbnpress.com",
+    "priority": "보통",
+    "category": "계통·인프라",
+    "detail_category": "송전선로 갈등",
+    "summary": "임실 송전선로 백지화 대책위가 용인 반도체 산단 전력 공급을 위한 지역 부담 전가를 문제 삼고 전력의 지역 생산·소비 등 대안 검토를 요구한다는 내용이다.",
+    "implication": "송전망 건설 갈등은 지역별 요금제와 분산전원 확대 논의로 이어질 수 있다.",
+    "tags": [
+      "송전선로",
+      "지역 수용성",
+      "지역 생산·소비"
+    ],
+    "url": "https://hbnpress.com/news/view/1065607045092064",
+    "is_today": "Y",
+    "display_order": 11,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261203-2307",
+    "date": "2026.12.03",
+    "datetime": "2026.12.03 09:32",
+    "title": "기후부 내년 예산 25조…한전에 5천억 출자·ESS 5724억 신설",
+    "source": "노컷뉴스",
+    "priority": "보통",
+    "category": "정책·제도",
+    "detail_category": "2027년 기후부 예산",
+    "summary": "기후부 내년 예산이 25.2조원으로 확정됐고 송전단 ESS 구축 5724억원, 한국전력 출자 5000억원, 전기요금 복지·특례 지원 3500억원이 새로 배정됐다는 내용이다.",
+    "implication": "송전단 ESS 확대와 한전 재무 지원은 계통 혼잡·SMP·전기요금 정책 방향을 가늠할 근거가 되므로 후속 집행 계획을 확인할 필요가 있다.",
+    "tags": [
+      "기후부 예산",
+      "송전단 ESS",
+      "한전 출자"
+    ],
+    "url": "https://www.nocutnews.co.kr/news/6616324?utm_source=naver&utm_medium=article&utm_campaign=20261203093147",
+    "is_today": "Y",
+    "display_order": 12,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261203-2308",
+    "date": "2026.12.03",
+    "datetime": "2026.12.03 09:12",
+    "title": "포스코, 전력 보조금 산정 놓고 美 상계관세 불복",
+    "source": "더비즈",
+    "priority": "보통",
+    "category": "정책·제도",
+    "detail_category": "산업용 전기요금",
+    "summary": "포스코가 미국 상무부의 전력 보조금 산정을 놓고 상계관세에 불복한다는 내용으로, 상무부는 일부 산업용 전기요금이 원가와 적정 수익을 합친 금액보다 낮다고 판단했다.",
+    "implication": "산업용 전기요금이 보조금으로 해석될 수 있다는 해외 판단은 산업용 요금 체계 검토 시 참고할 리스크다.",
+    "tags": [
+      "산업용 전기요금",
+      "상계관세",
+      "포스코"
+    ],
+    "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=732610",
+    "is_today": "Y",
+    "display_order": 13,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261203-2310",
+    "date": "2026.12.03",
+    "datetime": "2026.12.03 08:26",
+    "title": "LNG 직수입 확대, 가스공사 공급안정 부담부터 공정하게 나눠야",
+    "source": "에너지데일리",
+    "priority": "보통",
+    "category": "LNG·에너지안보",
+    "detail_category": "LNG 직수입",
+    "summary": "토론회 자료에서 2025년 민간 LNG 직수입이 1244만톤으로 전체 도입량의 26.6%를 차지했다며, 가스공사의 공급안정 비용 부담을 공정하게 나눠야 한다는 주장이 나왔다는 내용이다.",
+    "implication": "발전용 LNG 직수입 비용 분담 논의는 향후 발전용 가스 조달·요금 구조에 영향을 줄 수 있다.",
+    "tags": [
+      "LNG 직수입",
+      "가스공사",
+      "공급안정"
+    ],
+    "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205742",
+    "is_today": "Y",
+    "display_order": 14,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261203-2312",
+    "date": "2026.12.03",
+    "datetime": "2026.12.03 07:30",
+    "title": "韓 석유제품 줄이는데 中은 '에탄 공세로 원가 절감'…석화 원가 경쟁력...",
+    "source": "머니투데이",
+    "priority": "보통",
+    "category": "산업·고객",
+    "detail_category": "석유화학 업황",
+    "summary": "중국 국영 석유기업이 에탄을 활용한 에틸렌 증설에 나서면서 국내 석화업계의 원가 경쟁력 약화가 우려된다는 내용이다.",
+    "implication": "여수 석화 고객사의 구조조정·가동 축소 가능성을 가늠할 업황 지표로 참고할 수 있다.",
+    "tags": [
+      "석유화학",
+      "중국 에탄",
+      "원가 경쟁력"
+    ],
+    "url": "https://www.mt.co.kr/industry/2026/12/03/2026120214212947020",
+    "is_today": "Y",
+    "display_order": 15,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
     "id": "N20261203-2296",
     "date": "2026.12.03",
     "datetime": "2026.12.03 05:01",
@@ -129,7 +350,7 @@
     ],
     "url": "https://www.sedaily.com/article/20121772?ref=naver",
     "is_today": "Y",
-    "display_order": 6,
+    "display_order": 16,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -152,7 +373,7 @@
     ],
     "url": "https://www.pressian.com/pages/articles/2026120220510936189?utm_source=naver&utm_medium=search",
     "is_today": "Y",
-    "display_order": 7,
+    "display_order": 17,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -175,7 +396,7 @@
     ],
     "url": "https://www.chosun.com/economy/industry-company/2026/12/02/HH7K3OPJG5HGDHY2554DDHCBRY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
     "is_today": "Y",
-    "display_order": 8,
+    "display_order": 18,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -197,7 +418,7 @@
     ],
     "url": "https://www.sedaily.com/article/20121954?ref=naver",
     "is_today": "Y",
-    "display_order": 9,
+    "display_order": 19,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -219,7 +440,7 @@
     ],
     "url": "https://www.electimes.com/news/articleView.html?idxno=375601",
     "is_today": "Y",
-    "display_order": 10,
+    "display_order": 20,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -241,7 +462,7 @@
     ],
     "url": "https://www.ajunews.com/view/20261202171253214",
     "is_today": "Y",
-    "display_order": 11,
+    "display_order": 21,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -263,7 +484,7 @@
     ],
     "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889195",
     "is_today": "Y",
-    "display_order": 12,
+    "display_order": 22,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -285,7 +506,7 @@
     ],
     "url": "https://www.namdonews.com/news/articleView.html?idxno=931097",
     "is_today": "Y",
-    "display_order": 13,
+    "display_order": 23,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -307,7 +528,7 @@
     ],
     "url": "https://www.kukinews.com/article/view/kuk202612020194",
     "is_today": "Y",
-    "display_order": 14,
+    "display_order": 24,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -329,7 +550,7 @@
     ],
     "url": "https://www.newspenguin.com/news/articleView.html?idxno=22522",
     "is_today": "Y",
-    "display_order": 15,
+    "display_order": 25,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -351,7 +572,7 @@
     ],
     "url": "https://www.edaily.co.kr/News/Read?newsId=03496486645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
     "is_today": "Y",
-    "display_order": 16,
+    "display_order": 26,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -373,7 +594,7 @@
     ],
     "url": "https://www.yna.co.kr/view/AKR20261202126300064?input=1195m",
     "is_today": "Y",
-    "display_order": 17,
+    "display_order": 27,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -395,7 +616,7 @@
     ],
     "url": "https://www.thepublic.kr/news/articleView.html?idxno=329532",
     "is_today": "Y",
-    "display_order": 18,
+    "display_order": 28,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -417,7 +638,7 @@
     ],
     "url": "https://www.nocutnews.co.kr/news/6615948?utm_source=naver&utm_medium=article&utm_campaign=20261202142838",
     "is_today": "Y",
-    "display_order": 19,
+    "display_order": 29,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -439,7 +660,7 @@
     ],
     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290567&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
     "is_today": "Y",
-    "display_order": 20,
+    "display_order": 30,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -461,7 +682,7 @@
     ],
     "url": "https://www.hankyung.com/article/202612023619i",
     "is_today": "Y",
-    "display_order": 21,
+    "display_order": 31,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -483,7 +704,7 @@
     ],
     "url": "https://www.ajunews.com/view/20261202122132058",
     "is_today": "Y",
-    "display_order": 22,
+    "display_order": 32,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -505,7 +726,7 @@
     ],
     "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131300",
     "is_today": "Y",
-    "display_order": 23,
+    "display_order": 33,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -527,7 +748,7 @@
     ],
     "url": "https://www.widedaily.com/news/articleView.html?idxno=305331",
     "is_today": "Y",
-    "display_order": 24,
+    "display_order": 34,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -549,7 +770,7 @@
     ],
     "url": "http://www.newskr.kr/news/articleView.html?idxno=108460",
     "is_today": "Y",
-    "display_order": 25,
+    "display_order": 35,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -571,7 +792,7 @@
     ],
     "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1556430",
     "is_today": "Y",
-    "display_order": 26,
+    "display_order": 36,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -593,7 +814,7 @@
     ],
     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002303",
     "is_today": "Y",
-    "display_order": 27,
+    "display_order": 37,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -615,7 +836,7 @@
     ],
     "url": "https://www.bntnews.co.kr/article/view/bnt202612020009",
     "is_today": "Y",
-    "display_order": 28,
+    "display_order": 38,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -638,7 +859,74 @@
     ],
     "url": "https://www.etoday.co.kr/news/view/2655160",
     "is_today": "Y",
-    "display_order": 29,
+    "display_order": 39,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261203-2318",
+    "date": "2026.12.03",
+    "datetime": "2026.12.03 11:26",
+    "title": "태양광·풍력 전력 버리는 양 2031년 800TWh…IEA, 전력망 병목 경고",
+    "source": "아이티데일리",
+    "priority": "참고",
+    "category": "계통·인프라",
+    "detail_category": "출력제어·전력망 병목",
+    "summary": "IEA가 태양광·풍력 전력 버려지는 양이 2031년 800TWh에 이를 수 있다며 ESS와 수요관리 인프라 구축 필요성을 경고했다는 내용이다.",
+    "implication": "출력제어 확대는 SMP 하락 요인이 될 수 있어 국내 수급 동향과 함께 참고할 수 있다.",
+    "tags": [
+      "IEA",
+      "출력제어",
+      "전력망 병목",
+      "ESS"
+    ],
+    "url": "https://www.itdaily.kr/news/articleView.html?idxno=243427",
+    "is_today": "Y",
+    "display_order": 40,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261203-2317",
+    "date": "2026.12.03",
+    "datetime": "2026.12.03 11:06",
+    "title": "유럽의회 배출권거래제 개편안 합의, 배출 허용 총량 감소율 축소해",
+    "source": "비즈니스포스트",
+    "priority": "참고",
+    "category": "탄소·ESG",
+    "detail_category": "EU 배출권거래제",
+    "summary": "EU가 역내 산업계의 감축 부담을 완화하는 방향으로 배출권거래제 개편안에 합의하고 배출 허용 총량 감소율을 축소했다는 내용이다.",
+    "implication": "해외 배출권제도 완화 흐름으로, 국내 배출권 가격·할당 논의의 참고 사례다.",
+    "tags": [
+      "EU ETS",
+      "배출권",
+      "감축 부담 완화"
+    ],
+    "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453565",
+    "is_today": "Y",
+    "display_order": 41,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261203-2319",
+    "date": "2026.12.03",
+    "datetime": "2026.12.03 10:58",
+    "title": "방산·ICT 강자의 반전⋯ 한화시스템, 147만평 해남 태양광 1500억 수주",
+    "source": "viva100.com",
+    "priority": "참고",
+    "category": "기타",
+    "detail_category": "한화 계열사 동향",
+    "summary": "한화시스템이 해남 400MW급 태양광 발전소 구축사업을 1500억원 규모로 수주하고 AI 디지털 트윈을 적용한다는 내용이다.",
+    "implication": "한화 계열사의 신재생 사업 및 발전소 AI 운영 적용 사례로 참고할 수 있다.",
+    "tags": [
+      "한화시스템",
+      "해남 태양광",
+      "디지털트윈"
+    ],
+    "url": "https://www.viva100.com/article/20261203500566",
+    "is_today": "Y",
+    "display_order": 42,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -660,7 +948,7 @@
     ],
     "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092973",
     "is_today": "Y",
-    "display_order": 30,
+    "display_order": 43,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -682,7 +970,7 @@
     ],
     "url": "https://www.hankookilbo.com/news/article/A2026120215440004410?did=NA",
     "is_today": "Y",
-    "display_order": 31,
+    "display_order": 44,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -704,7 +992,7 @@
     ],
     "url": "https://www.seoulfn.com/news/articleView.html?idxno=644649",
     "is_today": "Y",
-    "display_order": 32,
+    "display_order": 45,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -726,7 +1014,7 @@
     ],
     "url": "https://www.newsis.com/view/NISX20261202_0003892464",
     "is_today": "Y",
-    "display_order": 33,
+    "display_order": 46,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -748,7 +1036,7 @@
     ],
     "url": "https://www.newsis.com/view/NISX20261202_0003891985",
     "is_today": "Y",
-    "display_order": 34,
+    "display_order": 47,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -770,7 +1058,7 @@
     ],
     "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719851",
     "is_today": "Y",
-    "display_order": 35,
+    "display_order": 48,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -792,7 +1080,7 @@
     ],
     "url": "https://www.widedaily.com/news/articleView.html?idxno=305248",
     "is_today": "Y",
-    "display_order": 36,
+    "display_order": 49,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -814,7 +1102,7 @@
     ],
     "url": "https://www.pennmike.com/news/articleView.html?idxno=133268",
     "is_today": "Y",
-    "display_order": 37,
+    "display_order": 50,
     "is_key_issue": "N",
     "issue_order": 9999
   }
