@@ -1,61 +1,61 @@
 ﻿{
-  "generated_at": "2026.12.03 07:37:43",
-  "base_date": "2026.12.03",
-  "total_articles": 1888,
-  "today_articles": 61,
-  "archive_articles": 1827,
-  "important_articles": 5,
-  "normal_articles": 41,
-  "reference_articles": 15,
+  "generated_at": "2026.12.03 21:37:56",
+  "base_date": "2026.12.04",
+  "total_articles": 1903,
+  "today_articles": 40,
+  "archive_articles": 1863,
+  "important_articles": 2,
+  "normal_articles": 30,
+  "reference_articles": 8,
   "top_keywords": [
-    "ESS",
     "데이터센터",
+    "ESS",
     "석유화학",
-    "12차 전기본",
-    "배출권"
+    "여수산단",
+    "12차 전기본"
   ],
   "priority_counts": {
-    "중요": 5,
-    "보통": 41,
-    "참고": 15
+    "중요": 2,
+    "보통": 30,
+    "참고": 8
   },
   "category_counts": {
-    "탄소·ESG": 6,
-    "산업·고객": 9,
-    "정책·제도": 11,
-    "LNG·에너지안보": 8,
-    "계통·인프라": 11,
-    "AI·데이터센터": 9,
-    "기타": 3,
-    "전력시장": 4
+    "산업·고객": 5,
+    "전력시장": 6,
+    "LNG·에너지안보": 6,
+    "탄소·ESG": 5,
+    "AI·데이터센터": 5,
+    "정책·제도": 7,
+    "계통·인프라": 4,
+    "기타": 2
   },
   "key_issues": [
     {
-      "id": "N20261202-2294",
+      "id": "N20261203-2332",
       "issue_order": 1,
-      "title": "탄소 포집·저장·활용·제거도 ‘감축 실적’ 인정…신규 방법론 9건 등...",
-      "summary": "기후에너지환경부가 제72차 배출량 인증위원회에서 CCUS·탄소제거(CDR) 기술을 배출권거래제 외부사업 감축 실적으로 인정하는 활성화 방안을 발표했다는 내용이다.",
-      "implication": "군산 바이오매스 CO₂ 포집·판매(CCU) 추진 시 감축 실적의 배출권 인정 가능성을 검토할 근거가 될 수 있다.",
-      "category": "탄소·ESG",
-      "url": "https://www.sedaily.com/article/20121811?ref=naver"
-    },
-    {
-      "id": "N20261202-2282",
-      "issue_order": 2,
-      "title": "롯데·한화·DL·여천NCC, 10일 동시 이사회 개최… 여수 1호 석유...",
-      "summary": "롯데케미칼·한화솔루션·DL케미칼·여천NCC가 10일 동시에 이사회를 열어 여수 1호 석유화학 사업재편의 후속 절차를 추진하고 내년 4월 통합법인 출범을 목표로 한다는 내용이다.",
-      "implication": "여수 주요 고객사의 통합·설비 재편이 구체화되고 있어 당사 증기·전력 수요 변화 가능성을 점검할 필요가 있다.",
+      "title": "여수 석화 사업재편 1호 속도…4개 기업 동시 이사회",
+      "summary": "롯데케미칼·한화솔루션·DL케미칼·여천NCC가 10일 동시 이사회를 열어 사업부문 분할과 현물출자 등 통합법인 설립 안건을 처리한다는 내용이다.",
+      "implication": "여수 석유화학 고객사의 설비 구조조정이 구체화되는 단계로, 증기·전력 수요 변화 가능성을 점검할 필요가 있다.",
       "category": "산업·고객",
-      "url": "https://biz.chosun.com/industry/company/2026/12/02/TU5L6CJLJNARZL6SXA2C7GUUXY/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+      "url": "https://ysmbc.co.kr/NewsArticle/1548664"
     },
     {
-      "id": "N20261202-2283",
+      "id": "N20261203-2331",
+      "issue_order": 2,
+      "title": "지역별 전기요금 산정기준 마련 추진…송전비용·전력수급 반영",
+      "summary": "정부가 전력계통운영업무에 관한 고시 일부개정안을 행정예고해 지역별 전기요금 산정기준에 송전비용과 전력수급을 반영하는 방안을 추진한다는 내용이다. 의견수렴은 14일까지 진행된다.",
+      "implication": "지역별 요금 산정기준이 공식 절차에 들어간 만큼 LMP·지역별 요금의 당사 손익 영향 검토를 위해 개정안 내용 확인이 필요하다.",
+      "category": "전력시장",
+      "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205786"
+    },
+    {
+      "id": "N20261204-2338",
       "issue_order": 3,
-      "title": "해상풍력 이어 육상풍력 입찰에도 공공주도형 시장 신설",
-      "summary": "한국에너지공단이 설명회에서 RPS 체계의 마지막 육상풍력 고정가격 경쟁입찰에 공공주도형 시장을 신설한다고 밝혔고, 상한가격 등은 입찰 공고 때 공개된다는 내용이다.",
-      "implication": "RPS 일몰과 계약시장 전환의 공식 절차가 진행되고 있어 바이오매스 수익에 미칠 영향을 지속 확인할 필요가 있다.",
-      "category": "정책·제도",
-      "url": "http://www.e2news.com/news/articleView.html?idxno=336711"
+      "title": "유가 급등은 예고편? 유럽發 ‘이것’ 대란, 올겨울 한국 경제 비상",
+      "summary": "유럽의 LNG 확보 경쟁으로 국내 발전 단가가 오를 수 있으며, 전쟁이 올겨울 이후로 장기화하면 LNG 도입 단가 상승이 부담이 될 수 있다는 내용이다.",
+      "implication": "LNG 도입단가 상승은 SMP와 당사 LNG 연료비에 영향을 줄 수 있어 동향 점검이 필요하다.",
+      "category": "LNG·에너지안보",
+      "url": "https://www.chosun.com/economy/money/2026/12/04/4FM4SP5TQJGWTO5ZQF4U2ZZG2U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
     }
   ]
 }
