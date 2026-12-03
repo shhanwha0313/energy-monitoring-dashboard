@@ -1,33 +1,33 @@
 ﻿{
-  "generated_at": "2026.12.03 02:38:18",
+  "generated_at": "2026.12.03 07:37:43",
   "base_date": "2026.12.03",
-  "total_articles": 1877,
-  "today_articles": 50,
+  "total_articles": 1888,
+  "today_articles": 61,
   "archive_articles": 1827,
   "important_articles": 5,
-  "normal_articles": 34,
-  "reference_articles": 11,
+  "normal_articles": 41,
+  "reference_articles": 15,
   "top_keywords": [
     "ESS",
-    "석유화학",
     "데이터센터",
-    "배출권",
-    "태양광"
+    "석유화학",
+    "12차 전기본",
+    "배출권"
   ],
   "priority_counts": {
     "중요": 5,
-    "보통": 34,
-    "참고": 11
+    "보통": 41,
+    "참고": 15
   },
   "category_counts": {
-    "탄소·ESG": 5,
-    "산업·고객": 8,
-    "정책·제도": 9,
-    "LNG·에너지안보": 7,
-    "AI·데이터센터": 6,
+    "탄소·ESG": 6,
+    "산업·고객": 9,
+    "정책·제도": 11,
+    "LNG·에너지안보": 8,
+    "계통·인프라": 11,
+    "AI·데이터센터": 9,
     "기타": 3,
-    "계통·인프라": 9,
-    "전력시장": 3
+    "전력시장": 4
   },
   "key_issues": [
     {
