@@ -1,32 +1,32 @@
 ﻿{
-  "generated_at": "2026.12.04 02:35:57",
+  "generated_at": "2026.12.04 07:35:52",
   "base_date": "2026.12.04",
-  "total_articles": 1910,
-  "today_articles": 47,
+  "total_articles": 1916,
+  "today_articles": 53,
   "archive_articles": 1863,
   "important_articles": 3,
-  "normal_articles": 33,
-  "reference_articles": 11,
+  "normal_articles": 38,
+  "reference_articles": 12,
   "top_keywords": [
     "데이터센터",
     "ESS",
     "석유화학",
     "여수산단",
-    "12차 전기본"
+    "호르무즈"
   ],
   "priority_counts": {
     "중요": 3,
-    "보통": 33,
-    "참고": 11
+    "보통": 38,
+    "참고": 12
   },
   "category_counts": {
-    "탄소·ESG": 6,
+    "탄소·ESG": 7,
     "산업·고객": 6,
-    "전력시장": 7,
+    "전력시장": 8,
+    "LNG·에너지안보": 9,
+    "계통·인프라": 6,
+    "정책·제도": 9,
     "AI·데이터센터": 6,
-    "계통·인프라": 5,
-    "LNG·에너지안보": 7,
-    "정책·제도": 8,
     "기타": 2
   },
   "key_issues": [
