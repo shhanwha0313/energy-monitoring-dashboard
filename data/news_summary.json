@@ -1,12 +1,12 @@
 ﻿{
-  "generated_at": "2026.12.03 21:37:56",
+  "generated_at": "2026.12.04 02:35:57",
   "base_date": "2026.12.04",
-  "total_articles": 1903,
-  "today_articles": 40,
+  "total_articles": 1910,
+  "today_articles": 47,
   "archive_articles": 1863,
-  "important_articles": 2,
-  "normal_articles": 30,
-  "reference_articles": 8,
+  "important_articles": 3,
+  "normal_articles": 33,
+  "reference_articles": 11,
   "top_keywords": [
     "데이터센터",
     "ESS",
@@ -15,24 +15,33 @@
     "12차 전기본"
   ],
   "priority_counts": {
-    "중요": 2,
-    "보통": 30,
-    "참고": 8
+    "중요": 3,
+    "보통": 33,
+    "참고": 11
   },
   "category_counts": {
-    "산업·고객": 5,
-    "전력시장": 6,
-    "LNG·에너지안보": 6,
-    "탄소·ESG": 5,
-    "AI·데이터센터": 5,
-    "정책·제도": 7,
-    "계통·인프라": 4,
+    "탄소·ESG": 6,
+    "산업·고객": 6,
+    "전력시장": 7,
+    "AI·데이터센터": 6,
+    "계통·인프라": 5,
+    "LNG·에너지안보": 7,
+    "정책·제도": 8,
     "기타": 2
   },
   "key_issues": [
     {
-      "id": "N20261203-2332",
+      "id": "N20261204-2346",
       "issue_order": 1,
+      "title": "널뛰던 탄소배출권, 정부가 '가격 울타리' 친다",
+      "summary": "정부가 배출권 시장 개입 방식을 '그때그때 판단'에서 '미리 정한 규칙'으로 바꾸는 방안을 마련해 10일까지 의견을 받고, 이달 중 확정해 내년 1월 배출권 경매부터 적용하겠다는 내용이다.",
+      "implication": "배출권 가격 변동 완화 규칙이 확정되면 당사 배출권 비용 전망과 관련 예산 수립에 반영할 필요가 있다.",
+      "category": "탄소·ESG",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=644900"
+    },
+    {
+      "id": "N20261203-2332",
+      "issue_order": 2,
       "title": "여수 석화 사업재편 1호 속도…4개 기업 동시 이사회",
       "summary": "롯데케미칼·한화솔루션·DL케미칼·여천NCC가 10일 동시 이사회를 열어 사업부문 분할과 현물출자 등 통합법인 설립 안건을 처리한다는 내용이다.",
       "implication": "여수 석유화학 고객사의 설비 구조조정이 구체화되는 단계로, 증기·전력 수요 변화 가능성을 점검할 필요가 있다.",
@@ -41,21 +50,12 @@
     },
     {
       "id": "N20261203-2331",
-      "issue_order": 2,
+      "issue_order": 3,
       "title": "지역별 전기요금 산정기준 마련 추진…송전비용·전력수급 반영",
       "summary": "정부가 전력계통운영업무에 관한 고시 일부개정안을 행정예고해 지역별 전기요금 산정기준에 송전비용과 전력수급을 반영하는 방안을 추진한다는 내용이다. 의견수렴은 14일까지 진행된다.",
       "implication": "지역별 요금 산정기준이 공식 절차에 들어간 만큼 LMP·지역별 요금의 당사 손익 영향 검토를 위해 개정안 내용 확인이 필요하다.",
       "category": "전력시장",
       "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205786"
-    },
-    {
-      "id": "N20261204-2338",
-      "issue_order": 3,
-      "title": "유가 급등은 예고편? 유럽發 ‘이것’ 대란, 올겨울 한국 경제 비상",
-      "summary": "유럽의 LNG 확보 경쟁으로 국내 발전 단가가 오를 수 있으며, 전쟁이 올겨울 이후로 장기화하면 LNG 도입 단가 상승이 부담이 될 수 있다는 내용이다.",
-      "implication": "LNG 도입단가 상승은 SMP와 당사 LNG 연료비에 영향을 줄 수 있어 동향 점검이 필요하다.",
-      "category": "LNG·에너지안보",
-      "url": "https://www.chosun.com/economy/money/2026/12/04/4FM4SP5TQJGWTO5ZQF4U2ZZG2U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
     }
   ]
 }
