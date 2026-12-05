@@ -1,60 +1,58 @@
 ﻿{
-  "generated_at": "2026.12.05 07:32:54",
-  "base_date": "2026.12.05",
-  "total_articles": 1935,
-  "today_articles": 34,
-  "archive_articles": 1901,
-  "important_articles": 2,
-  "normal_articles": 25,
-  "reference_articles": 7,
+  "generated_at": "2026.12.05 21:32:56",
+  "base_date": "2026.12.06",
+  "total_articles": 1937,
+  "today_articles": 12,
+  "archive_articles": 1925,
+  "important_articles": 0,
+  "normal_articles": 8,
+  "reference_articles": 4,
   "top_keywords": [
     "석유화학",
-    "ESS",
-    "데이터센터",
+    "RE100 산단",
+    "새만금",
     "여수",
-    "LNG 전환"
+    "AI 전력"
   ],
   "priority_counts": {
-    "중요": 2,
-    "보통": 25,
-    "참고": 7
+    "보통": 8,
+    "참고": 4
   },
   "category_counts": {
-    "산업·고객": 6,
-    "탄소·ESG": 5,
-    "계통·인프라": 6,
-    "LNG·에너지안보": 5,
-    "AI·데이터센터": 4,
-    "정책·제도": 4,
-    "전력시장": 4
+    "계통·인프라": 2,
+    "LNG·에너지안보": 1,
+    "산업·고객": 5,
+    "탄소·ESG": 1,
+    "AI·데이터센터": 2,
+    "전력시장": 1
   },
   "key_issues": [
     {
-      "id": "N20261204-2359",
-      "issue_order": 1,
-      "title": "\"감산 몰아치면 지역경제 박살\"…8년전 조선업처럼 석화 구하기",
-      "summary": "정부가 여수·서산·울산 석유화학 산단을 산업위기특별지역으로 지정하는 방안을 추진하며, 지정 문턱을 낮추기 위해 사업재편 시 정성평가와 지방세수 감소 지표 도입을 검토한다는 내용이다.",
-      "implication": "여수 석화 고객사의 설비 감축·구조조정이 가시화되면 당사 증기·전력 수요에 영향을 줄 수 있어 지정 요건과 지원책을 지속 확인할 필요가 있다.",
-      "category": "산업·고객",
-      "url": "https://www.mk.co.kr/article/12226412"
-    },
-    {
-      "id": "N20261204-2346",
-      "issue_order": 2,
-      "title": "널뛰던 탄소배출권, 정부가 '가격 울타리' 친다",
-      "summary": "정부가 배출권 시장 개입 방식을 '그때그때 판단'에서 '미리 정한 규칙'으로 바꾸는 방안을 마련해 10일까지 의견을 받고, 이달 중 확정해 내년 1월 배출권 경매부터 적용하겠다는 내용이다.",
-      "implication": "배출권 가격 변동 완화 규칙이 확정되면 당사 배출권 비용 전망과 관련 예산 수립에 반영할 필요가 있다.",
-      "category": "탄소·ESG",
-      "url": "https://www.seoulfn.com/news/articleView.html?idxno=644900"
-    },
-    {
       "id": "N20261205-2376",
-      "issue_order": 3,
+      "issue_order": 1,
       "title": "전기차 넘어 전력망으로⋯정부 ESS 예산 8095억원, K배터리 새 수요 기반",
       "summary": "정부가 내년 ESS 설치·구축 지원에 8000억원 이상(8095억원) 재정을 배정해 배터리 업계에 새로운 내수 기회가 열릴 전망이라는 내용이다.",
       "implication": "ESS 확대는 계통 혼잡과 SMP·LMP 환경 변화 요인이 될 수 있어 점검이 필요하다.",
       "category": "계통·인프라",
       "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=602767"
+    },
+    {
+      "id": "N20261205-2377",
+      "issue_order": 2,
+      "title": "호르무즈 해협서 미·이란 무력 공방 격화...종전 협상도 난항",
+      "summary": "호르무즈 해협을 둘러싼 미·이란 무력 공방이 격화되고 종전 협상도 난항이라는 내용이다.",
+      "implication": "LNG 도입·발전연료 가격에 영향을 줄 수 있는 공급 리스크로 모니터링이 필요하다.",
+      "category": "LNG·에너지안보",
+      "url": "https://www.m-economynews.com/news/article.html?no=74028"
+    },
+    {
+      "id": "N20261205-2375",
+      "issue_order": 3,
+      "title": "(설명자료)석유화학단지 대응특별지역 추진 관련 ...",
+      "summary": "정부가 석유화학단지 대응 특별지역 추진 관련 매일경제 보도는 사실과 다르다는 설명자료를 냈다는 내용이다.",
+      "implication": "여수 석화 고객사 지원책의 공식 입장 확인이 필요해 향후 지정요건 논의 동향을 지켜볼 필요가 있다.",
+      "category": "산업·고객",
+      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977306&call_from=naver_news"
     }
   ]
 }
