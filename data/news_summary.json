@@ -1,32 +1,32 @@
 ﻿{
-  "generated_at": "2026.12.05 02:32:56",
+  "generated_at": "2026.12.05 07:32:54",
   "base_date": "2026.12.05",
-  "total_articles": 1932,
-  "today_articles": 31,
+  "total_articles": 1935,
+  "today_articles": 34,
   "archive_articles": 1901,
   "important_articles": 2,
-  "normal_articles": 22,
+  "normal_articles": 25,
   "reference_articles": 7,
   "top_keywords": [
-    "데이터센터",
     "석유화학",
     "ESS",
-    "LNG 전환",
-    "RE100 산단"
+    "데이터센터",
+    "여수",
+    "LNG 전환"
   ],
   "priority_counts": {
     "중요": 2,
-    "보통": 22,
+    "보통": 25,
     "참고": 7
   },
   "category_counts": {
-    "산업·고객": 5,
+    "산업·고객": 6,
     "탄소·ESG": 5,
+    "계통·인프라": 6,
+    "LNG·에너지안보": 5,
     "AI·데이터센터": 4,
-    "계통·인프라": 5,
     "정책·제도": 4,
-    "전력시장": 4,
-    "LNG·에너지안보": 4
+    "전력시장": 4
   },
   "key_issues": [
     {
@@ -48,13 +48,13 @@
       "url": "https://www.seoulfn.com/news/articleView.html?idxno=644900"
     },
     {
-      "id": "N20261205-2371",
+      "id": "N20261205-2376",
       "issue_order": 3,
-      "title": "현대차 새만금 8.9조…내년에 'AI·태양광·그린수소' 첫삽",
-      "summary": "현대차가 새만금에 8.9조원을 투자해 내년 AI·태양광·그린수소 사업에 착수하며, RE100 산업단지는 연내 특별법 통과와 내년 초 지정을 목표로 추진된다는 내용이다.",
-      "implication": "군산 인접 새만금의 대규모 투자와 RE100 산단 지정은 지역 전력·열 수요와 당사 바이오매스 CCU 사업 환경에 영향을 줄 수 있다.",
-      "category": "산업·고객",
-      "url": "https://www.newsis.com/view/NISX20261203_0003893976"
+      "title": "전기차 넘어 전력망으로⋯정부 ESS 예산 8095억원, K배터리 새 수요 기반",
+      "summary": "정부가 내년 ESS 설치·구축 지원에 8000억원 이상(8095억원) 재정을 배정해 배터리 업계에 새로운 내수 기회가 열릴 전망이라는 내용이다.",
+      "implication": "ESS 확대는 계통 혼잡과 SMP·LMP 환경 변화 요인이 될 수 있어 점검이 필요하다.",
+      "category": "계통·인프라",
+      "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=602767"
     }
   ]
 }

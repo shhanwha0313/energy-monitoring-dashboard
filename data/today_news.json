@@ -44,6 +44,72 @@
     "issue_order": 2
   },
   {
+    "id": "N20261205-2376",
+    "date": "2026.12.05",
+    "datetime": "2026.12.05 15:30",
+    "title": "전기차 넘어 전력망으로⋯정부 ESS 예산 8095억원, K배터리 새 수요 기반",
+    "source": "오토데일리",
+    "priority": "보통",
+    "category": "계통·인프라",
+    "detail_category": "ESS 예산",
+    "summary": "정부가 내년 ESS 설치·구축 지원에 8000억원 이상(8095억원) 재정을 배정해 배터리 업계에 새로운 내수 기회가 열릴 전망이라는 내용이다.",
+    "implication": "ESS 확대는 계통 혼잡과 SMP·LMP 환경 변화 요인이 될 수 있어 점검이 필요하다.",
+    "tags": [
+      "ESS",
+      "예산",
+      "중앙계약시장"
+    ],
+    "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=602767",
+    "is_today": "Y",
+    "display_order": 3,
+    "is_key_issue": "Y",
+    "issue_order": 3
+  },
+  {
+    "id": "N20261205-2377",
+    "date": "2026.12.05",
+    "datetime": "2026.12.05 14:48",
+    "title": "호르무즈 해협서 미·이란 무력 공방 격화...종전 협상도 난항",
+    "source": "m-economynews",
+    "priority": "보통",
+    "category": "LNG·에너지안보",
+    "detail_category": "호르무즈 리스크",
+    "summary": "호르무즈 해협을 둘러싼 미·이란 무력 공방이 격화되고 종전 협상도 난항이라는 내용이다.",
+    "implication": "LNG 도입·발전연료 가격에 영향을 줄 수 있는 공급 리스크로 모니터링이 필요하다.",
+    "tags": [
+      "호르무즈",
+      "미·이란",
+      "에너지 가격"
+    ],
+    "url": "https://www.m-economynews.com/news/article.html?no=74028",
+    "is_today": "Y",
+    "display_order": 4,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261205-2375",
+    "date": "2026.12.05",
+    "datetime": "2026.12.05 13:11",
+    "title": "(설명자료)석유화학단지 대응특별지역 추진 관련 ...",
+    "source": "정책브리핑",
+    "priority": "보통",
+    "category": "산업·고객",
+    "detail_category": "석유화학 구조조정",
+    "summary": "정부가 석유화학단지 대응 특별지역 추진 관련 매일경제 보도는 사실과 다르다는 설명자료를 냈다는 내용이다.",
+    "implication": "여수 석화 고객사 지원책의 공식 입장 확인이 필요해 향후 지정요건 논의 동향을 지켜볼 필요가 있다.",
+    "tags": [
+      "석유화학",
+      "산업위기대응특별지역",
+      "여수"
+    ],
+    "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977306&call_from=naver_news",
+    "is_today": "Y",
+    "display_order": 5,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
     "id": "N20261205-2371",
     "date": "2026.12.05",
     "datetime": "2026.12.05 10:36",
@@ -61,9 +127,9 @@
     ],
     "url": "https://www.newsis.com/view/NISX20261203_0003893976",
     "is_today": "Y",
-    "display_order": 3,
-    "is_key_issue": "Y",
-    "issue_order": 3
+    "display_order": 6,
+    "is_key_issue": "N",
+    "issue_order": 9999
   },
   {
     "id": "N20261205-2372",
@@ -83,7 +149,7 @@
     ],
     "url": "https://zdnet.co.kr/view/?no=20261205100616",
     "is_today": "Y",
-    "display_order": 4,
+    "display_order": 7,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -105,7 +171,7 @@
     ],
     "url": "http://www.newskr.kr/news/articleView.html?idxno=108578",
     "is_today": "Y",
-    "display_order": 5,
+    "display_order": 8,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -127,7 +193,7 @@
     ],
     "url": "https://www.thepublic.kr/news/articleView.html?idxno=329936",
     "is_today": "Y",
-    "display_order": 6,
+    "display_order": 9,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -149,7 +215,7 @@
     ],
     "url": "https://biz.heraldcorp.com/article/10959475?ref=naver",
     "is_today": "Y",
-    "display_order": 7,
+    "display_order": 10,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -171,7 +237,7 @@
     ],
     "url": "https://www.greened.kr/news/articleView.html?idxno=356311",
     "is_today": "Y",
-    "display_order": 8,
+    "display_order": 11,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -193,7 +259,7 @@
     ],
     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730718&ref=A",
     "is_today": "Y",
-    "display_order": 9,
+    "display_order": 12,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -215,7 +281,7 @@
     ],
     "url": "http://www.e2news.com/news/articleView.html?idxno=336806",
     "is_today": "Y",
-    "display_order": 10,
+    "display_order": 13,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -237,7 +303,7 @@
     ],
     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350244.html",
     "is_today": "Y",
-    "display_order": 11,
+    "display_order": 14,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -259,7 +325,7 @@
     ],
     "url": "https://www.dailian.co.kr/news/view/1723509/?sc=Naver",
     "is_today": "Y",
-    "display_order": 12,
+    "display_order": 15,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -281,7 +347,7 @@
     ],
     "url": "https://www.fnnews.com/news/202612041450032033",
     "is_today": "Y",
-    "display_order": 13,
+    "display_order": 16,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -302,7 +368,7 @@
     ],
     "url": "https://h21.hani.co.kr/arti/society/environment/60271.html",
     "is_today": "Y",
-    "display_order": 14,
+    "display_order": 17,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -324,7 +390,7 @@
     ],
     "url": "http://www.e-platform.net/news/articleView.html?idxno=107614",
     "is_today": "Y",
-    "display_order": 15,
+    "display_order": 18,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -346,7 +412,7 @@
     ],
     "url": "https://www.newsis.com/view/NISX20261204_0003895521",
     "is_today": "Y",
-    "display_order": 16,
+    "display_order": 19,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -368,7 +434,7 @@
     ],
     "url": "https://www.vegannews.co.kr/news/article.html?no=416171",
     "is_today": "Y",
-    "display_order": 17,
+    "display_order": 20,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -389,7 +455,7 @@
     ],
     "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230351",
     "is_today": "Y",
-    "display_order": 18,
+    "display_order": 21,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -411,7 +477,7 @@
     ],
     "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205817",
     "is_today": "Y",
-    "display_order": 19,
+    "display_order": 22,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -433,7 +499,7 @@
     ],
     "url": "https://www.dt.co.kr/article/12098841?ref=naver",
     "is_today": "Y",
-    "display_order": 20,
+    "display_order": 23,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -455,7 +521,7 @@
     ],
     "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51832",
     "is_today": "Y",
-    "display_order": 21,
+    "display_order": 24,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -477,7 +543,7 @@
     ],
     "url": "https://www.electimes.com/news/articleView.html?idxno=375653",
     "is_today": "Y",
-    "display_order": 22,
+    "display_order": 25,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -499,7 +565,7 @@
     ],
     "url": "https://www.chosun.com/economy/money/2026/12/04/4FM4SP5TQJGWTO5ZQF4U2ZZG2U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
     "is_today": "Y",
-    "display_order": 23,
+    "display_order": 26,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -521,7 +587,7 @@
     ],
     "url": "https://www.vegannews.co.kr/news/article.html?no=415835",
     "is_today": "Y",
-    "display_order": 24,
+    "display_order": 27,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -543,7 +609,7 @@
     ],
     "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205856",
     "is_today": "Y",
-    "display_order": 25,
+    "display_order": 28,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -565,7 +631,7 @@
     ],
     "url": "https://www.kpinews.kr/newsView/1065559210585708",
     "is_today": "Y",
-    "display_order": 26,
+    "display_order": 29,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -587,7 +653,7 @@
     ],
     "url": "https://www.ikbc.co.kr/article/view/kbc202612040084",
     "is_today": "Y",
-    "display_order": 27,
+    "display_order": 30,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -609,7 +675,7 @@
     ],
     "url": "https://www.etoday.co.kr/news/view/2657016",
     "is_today": "Y",
-    "display_order": 28,
+    "display_order": 31,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -631,7 +697,7 @@
     ],
     "url": "https://www.newsis.com/view/NISX20261204_0003895698",
     "is_today": "Y",
-    "display_order": 29,
+    "display_order": 32,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -653,7 +719,7 @@
     ],
     "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612021059509480101093",
     "is_today": "Y",
-    "display_order": 30,
+    "display_order": 33,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -675,7 +741,7 @@
     ],
     "url": "https://www.gasnews.com/news/articleView.html?idxno=128011",
     "is_today": "Y",
-    "display_order": 31,
+    "display_order": 34,
     "is_key_issue": "N",
     "issue_order": 9999
   }
