@@ -44,6 +44,116 @@
     "issue_order": 2
   },
   {
+    "id": "N20261205-2371",
+    "date": "2026.12.05",
+    "datetime": "2026.12.05 10:36",
+    "title": "현대차 새만금 8.9조…내년에 'AI·태양광·그린수소' 첫삽",
+    "source": "뉴시스",
+    "priority": "보통",
+    "category": "산업·고객",
+    "detail_category": "새만금 RE100 산단",
+    "summary": "현대차가 새만금에 8.9조원을 투자해 내년 AI·태양광·그린수소 사업에 착수하며, RE100 산업단지는 연내 특별법 통과와 내년 초 지정을 목표로 추진된다는 내용이다.",
+    "implication": "군산 인접 새만금의 대규모 투자와 RE100 산단 지정은 지역 전력·열 수요와 당사 바이오매스 CCU 사업 환경에 영향을 줄 수 있다.",
+    "tags": [
+      "새만금",
+      "RE100 산단",
+      "메가특구"
+    ],
+    "url": "https://www.newsis.com/view/NISX20261203_0003893976",
+    "is_today": "Y",
+    "display_order": 3,
+    "is_key_issue": "Y",
+    "issue_order": 3
+  },
+  {
+    "id": "N20261205-2372",
+    "date": "2026.12.05",
+    "datetime": "2026.12.05 10:09",
+    "title": "RE100 산단, 전력만 바꿔서는 부족...탄소 데이터 요건 담아야",
+    "source": "지디넷코리아",
+    "priority": "보통",
+    "category": "탄소·ESG",
+    "detail_category": "RE100 산단",
+    "summary": "RE100 산단은 전력 전환만으로는 부족하며 시간 단위 계량과 d-MRV 체계를 포함한 탄소 데이터 요건을 담아야 한다는 주장이다.",
+    "implication": "RE100 산단 제도 설계에서 탄소 데이터 요건이 반영될 경우 산단 내 에너지 공급사업자의 대응 과제가 될 수 있다.",
+    "tags": [
+      "RE100 산단",
+      "탄소 데이터",
+      "d-MRV"
+    ],
+    "url": "https://zdnet.co.kr/view/?no=20261205100616",
+    "is_today": "Y",
+    "display_order": 4,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261205-2373",
+    "date": "2026.12.05",
+    "datetime": "2026.12.05 09:12",
+    "title": "여수상의, '석유화학' 불황 극복·지역경제 상생에 힘 모은다",
+    "source": "뉴스케이알",
+    "priority": "보통",
+    "category": "산업·고객",
+    "detail_category": "여수 석유화학",
+    "summary": "여수상공회의소가 석유화학산업 침체로 어려운 지역기업의 경쟁력 강화와 지역경제 활성화를 위한 상생 행보에 나섰다는 내용이다.",
+    "implication": "여수 산단 고객사 업황 부진 대응 동향으로, 지역 열·전력 수요 변화를 가늠하는 참고 자료이다.",
+    "tags": [
+      "여수",
+      "석유화학",
+      "지역경제"
+    ],
+    "url": "http://www.newskr.kr/news/articleView.html?idxno=108578",
+    "is_today": "Y",
+    "display_order": 5,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261205-2370",
+    "date": "2026.12.05",
+    "datetime": "2026.12.05 09:10",
+    "title": "화려한 빅테크 MOU 이면의 현실적 장벽…AI 데이터센터 '착공 문턱' 높다",
+    "source": "더퍼블릭",
+    "priority": "보통",
+    "category": "AI·데이터센터",
+    "detail_category": "데이터센터 전력계통",
+    "summary": "빅테크 데이터센터 투자 MOU 발표와 달리 실제 본계약·착공까지는 전력계통 확보 등 현실적 장벽이 높고 계통 여력이 넉넉지 않다는 내용이다.",
+    "implication": "데이터센터 전력공급 모델 검토 시 계통 제약이 사업 추진의 핵심 변수임을 고려할 필요가 있다.",
+    "tags": [
+      "데이터센터",
+      "전력계통",
+      "착공"
+    ],
+    "url": "https://www.thepublic.kr/news/articleView.html?idxno=329936",
+    "is_today": "Y",
+    "display_order": 6,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261205-2369",
+    "date": "2026.12.05",
+    "datetime": "2026.12.05 07:01",
+    "title": "“공급과잉 여전”⋯정부 주도 석화 구조조정 속도 붙었지만, 업계 신용...",
+    "source": "헤럴드경제",
+    "priority": "보통",
+    "category": "산업·고객",
+    "detail_category": "석유화학 구조조정",
+    "summary": "정부 주도 석유화학 구조조정이 본격화했지만 신용평가사들이 연말 정기평가에서 주요 석유화학 기업의 신용등급을 잇달아 하향하고 있다는 내용이다.",
+    "implication": "여수 석유화학 고객사의 재무 악화는 증기·전력 수요와 대금 회수 측면에서 점검이 필요하다.",
+    "tags": [
+      "석유화학",
+      "구조조정",
+      "신용등급"
+    ],
+    "url": "https://biz.heraldcorp.com/article/10959475?ref=naver",
+    "is_today": "Y",
+    "display_order": 7,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
     "id": "N20261204-2362",
     "date": "2026.12.04",
     "datetime": "2026.12.04 22:06",
@@ -61,9 +171,9 @@
     ],
     "url": "https://www.greened.kr/news/articleView.html?idxno=356311",
     "is_today": "Y",
-    "display_order": 3,
-    "is_key_issue": "Y",
-    "issue_order": 3
+    "display_order": 8,
+    "is_key_issue": "N",
+    "issue_order": 9999
   },
   {
     "id": "N20261204-2365",
@@ -83,7 +193,7 @@
     ],
     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730718&ref=A",
     "is_today": "Y",
-    "display_order": 4,
+    "display_order": 9,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -105,7 +215,7 @@
     ],
     "url": "http://www.e2news.com/news/articleView.html?idxno=336806",
     "is_today": "Y",
-    "display_order": 5,
+    "display_order": 10,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -127,7 +237,7 @@
     ],
     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350244.html",
     "is_today": "Y",
-    "display_order": 6,
+    "display_order": 11,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -149,7 +259,7 @@
     ],
     "url": "https://www.dailian.co.kr/news/view/1723509/?sc=Naver",
     "is_today": "Y",
-    "display_order": 7,
+    "display_order": 12,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -171,7 +281,7 @@
     ],
     "url": "https://www.fnnews.com/news/202612041450032033",
     "is_today": "Y",
-    "display_order": 8,
+    "display_order": 13,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -192,7 +302,7 @@
     ],
     "url": "https://h21.hani.co.kr/arti/society/environment/60271.html",
     "is_today": "Y",
-    "display_order": 9,
+    "display_order": 14,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -214,7 +324,7 @@
     ],
     "url": "http://www.e-platform.net/news/articleView.html?idxno=107614",
     "is_today": "Y",
-    "display_order": 10,
+    "display_order": 15,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -236,7 +346,7 @@
     ],
     "url": "https://www.newsis.com/view/NISX20261204_0003895521",
     "is_today": "Y",
-    "display_order": 11,
+    "display_order": 16,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -258,7 +368,7 @@
     ],
     "url": "https://www.vegannews.co.kr/news/article.html?no=416171",
     "is_today": "Y",
-    "display_order": 12,
+    "display_order": 17,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -279,7 +389,7 @@
     ],
     "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230351",
     "is_today": "Y",
-    "display_order": 13,
+    "display_order": 18,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -301,7 +411,7 @@
     ],
     "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205817",
     "is_today": "Y",
-    "display_order": 14,
+    "display_order": 19,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -323,7 +433,7 @@
     ],
     "url": "https://www.dt.co.kr/article/12098841?ref=naver",
     "is_today": "Y",
-    "display_order": 15,
+    "display_order": 20,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -345,7 +455,7 @@
     ],
     "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51832",
     "is_today": "Y",
-    "display_order": 16,
+    "display_order": 21,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -367,7 +477,7 @@
     ],
     "url": "https://www.electimes.com/news/articleView.html?idxno=375653",
     "is_today": "Y",
-    "display_order": 17,
+    "display_order": 22,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -389,7 +499,7 @@
     ],
     "url": "https://www.chosun.com/economy/money/2026/12/04/4FM4SP5TQJGWTO5ZQF4U2ZZG2U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
     "is_today": "Y",
-    "display_order": 18,
+    "display_order": 23,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -411,7 +521,29 @@
     ],
     "url": "https://www.vegannews.co.kr/news/article.html?no=415835",
     "is_today": "Y",
-    "display_order": 19,
+    "display_order": 24,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261205-2374",
+    "date": "2026.12.05",
+    "datetime": "2026.12.05 08:18",
+    "title": "한전, AI 기반 가상발전소 시장 공략… 'VPPLive' 사업화 본격화",
+    "source": "에너지데일리",
+    "priority": "참고",
+    "category": "전력시장",
+    "detail_category": "가상발전소(VPP)",
+    "summary": "한전이 분산된 태양광·풍력·ESS를 통합 운영하는 AI 기반 가상발전소 'VPPLive' 사업화를 본격화한다는 내용이다.",
+    "implication": "분산자원 통합 운영 시장이 확대되면 분산에너지 사업자의 유연성 자원 활용 방안 검토에 참고할 수 있다.",
+    "tags": [
+      "VPP",
+      "한전",
+      "분산자원"
+    ],
+    "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205856",
+    "is_today": "Y",
+    "display_order": 25,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -433,7 +565,7 @@
     ],
     "url": "https://www.kpinews.kr/newsView/1065559210585708",
     "is_today": "Y",
-    "display_order": 20,
+    "display_order": 26,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -455,7 +587,7 @@
     ],
     "url": "https://www.ikbc.co.kr/article/view/kbc202612040084",
     "is_today": "Y",
-    "display_order": 21,
+    "display_order": 27,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -477,7 +609,7 @@
     ],
     "url": "https://www.etoday.co.kr/news/view/2657016",
     "is_today": "Y",
-    "display_order": 22,
+    "display_order": 28,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -499,7 +631,7 @@
     ],
     "url": "https://www.newsis.com/view/NISX20261204_0003895698",
     "is_today": "Y",
-    "display_order": 23,
+    "display_order": 29,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -521,7 +653,7 @@
     ],
     "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612021059509480101093",
     "is_today": "Y",
-    "display_order": 24,
+    "display_order": 30,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -543,7 +675,7 @@
     ],
     "url": "https://www.gasnews.com/news/articleView.html?idxno=128011",
     "is_today": "Y",
-    "display_order": 25,
+    "display_order": 31,
     "is_key_issue": "N",
     "issue_order": 9999
   }

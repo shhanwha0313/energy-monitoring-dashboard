@@ -1,32 +1,32 @@
 ﻿{
-  "generated_at": "2026.12.04 21:35:49",
+  "generated_at": "2026.12.05 02:32:56",
   "base_date": "2026.12.05",
-  "total_articles": 1926,
-  "today_articles": 25,
+  "total_articles": 1932,
+  "today_articles": 31,
   "archive_articles": 1901,
   "important_articles": 2,
-  "normal_articles": 17,
-  "reference_articles": 6,
+  "normal_articles": 22,
+  "reference_articles": 7,
   "top_keywords": [
+    "데이터센터",
+    "석유화학",
     "ESS",
     "LNG 전환",
-    "데이터센터",
-    "배출권거래제",
-    "산업용 전기요금"
+    "RE100 산단"
   ],
   "priority_counts": {
     "중요": 2,
-    "보통": 17,
-    "참고": 6
+    "보통": 22,
+    "참고": 7
   },
   "category_counts": {
-    "산업·고객": 2,
-    "탄소·ESG": 4,
+    "산업·고객": 5,
+    "탄소·ESG": 5,
+    "AI·데이터센터": 4,
     "계통·인프라": 5,
     "정책·제도": 4,
-    "전력시장": 3,
-    "LNG·에너지안보": 4,
-    "AI·데이터센터": 3
+    "전력시장": 4,
+    "LNG·에너지안보": 4
   },
   "key_issues": [
     {
@@ -48,13 +48,13 @@
       "url": "https://www.seoulfn.com/news/articleView.html?idxno=644900"
     },
     {
-      "id": "N20261204-2362",
+      "id": "N20261205-2371",
       "issue_order": 3,
-      "title": "한전·수자원공사에 7500억원 출자…첨단산업 인프라 투자 부담 커진 공...",
-      "summary": "정부가 한전·수자원공사에 7500억원을 출자하고, 송전단 ESS 구축에 5724억원, 비수도권 첨단산업 변전소 구축에 658억원을 편성했다는 내용이다.",
-      "implication": "송전단 ESS 확대는 계통 혼잡과 지역 가격 신호에 영향을 줄 수 있어 SMP·LMP 영향 검토 시 참고할 만하다.",
-      "category": "계통·인프라",
-      "url": "https://www.greened.kr/news/articleView.html?idxno=356311"
+      "title": "현대차 새만금 8.9조…내년에 'AI·태양광·그린수소' 첫삽",
+      "summary": "현대차가 새만금에 8.9조원을 투자해 내년 AI·태양광·그린수소 사업에 착수하며, RE100 산업단지는 연내 특별법 통과와 내년 초 지정을 목표로 추진된다는 내용이다.",
+      "implication": "군산 인접 새만금의 대규모 투자와 RE100 산단 지정은 지역 전력·열 수요와 당사 바이오매스 CCU 사업 환경에 영향을 줄 수 있다.",
+      "category": "산업·고객",
+      "url": "https://www.newsis.com/view/NISX20261203_0003893976"
     }
   ]
 }
