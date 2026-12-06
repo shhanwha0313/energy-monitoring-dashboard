@@ -1,58 +1,59 @@
 ﻿{
-  "generated_at": "2026.12.05 21:32:56",
+  "generated_at": "2026.12.06 02:34:10",
   "base_date": "2026.12.06",
-  "total_articles": 1937,
-  "today_articles": 12,
+  "total_articles": 1945,
+  "today_articles": 20,
   "archive_articles": 1925,
   "important_articles": 0,
-  "normal_articles": 8,
-  "reference_articles": 4,
+  "normal_articles": 15,
+  "reference_articles": 5,
   "top_keywords": [
     "석유화학",
     "RE100 산단",
-    "새만금",
-    "여수",
-    "AI 전력"
+    "구조조정",
+    "데이터센터",
+    "새만금"
   ],
   "priority_counts": {
-    "보통": 8,
-    "참고": 4
+    "보통": 15,
+    "참고": 5
   },
   "category_counts": {
+    "전력시장": 2,
+    "탄소·ESG": 2,
+    "산업·고객": 7,
+    "LNG·에너지안보": 3,
+    "AI·데이터센터": 3,
     "계통·인프라": 2,
-    "LNG·에너지안보": 1,
-    "산업·고객": 5,
-    "탄소·ESG": 1,
-    "AI·데이터센터": 2,
-    "전력시장": 1
+    "정책·제도": 1
   },
   "key_issues": [
     {
-      "id": "N20261205-2376",
+      "id": "N20261206-2382",
       "issue_order": 1,
-      "title": "전기차 넘어 전력망으로⋯정부 ESS 예산 8095억원, K배터리 새 수요 기반",
-      "summary": "정부가 내년 ESS 설치·구축 지원에 8000억원 이상(8095억원) 재정을 배정해 배터리 업계에 새로운 내수 기회가 열릴 전망이라는 내용이다.",
-      "implication": "ESS 확대는 계통 혼잡과 SMP·LMP 환경 변화 요인이 될 수 있어 점검이 필요하다.",
-      "category": "계통·인프라",
-      "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=602767"
+      "title": "'롤러코스터 겨울 날씨' 예고…겨울철 전력수급 안정성 시험대",
+      "summary": "롤러코스터 겨울 날씨가 예고된 가운데 최대전력 수요가 상한 전망인 96GW까지 늘어도 공급 여력을 확보할 수 있는지 겨울철 전력수급 안정성이 시험대에 올랐다는 내용이다.",
+      "implication": "겨울철 수급 상황은 SMP 변동과 발전·열 수요에 영향을 주므로 동향을 참고할 만하다.",
+      "category": "전력시장",
+      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1432592"
     },
     {
-      "id": "N20261205-2377",
+      "id": "N20261206-2380",
       "issue_order": 2,
-      "title": "호르무즈 해협서 미·이란 무력 공방 격화...종전 협상도 난항",
-      "summary": "호르무즈 해협을 둘러싼 미·이란 무력 공방이 격화되고 종전 협상도 난항이라는 내용이다.",
-      "implication": "LNG 도입·발전연료 가격에 영향을 줄 수 있는 공급 리스크로 모니터링이 필요하다.",
-      "category": "LNG·에너지안보",
-      "url": "https://www.m-economynews.com/news/article.html?no=74028"
+      "title": "속도 못 내는 재생에너지 보급…내년 전망도 밝지 않다",
+      "summary": "RPS를 대체할 계약시장이 도입되면서 고정가격계약 경쟁입찰에 탈락하면 현물시장 REC 판매로 수익을 확보하던 기존 방식이 달라져 재생에너지 보급 속도가 더디고 내년 전망도 밝지 않다는 내용이다.",
+      "implication": "RPS 폐지·계약시장 전환은 군산 바이오매스 REC 수익 구조에 직결되므로 입찰 조건 변화를 지속 점검할 필요가 있다.",
+      "category": "탄소·ESG",
+      "url": "https://www.ekn.kr/web/view.php?key=20261204029308889"
     },
     {
-      "id": "N20261205-2375",
+      "id": "N20261206-2384",
       "issue_order": 3,
-      "title": "(설명자료)석유화학단지 대응특별지역 추진 관련 ...",
-      "summary": "정부가 석유화학단지 대응 특별지역 추진 관련 매일경제 보도는 사실과 다르다는 설명자료를 냈다는 내용이다.",
-      "implication": "여수 석화 고객사 지원책의 공식 입장 확인이 필요해 향후 지정요건 논의 동향을 지켜볼 필요가 있다.",
+      "title": "조계원, 여수 국가예산 8,542억 원 역대 최대 확보",
+      "summary": "석유화학 불황으로 산업위기선제대응지역에 지정된 여수산단에서 K-화학산업 대전환 사업 등을 포함해 여수 국가예산이 역대 최대인 8,542억원 확보됐다는 내용이다.",
+      "implication": "여수산단 고부가·친환경 전환 지원은 고객사 업황과 열·전력 수요 변화에 연결될 수 있다.",
       "category": "산업·고객",
-      "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977306&call_from=naver_news"
+      "url": "http://www.kjdaily.com/article.php?aid=1796513314694537054"
     }
   ]
 }

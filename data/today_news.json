@@ -1,5 +1,159 @@
 ﻿[
   {
+    "id": "N20261206-2382",
+    "date": "2026.12.06",
+    "datetime": "2026.12.06 11:00",
+    "title": "'롤러코스터 겨울 날씨' 예고…겨울철 전력수급 안정성 시험대",
+    "source": "한국일보",
+    "priority": "보통",
+    "category": "전력시장",
+    "detail_category": "겨울철 전력수급",
+    "summary": "롤러코스터 겨울 날씨가 예고된 가운데 최대전력 수요가 상한 전망인 96GW까지 늘어도 공급 여력을 확보할 수 있는지 겨울철 전력수급 안정성이 시험대에 올랐다는 내용이다.",
+    "implication": "겨울철 수급 상황은 SMP 변동과 발전·열 수요에 영향을 주므로 동향을 참고할 만하다.",
+    "tags": [
+      "겨울철 전력수급",
+      "최대전력",
+      "재생에너지"
+    ],
+    "url": "https://daily.hankooki.com/news/articleView.html?idxno=1432592",
+    "is_today": "Y",
+    "display_order": 1,
+    "is_key_issue": "Y",
+    "issue_order": 1
+  },
+  {
+    "id": "N20261206-2380",
+    "date": "2026.12.06",
+    "datetime": "2026.12.06 09:00",
+    "title": "속도 못 내는 재생에너지 보급…내년 전망도 밝지 않다",
+    "source": "에너지경제",
+    "priority": "보통",
+    "category": "탄소·ESG",
+    "detail_category": "RPS·REC 계약시장",
+    "summary": "RPS를 대체할 계약시장이 도입되면서 고정가격계약 경쟁입찰에 탈락하면 현물시장 REC 판매로 수익을 확보하던 기존 방식이 달라져 재생에너지 보급 속도가 더디고 내년 전망도 밝지 않다는 내용이다.",
+    "implication": "RPS 폐지·계약시장 전환은 군산 바이오매스 REC 수익 구조에 직결되므로 입찰 조건 변화를 지속 점검할 필요가 있다.",
+    "tags": [
+      "RPS",
+      "계약시장",
+      "REC"
+    ],
+    "url": "https://www.ekn.kr/web/view.php?key=20261204029308889",
+    "is_today": "Y",
+    "display_order": 2,
+    "is_key_issue": "Y",
+    "issue_order": 2
+  },
+  {
+    "id": "N20261206-2384",
+    "date": "2026.12.06",
+    "datetime": "2026.12.06 08:32",
+    "title": "조계원, 여수 국가예산 8,542억 원 역대 최대 확보",
+    "source": "광주일보",
+    "priority": "보통",
+    "category": "산업·고객",
+    "detail_category": "여수산단 예산",
+    "summary": "석유화학 불황으로 산업위기선제대응지역에 지정된 여수산단에서 K-화학산업 대전환 사업 등을 포함해 여수 국가예산이 역대 최대인 8,542억원 확보됐다는 내용이다.",
+    "implication": "여수산단 고부가·친환경 전환 지원은 고객사 업황과 열·전력 수요 변화에 연결될 수 있다.",
+    "tags": [
+      "여수산단",
+      "산업위기지역",
+      "국가예산"
+    ],
+    "url": "http://www.kjdaily.com/article.php?aid=1796513314694537054",
+    "is_today": "Y",
+    "display_order": 3,
+    "is_key_issue": "Y",
+    "issue_order": 3
+  },
+  {
+    "id": "N20261206-2386",
+    "date": "2026.12.06",
+    "datetime": "2026.12.06 08:02",
+    "title": "원룸 가스비 80% '도매요금'…2년 넘게 묶인 사이 미수금...",
+    "source": "청년일보",
+    "priority": "보통",
+    "category": "LNG·에너지안보",
+    "detail_category": "가스 도매요금",
+    "summary": "가스공사의 도시가스 도매요금이 2년 넘게 묶인 사이 미수금이 쌓이고 있다는 내용이다.",
+    "implication": "미수금 누적은 향후 가스요금 인상 압력으로 이어질 수 있어 LNG 연료비 전망에 참고할 만하다.",
+    "tags": [
+      "도매요금",
+      "미수금",
+      "가스공사"
+    ],
+    "url": "https://www.youthdaily.co.kr/news/article.html?no=230782",
+    "is_today": "Y",
+    "display_order": 4,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261206-2381",
+    "date": "2026.12.06",
+    "datetime": "2026.12.06 07:03",
+    "title": "반도체 부지·전력·용수 밑그림 그렸다…삼전닉스 입주 협약 초읽기",
+    "source": "뉴스1",
+    "priority": "보통",
+    "category": "AI·데이터센터",
+    "detail_category": "호남 반도체 산단 전력공급",
+    "summary": "호남 반도체 산단 내 변전소는 내년 1월, 송전선로는 내년 6월 착공을 목표로 하며 2028년 말까지 1단계 전력 3.1GW 공급 기반을 확보한다는 구상이라는 내용이다.",
+    "implication": "호남권 대규모 반도체 산단의 전력수요와 계통 보강은 남부권 전력수급과 당사 설비 이용률에 영향을 줄 수 있는 요인이다.",
+    "tags": [
+      "호남 반도체",
+      "변전소",
+      "3.1GW"
+    ],
+    "url": "https://www.news1.kr/local/gwangju-jeonnam/6376391",
+    "is_today": "Y",
+    "display_order": 5,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261206-2385",
+    "date": "2026.12.06",
+    "datetime": "2026.12.06 07:02",
+    "title": "호주, 자국 가스 수요 먼저 챙긴다…LNG 국내 조달 변수",
+    "source": "더구루",
+    "priority": "보통",
+    "category": "LNG·에너지안보",
+    "detail_category": "LNG 도입",
+    "summary": "호주 정부가 내수 가스 수요를 우선하며 LNG 수출 규제를 강화해 한국의 1위 LNG 수입국인 호주산 물량의 조달 여건 변화가 예상된다는 내용이다.",
+    "implication": "발전용 LNG 도입 여건 변화는 LNG 전환을 추진하는 여수 발전 연료 조달에 영향을 줄 수 있다.",
+    "tags": [
+      "호주",
+      "LNG 수출 규제",
+      "도입"
+    ],
+    "url": "https://www.theguru.co.kr/news/article.html?no=110582",
+    "is_today": "Y",
+    "display_order": 6,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261206-2383",
+    "date": "2026.12.06",
+    "datetime": "2026.12.06 06:00",
+    "title": "관세 지원에도 석화 적자 누적…구조조정 압박 가중",
+    "source": "디지털타임스",
+    "priority": "보통",
+    "category": "산업·고객",
+    "detail_category": "석유화학 구조조정",
+    "summary": "정부가 내년 88개 품목에 9278억원 규모의 관세 지원을 하지만 주요 석유화학 기업의 3분기 영업손실이 이어지며 강도 높은 구조조정 압박이 커지고 있다는 내용이다.",
+    "implication": "여수산단 석유화학 고객사의 가동·구조조정 동향은 당사 증기·전력 판매에 직접 영향을 줄 수 있다.",
+    "tags": [
+      "석유화학",
+      "구조조정",
+      "관세 지원"
+    ],
+    "url": "https://www.dt.co.kr/article/12098998?ref=naver",
+    "is_today": "Y",
+    "display_order": 7,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
     "id": "N20261205-2376",
     "date": "2026.12.05",
     "datetime": "2026.12.05 15:30",
@@ -17,9 +171,9 @@
     ],
     "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=602767",
     "is_today": "Y",
-    "display_order": 1,
-    "is_key_issue": "Y",
-    "issue_order": 1
+    "display_order": 8,
+    "is_key_issue": "N",
+    "issue_order": 9999
   },
   {
     "id": "N20261205-2377",
@@ -39,9 +193,9 @@
     ],
     "url": "https://www.m-economynews.com/news/article.html?no=74028",
     "is_today": "Y",
-    "display_order": 2,
-    "is_key_issue": "Y",
-    "issue_order": 2
+    "display_order": 9,
+    "is_key_issue": "N",
+    "issue_order": 9999
   },
   {
     "id": "N20261205-2375",
@@ -61,9 +215,9 @@
     ],
     "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977306&call_from=naver_news",
     "is_today": "Y",
-    "display_order": 3,
-    "is_key_issue": "Y",
-    "issue_order": 3
+    "display_order": 10,
+    "is_key_issue": "N",
+    "issue_order": 9999
   },
   {
     "id": "N20261205-2371",
@@ -83,7 +237,7 @@
     ],
     "url": "https://www.newsis.com/view/NISX20261203_0003893976",
     "is_today": "Y",
-    "display_order": 4,
+    "display_order": 11,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -105,7 +259,7 @@
     ],
     "url": "https://zdnet.co.kr/view/?no=20261205100616",
     "is_today": "Y",
-    "display_order": 5,
+    "display_order": 12,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -127,7 +281,7 @@
     ],
     "url": "http://www.newskr.kr/news/articleView.html?idxno=108578",
     "is_today": "Y",
-    "display_order": 6,
+    "display_order": 13,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -149,7 +303,7 @@
     ],
     "url": "https://www.thepublic.kr/news/articleView.html?idxno=329936",
     "is_today": "Y",
-    "display_order": 7,
+    "display_order": 14,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -171,7 +325,29 @@
     ],
     "url": "https://biz.heraldcorp.com/article/10959475?ref=naver",
     "is_today": "Y",
-    "display_order": 8,
+    "display_order": 15,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261206-2387",
+    "date": "2026.12.06",
+    "datetime": "2026.12.06 06:03",
+    "title": "재생에너지 최대 약점 '변동성'…태양광·풍력 섞으면 줄어든다",
+    "source": "연합뉴스",
+    "priority": "참고",
+    "category": "정책·제도",
+    "detail_category": "12차 전기본·데이터센터",
+    "summary": "플랜잇이 12차 전기본의 2040년 데이터센터 순증 전력수요 84.9TWh를 LNG가 아닌 재생에너지로 충당하면 LNG 소비를 줄일 수 있다고 분석했다는 내용이다.",
+    "implication": "전기본에서 LNG와 재생에너지의 역할 논의를 가늠할 참고 자료다.",
+    "tags": [
+      "12차 전기본",
+      "데이터센터",
+      "LNG"
+    ],
+    "url": "https://www.yna.co.kr/view/AKR20261204110500530?input=1195m",
+    "is_today": "Y",
+    "display_order": 16,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -193,7 +369,7 @@
     ],
     "url": "http://www.4th.kr/news/articleView.html?idxno=2123517",
     "is_today": "Y",
-    "display_order": 9,
+    "display_order": 17,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -215,7 +391,7 @@
     ],
     "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890765",
     "is_today": "Y",
-    "display_order": 10,
+    "display_order": 18,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -237,7 +413,7 @@
     ],
     "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205856",
     "is_today": "Y",
-    "display_order": 11,
+    "display_order": 19,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -259,7 +435,7 @@
     ],
     "url": "https://www.kpinews.kr/newsView/1065559210585708",
     "is_today": "Y",
-    "display_order": 12,
+    "display_order": 20,
     "is_key_issue": "N",
     "issue_order": 9999
   }
