@@ -1,5 +1,95 @@
 ﻿[
   {
+    "id": "N20261206-2390",
+    "date": "2026.12.06",
+    "datetime": "2026.12.06 15:30",
+    "title": "LNG 대신 석탄 땐 한 해…‘탄소비용’ 쌓인다",
+    "source": "경향신문",
+    "priority": "보통",
+    "category": "LNG·에너지안보",
+    "detail_category": "석탄·LNG 발전 비용",
+    "summary": "중동 전쟁으로 LNG 가격이 급등해 석탄발전이 늘면서 발전공기업의 배출권 부채가 3배 넘게 불었지만, 탄소비용을 감안해도 석탄발전이 LNG보다 저렴했다는 내용이다.",
+    "implication": "연료 간 경제성과 탄소비용 구조는 당사 석탄 LNG 전환 및 가동 방식 검토 시 고려할 변수다.",
+    "tags": [
+      "LNG 가격",
+      "석탄발전",
+      "배출권 부채"
+    ],
+    "url": "https://www.khan.co.kr/article/202612061530001",
+    "is_today": "Y",
+    "display_order": 1,
+    "is_key_issue": "Y",
+    "issue_order": 1
+  },
+  {
+    "id": "N20261206-2391",
+    "date": "2026.12.06",
+    "datetime": "2026.12.06 14:06",
+    "title": "‘최후의 보루’ LPG 가격도 빨간불…무서운 겨울이 온다",
+    "source": "경향신문",
+    "priority": "보통",
+    "category": "LNG·에너지안보",
+    "detail_category": "LPG·나프타 수급",
+    "summary": "나프타분해시설 셧다운 위기 때 LPG로 원료를 대체했던 석유화학 업계에 LPG 가격마저 오르며 겨울철 우려가 커지고 있다는 내용이다.",
+    "implication": "원료 가격 부담은 여수 석유화학 고객사의 가동률과 당사 열·전력 판매에 영향을 줄 수 있다.",
+    "tags": [
+      "LPG",
+      "나프타",
+      "석유화학",
+      "겨울"
+    ],
+    "url": "https://www.khan.co.kr/article/202612061406001",
+    "is_today": "Y",
+    "display_order": 2,
+    "is_key_issue": "Y",
+    "issue_order": 2
+  },
+  {
+    "id": "N20261206-2389",
+    "date": "2026.12.06",
+    "datetime": "2026.12.06 13:49",
+    "title": "LG화학 '여수·대산 패키지 재편' 난항…석화 구조조정 해 넘기나",
+    "source": "이데일리",
+    "priority": "보통",
+    "category": "산업·고객",
+    "detail_category": "석유화학 구조조정",
+    "summary": "LG화학이 GS칼텍스에 여수·대산 사업장을 연계한 패키지 재편을 제안했으나 GS칼텍스가 대산 참여에 부정적이어서 협상이 난항이라는 내용이다.",
+    "implication": "여수산단 석유화학 고객사의 재편 지연·가동 변화는 당사 증기·전력 수요에 직결되므로 협상 추이를 확인할 필요가 있다.",
+    "tags": [
+      "LG화학",
+      "GS칼텍스",
+      "여수",
+      "구조조정"
+    ],
+    "url": "https://www.edaily.co.kr/News/Read?newsId=01495686645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "is_today": "Y",
+    "display_order": 3,
+    "is_key_issue": "Y",
+    "issue_order": 3
+  },
+  {
+    "id": "N20261206-2388",
+    "date": "2026.12.06",
+    "datetime": "2026.12.06 13:00",
+    "title": "요금으로 균형발전까지 하겠다는 정부",
+    "source": "m-i.kr",
+    "priority": "보통",
+    "category": "정책·제도",
+    "detail_category": "지역별 차등요금",
+    "summary": "산업용 전기요금 지역별 차등제도의 연내 확정을 앞두고 인하 폭 확대, 권역 재구분, 발전소 밀집지역 혜택 확대 요구가 이어지고 있다는 내용이다.",
+    "implication": "지역별 요금 확정 방향이 여수·군산 고객사의 전기요금과 당사 LMP 손익 검토에 영향을 줄 수 있어 확정안을 점검할 필요가 있다.",
+    "tags": [
+      "지역별 차등요금",
+      "산업용 전기요금",
+      "권역"
+    ],
+    "url": "https://www.m-i.kr/news/articleView.html?idxno=2027495",
+    "is_today": "Y",
+    "display_order": 4,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
     "id": "N20261206-2382",
     "date": "2026.12.06",
     "datetime": "2026.12.06 11:00",
@@ -17,9 +107,9 @@
     ],
     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1432592",
     "is_today": "Y",
-    "display_order": 1,
-    "is_key_issue": "Y",
-    "issue_order": 1
+    "display_order": 5,
+    "is_key_issue": "N",
+    "issue_order": 9999
   },
   {
     "id": "N20261206-2380",
@@ -39,9 +129,9 @@
     ],
     "url": "https://www.ekn.kr/web/view.php?key=20261204029308889",
     "is_today": "Y",
-    "display_order": 2,
-    "is_key_issue": "Y",
-    "issue_order": 2
+    "display_order": 6,
+    "is_key_issue": "N",
+    "issue_order": 9999
   },
   {
     "id": "N20261206-2384",
@@ -61,9 +151,9 @@
     ],
     "url": "http://www.kjdaily.com/article.php?aid=1796513314694537054",
     "is_today": "Y",
-    "display_order": 3,
-    "is_key_issue": "Y",
-    "issue_order": 3
+    "display_order": 7,
+    "is_key_issue": "N",
+    "issue_order": 9999
   },
   {
     "id": "N20261206-2386",
@@ -83,7 +173,7 @@
     ],
     "url": "https://www.youthdaily.co.kr/news/article.html?no=230782",
     "is_today": "Y",
-    "display_order": 4,
+    "display_order": 8,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -105,7 +195,7 @@
     ],
     "url": "https://www.news1.kr/local/gwangju-jeonnam/6376391",
     "is_today": "Y",
-    "display_order": 5,
+    "display_order": 9,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -127,7 +217,7 @@
     ],
     "url": "https://www.theguru.co.kr/news/article.html?no=110582",
     "is_today": "Y",
-    "display_order": 6,
+    "display_order": 10,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -149,7 +239,7 @@
     ],
     "url": "https://www.dt.co.kr/article/12098998?ref=naver",
     "is_today": "Y",
-    "display_order": 7,
+    "display_order": 11,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -171,7 +261,7 @@
     ],
     "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=602767",
     "is_today": "Y",
-    "display_order": 8,
+    "display_order": 12,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -193,7 +283,7 @@
     ],
     "url": "https://www.m-economynews.com/news/article.html?no=74028",
     "is_today": "Y",
-    "display_order": 9,
+    "display_order": 13,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -215,7 +305,7 @@
     ],
     "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977306&call_from=naver_news",
     "is_today": "Y",
-    "display_order": 10,
+    "display_order": 14,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -237,7 +327,7 @@
     ],
     "url": "https://www.newsis.com/view/NISX20261203_0003893976",
     "is_today": "Y",
-    "display_order": 11,
+    "display_order": 15,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -259,7 +349,7 @@
     ],
     "url": "https://zdnet.co.kr/view/?no=20261205100616",
     "is_today": "Y",
-    "display_order": 12,
+    "display_order": 16,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -281,7 +371,7 @@
     ],
     "url": "http://www.newskr.kr/news/articleView.html?idxno=108578",
     "is_today": "Y",
-    "display_order": 13,
+    "display_order": 17,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -303,7 +393,7 @@
     ],
     "url": "https://www.thepublic.kr/news/articleView.html?idxno=329936",
     "is_today": "Y",
-    "display_order": 14,
+    "display_order": 18,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -325,7 +415,29 @@
     ],
     "url": "https://biz.heraldcorp.com/article/10959475?ref=naver",
     "is_today": "Y",
-    "display_order": 15,
+    "display_order": 19,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261206-2392",
+    "date": "2026.12.06",
+    "datetime": "2026.12.06 15:52",
+    "title": "울산의 신형 보일러",
+    "source": "글로벌이코노믹",
+    "priority": "참고",
+    "category": "정책·제도",
+    "detail_category": "산업용 SMR 열공급",
+    "summary": "울산·여수·대산 석유화학단지가 SMR을 무탄소 열(증기) 공급원으로 검토할 이유를 다룬 칼럼이라는 내용이다.",
+    "implication": "산업단지 증기 공급 대체 수단으로 SMR이 거론되는 점은 장기적 경쟁 요인으로 참고할 만하다.",
+    "tags": [
+      "SMR",
+      "증기",
+      "석유화학단지"
+    ],
+    "url": "https://www.g-enews.com/view.php?ud=202612061401188110c3b051da3b_1",
+    "is_today": "Y",
+    "display_order": 20,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -347,7 +459,7 @@
     ],
     "url": "https://www.yna.co.kr/view/AKR20261204110500530?input=1195m",
     "is_today": "Y",
-    "display_order": 16,
+    "display_order": 21,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -369,7 +481,7 @@
     ],
     "url": "http://www.4th.kr/news/articleView.html?idxno=2123517",
     "is_today": "Y",
-    "display_order": 17,
+    "display_order": 22,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -391,7 +503,7 @@
     ],
     "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890765",
     "is_today": "Y",
-    "display_order": 18,
+    "display_order": 23,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -413,7 +525,7 @@
     ],
     "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205856",
     "is_today": "Y",
-    "display_order": 19,
+    "display_order": 24,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -435,7 +547,7 @@
     ],
     "url": "https://www.kpinews.kr/newsView/1065559210585708",
     "is_today": "Y",
-    "display_order": 20,
+    "display_order": 25,
     "is_key_issue": "N",
     "issue_order": 9999
   }
