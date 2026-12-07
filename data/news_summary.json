@@ -1,37 +1,46 @@
 ﻿{
-  "generated_at": "2026.12.06 21:33:44",
-  "base_date": "2026.12.06",
-  "total_articles": 1958,
-  "today_articles": 22,
+  "generated_at": "2026.12.07 02:35:29",
+  "base_date": "2026.12.07",
+  "total_articles": 1972,
+  "today_articles": 36,
   "archive_articles": 1936,
-  "important_articles": 1,
-  "normal_articles": 16,
+  "important_articles": 2,
+  "normal_articles": 29,
   "reference_articles": 5,
   "top_keywords": [
+    "LNG 가격",
     "석유화학",
-    "구조조정",
-    "나프타",
-    "데이터센터",
-    "여수산단"
+    "CCUS",
+    "ESS",
+    "계약시장"
   ],
   "priority_counts": {
-    "중요": 1,
-    "보통": 16,
+    "중요": 2,
+    "보통": 29,
     "참고": 5
   },
   "category_counts": {
-    "산업·고객": 5,
-    "정책·제도": 4,
-    "계통·인프라": 2,
-    "전력시장": 3,
-    "탄소·ESG": 2,
-    "LNG·에너지안보": 4,
+    "탄소·ESG": 4,
+    "산업·고객": 7,
+    "LNG·에너지안보": 7,
+    "계통·인프라": 4,
+    "전력시장": 5,
+    "정책·제도": 7,
     "AI·데이터센터": 2
   },
   "key_issues": [
     {
-      "id": "N20261206-2393",
+      "id": "N20261207-2401",
       "issue_order": 1,
+      "title": "KTR 개발 CCUS 분야 온실가스 감축 방법론, 국내 1호 국가 배출권거래제...",
+      "summary": "KTR이 개발한 CCUS 분야 온실가스 감축 방법론이 국내 1호 국가 배출권거래제 외부사업 방법론으로 등록됐다는 내용이다.",
+      "implication": "CCUS 감축실적이 배출권 외부사업으로 인정되는 절차가 시작돼, 군산 바이오매스 CCU 추진 시 사업성 검토에 참고할 수 있다.",
+      "category": "탄소·ESG",
+      "url": "https://zdnet.co.kr/view/?no=20261207072947"
+    },
+    {
+      "id": "N20261206-2393",
+      "issue_order": 2,
       "title": "'여수 1호' 석화재편 타결…차등배당·독립이사가 묘수",
       "summary": "여수 1호 사업재편에 참여하는 롯데케미칼·한화솔루션·DL케미칼·여천NCC가 통합법인 신설을 위한 최종 의견 조율을 마치고 재편이 타결됐다는 내용이다.",
       "implication": "여수산단 주요 고객사의 설비 재편 확정은 증기·전력 수요 구조에 직접 영향을 줄 수 있어 고객사별 가동 계획 확인이 필요하다.",
@@ -39,22 +48,13 @@
       "url": "https://www.hankyung.com/article/2026120623651"
     },
     {
-      "id": "N20261206-2396",
-      "issue_order": 2,
-      "title": "에너지 공공성 관점에서 바람직한 발전공기업 통합 방안",
-      "summary": "재생에너지 전환을 위해 발전설비뿐 아니라 송배전망·ESS·계통 안정성 투자가 필요하다는 관점에서 발전공기업 통합 방안을 다룬 기고라는 내용이다.",
-      "implication": "발전공기업 구조 개편 논의는 전력시장 경쟁 구도 변화 가능성 차원에서 모니터링할 만하다.",
-      "category": "정책·제도",
-      "url": "http://www.e-platform.net/news/articleView.html?idxno=107632"
-    },
-    {
-      "id": "N20261206-2395",
+      "id": "N20261207-2414",
       "issue_order": 3,
-      "title": "한전 345kV 송전선로 설명회 진통…곡성 주민 반발",
-      "summary": "한전이 전력계통 과부하 해소를 위한 345kV 송전선로 설명회를 열었으나 곡성 주민이 반발했다는 내용이다.",
-      "implication": "송전망 건설 지연은 계통 혼잡과 지역별 가격(LMP) 논의에 영향을 줄 수 있다.",
-      "category": "계통·인프라",
-      "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1319459"
+      "title": "호르무즈 해협 봉쇄에 유조선 용선료 104만 달러·보험료 40배 폭등",
+      "summary": "호르무즈 해협 봉쇄 속에 유조선 용선료가 104만 달러, 보험료가 40배까지 폭등해 물류·에너지 시장 긴장이 최고조라는 내용이다.",
+      "implication": "중동 리스크 장기화는 LNG 도입가와 석화 고객사 원료 수급에 계속 부담이 될 수 있다.",
+      "category": "LNG·에너지안보",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3774187"
     }
   ]
 }
