@@ -1,37 +1,46 @@
 ﻿{
-  "generated_at": "2026.12.08 07:34:59",
-  "base_date": "2026.12.08",
-  "total_articles": 2018,
-  "today_articles": 60,
-  "archive_articles": 1958,
-  "important_articles": 3,
-  "normal_articles": 49,
-  "reference_articles": 8,
+  "generated_at": "2026.12.08 21:37:38",
+  "base_date": "2026.12.09",
+  "total_articles": 2029,
+  "today_articles": 34,
+  "archive_articles": 1995,
+  "important_articles": 2,
+  "normal_articles": 27,
+  "reference_articles": 5,
   "top_keywords": [
-    "ESS",
     "12차 전기본",
-    "AI 데이터센터",
     "LNG",
-    "LNG 가격"
+    "계통",
+    "무상할당",
+    "미국산 LNG"
   ],
   "priority_counts": {
-    "중요": 3,
-    "보통": 49,
-    "참고": 8
+    "중요": 2,
+    "보통": 27,
+    "참고": 5
   },
   "category_counts": {
-    "LNG·에너지안보": 9,
-    "산업·고객": 9,
-    "탄소·ESG": 7,
-    "AI·데이터센터": 5,
-    "정책·제도": 15,
-    "계통·인프라": 8,
-    "전력시장": 7
+    "산업·고객": 5,
+    "LNG·에너지안보": 7,
+    "정책·제도": 7,
+    "AI·데이터센터": 4,
+    "전력시장": 2,
+    "계통·인프라": 4,
+    "탄소·ESG": 5
   },
   "key_issues": [
     {
-      "id": "N20261208-2450",
+      "id": "N20261208-2461",
       "issue_order": 1,
+      "title": "여수국가산단 석유화학 4개사 ‘사업재편’ 합의…NCC 연간 139만t 감축...",
+      "summary": "여수국가산단 석유화학 4개사(여천NCC·롯데케미칼·한화솔루션·DL케미칼)가 통합법인 설립의 주요 쟁점에 합의해 NCC 생산능력을 연 139만t 감축하는 '여수 1호 프로젝트'가 구체화되고 있다는 내용이다.",
+      "implication": "여수 주요 고객사의 NCC 감축·통합이 본격화되면 당사 증기·전력 수요 구조에 영향을 줄 수 있어 고객별 가동 계획을 점검할 필요가 있다.",
+      "category": "산업·고객",
+      "url": "https://www.geconomy.co.kr/news/article.html?no=326710"
+    },
+    {
+      "id": "N20261208-2450",
+      "issue_order": 2,
       "title": "가스공사, 카타르에너지와 4년간 LNG 구매 계약⋯주로 미국산",
       "summary": "한국가스공사가 카타르에너지와 4년간 매년 160만t의 LNG를 구매하는 계약을 체결했고, 물량은 주로 미국산이라는 내용이다.",
       "implication": "발전용 LNG 도입선 다변화와 중동 리스크 완화 여부가 LNG 전환 설비의 연료 수급·가격에 미칠 영향을 점검할 필요가 있다.",
@@ -39,22 +48,13 @@
       "url": "https://www.etoday.co.kr/news/view/2658360"
     },
     {
-      "id": "N20261207-2425",
-      "issue_order": 2,
-      "title": "여수산단 첫 사업 재편 타결…'통합법인'출범·139만 톤 감산",
-      "summary": "여수산단 첫 사업재편안이 정부 승인 5개월 만에 최종 타결돼 롯데케미칼·한화솔루션 등이 통합법인을 출범하고 139만 톤을 감산한다는 내용이다.",
-      "implication": "여수 석유화학 고객사의 설비 감축과 통합법인 출범은 당사 증기·전력 수요와 공급계약 조건에 직접 영향을 줄 수 있어 고객사별 가동 계획 확인이 필요하다.",
-      "category": "산업·고객",
-      "url": "https://ysmbc.co.kr/NewsArticle/1549138"
-    },
-    {
-      "id": "N20261207-2401",
+      "id": "N20261209-2468",
       "issue_order": 3,
-      "title": "KTR 개발 CCUS 분야 온실가스 감축 방법론, 국내 1호 국가 배출권거래제...",
-      "summary": "KTR이 개발한 CCUS 분야 온실가스 감축 방법론이 국내 1호 국가 배출권거래제 외부사업 방법론으로 등록됐다는 내용이다.",
-      "implication": "CCUS 감축실적이 배출권 외부사업으로 인정되는 절차가 시작돼, 군산 바이오매스 CCU 추진 시 사업성 검토에 참고할 수 있다.",
-      "category": "탄소·ESG",
-      "url": "https://zdnet.co.kr/view/?no=20261207072947"
+      "title": "중국 남북 기온 역전에 냉난방 전력 급증…석탄 현물가 50% 뛰었다",
+      "summary": "중국의 냉난방 전력 수요 급증으로 석탄 현물가가 50% 올랐고 LNG 조달 비용 상승으로 아시아 석탄 발전이 늘었다는 내용이다.",
+      "implication": "연료 시장 변동은 SMP와 연료비에 영향을 줄 수 있어 연료 가격 흐름을 모니터링할 필요가 있다.",
+      "category": "LNG·에너지안보",
+      "url": "https://www.g-enews.com/view.php?ud=2026120818124375442bd56fbc3c_1"
     }
   ]
 }
