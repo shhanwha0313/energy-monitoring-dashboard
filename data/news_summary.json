@@ -1,32 +1,32 @@
 ﻿{
-  "generated_at": "2026.12.07 21:36:57",
+  "generated_at": "2026.12.08 02:35:06",
   "base_date": "2026.12.08",
-  "total_articles": 1996,
-  "today_articles": 38,
+  "total_articles": 2007,
+  "today_articles": 49,
   "archive_articles": 1958,
   "important_articles": 2,
-  "normal_articles": 32,
-  "reference_articles": 4,
+  "normal_articles": 40,
+  "reference_articles": 7,
   "top_keywords": [
     "ESS",
+    "LNG",
     "LNG 가격",
     "여수",
-    "AI 데이터센터",
-    "CCUS"
+    "한전"
   ],
   "priority_counts": {
     "중요": 2,
-    "보통": 32,
-    "참고": 4
+    "보통": 40,
+    "참고": 7
   },
   "category_counts": {
-    "산업·고객": 6,
-    "탄소·ESG": 3,
-    "LNG·에너지안보": 5,
-    "전력시장": 6,
-    "정책·제도": 10,
-    "계통·인프라": 5,
-    "AI·데이터센터": 3
+    "산업·고객": 7,
+    "탄소·ESG": 5,
+    "계통·인프라": 6,
+    "AI·데이터센터": 4,
+    "정책·제도": 13,
+    "전력시장": 7,
+    "LNG·에너지안보": 7
   },
   "key_issues": [
     {
@@ -48,13 +48,13 @@
       "url": "https://zdnet.co.kr/view/?no=20261207072947"
     },
     {
-      "id": "N20261208-2434",
+      "id": "N20261208-2442",
       "issue_order": 3,
-      "title": "고가 LNG에 亞 ‘석탄 회귀’… 유럽은 ‘고비용 LNG 구매’ 내몰려",
-      "summary": "중동 LNG 공급망 붕괴로 가스 가격이 치솟자 아시아는 석탄으로 회귀하고 유럽은 고비용 LNG 구매에 내몰린다는 내용이다.",
-      "implication": "고가 LNG가 지속되면 당사 LNG 발전·열요금 원가 부담과 석탄 전환 판단에 영향을 줄 수 있다.",
-      "category": "LNG·에너지안보",
-      "url": "https://www.g-enews.com/view.php?ud=2026120717401638090c8c1c064d_1"
+      "title": "산업부 \"연말연초 원유 수요 대비 85% 확보…나프타는 100%\"",
+      "summary": "산업부가 연말연초 원유 수요 대비 85%, 나프타는 100% 이상을 확보했다고 밝혔고, 호르무즈 해협 등지의 유조선 피격 사례가 변수로 거론된다는 내용이다.",
+      "implication": "나프타 확보는 여수 석유화학 고객사의 가동 안정성과 증기·전력 수요 유지에 연결되는 사안이다.",
+      "category": "산업·고객",
+      "url": "https://www.yna.co.kr/view/AKR20261208066000003?input=1195m"
     }
   ]
 }
