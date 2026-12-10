@@ -1,31 +1,31 @@
 ﻿{
-  "generated_at": "2026.12.10 02:37:04",
+  "generated_at": "2026.12.10 07:35:14",
   "base_date": "2026.12.10",
-  "total_articles": 2082,
-  "today_articles": 55,
+  "total_articles": 2089,
+  "today_articles": 62,
   "archive_articles": 2027,
   "important_articles": 2,
-  "normal_articles": 43,
-  "reference_articles": 10,
+  "normal_articles": 48,
+  "reference_articles": 12,
   "top_keywords": [
-    "12차 전기본",
     "LNG",
+    "12차 전기본",
+    "ESS",
     "산업용 전기요금",
-    "AI 데이터센터",
-    "ESS"
+    "AI 데이터센터"
   ],
   "priority_counts": {
     "중요": 2,
-    "보통": 43,
-    "참고": 10
+    "보통": 48,
+    "참고": 12
   },
   "category_counts": {
     "산업·고객": 8,
-    "정책·제도": 14,
+    "정책·제도": 16,
+    "탄소·ESG": 10,
+    "계통·인프라": 6,
+    "전력시장": 4,
     "LNG·에너지안보": 13,
-    "탄소·ESG": 8,
-    "계통·인프라": 4,
-    "전력시장": 3,
     "AI·데이터센터": 3,
     "기타": 2
   },
@@ -49,13 +49,13 @@
       "url": "https://www.etnews.com/20261209000024"
     },
     {
-      "id": "N20261210-2521",
+      "id": "N20261210-2529",
       "issue_order": 3,
-      "title": "\"영하 163℃ LNG 폐냉열, 전력·청정수소 생산 에너지원으로\"",
-      "summary": "고려대 연구팀이 LNG 재기화 과정의 폐냉열로 전기와 저탄소 수소를 동시에 생산하는 기술을 제시했다는 내용이다.",
-      "implication": "당사가 검토 중인 LNG 냉열발전의 기술 참고 사례가 될 수 있다.",
-      "category": "LNG·에너지안보",
-      "url": "http://www.popcornnews.net/news/articleView.html?idxno=143593"
+      "title": "재생열·히트펌프 결합한 차세대 지역난방 청사진 모색…한국지역난방...",
+      "summary": "한국지역난방공사가 재생열과 히트펌프를 결합한 저온 열공급 방식의 차세대 지역난방 전환 방향을 산학연 전문가와 논의했다는 내용이다.",
+      "implication": "집단에너지 업계의 저탄소 열공급 전환 방향을 당사 중장기 열원 전략 검토에 참고할 수 있다.",
+      "category": "정책·제도",
+      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97261"
     }
   ]
 }
