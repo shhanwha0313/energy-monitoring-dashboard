@@ -1,32 +1,32 @@
 ﻿{
-  "generated_at": "2026.12.11 02:36:14",
+  "generated_at": "2026.12.11 07:36:46",
   "base_date": "2026.12.11",
-  "total_articles": 2096,
-  "today_articles": 28,
+  "total_articles": 2104,
+  "today_articles": 36,
   "archive_articles": 2068,
   "important_articles": 1,
-  "normal_articles": 22,
-  "reference_articles": 5,
+  "normal_articles": 29,
+  "reference_articles": 6,
   "top_keywords": [
     "ESS",
-    "LMP",
-    "산업용 전기요금",
-    "송전망",
-    "재생열"
+    "재생열",
+    "12차 전기본",
+    "AI 데이터센터",
+    "LMP"
   ],
   "priority_counts": {
     "중요": 1,
-    "보통": 22,
-    "참고": 5
+    "보통": 29,
+    "참고": 6
   },
   "category_counts": {
-    "산업·고객": 1,
+    "산업·고객": 3,
+    "계통·인프라": 6,
+    "정책·제도": 9,
+    "AI·데이터센터": 3,
+    "탄소·ESG": 6,
     "LNG·에너지안보": 6,
-    "계통·인프라": 5,
-    "AI·데이터센터": 2,
-    "전력시장": 3,
-    "정책·제도": 7,
-    "탄소·ESG": 4
+    "전력시장": 3
   },
   "key_issues": [
     {
@@ -39,22 +39,22 @@
       "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892935"
     },
     {
-      "id": "N20261211-2537",
+      "id": "N20261211-2546",
       "issue_order": 2,
-      "title": "호르무즈 해협 유조선 공격에 원유 수송망 흔들…국제유가 공급 불안 재...",
-      "summary": "호르무즈 해협 인근 유조선 공격으로 원유 수송망이 흔들리며 국제유가 공급 불안이 재부각됐다는 내용이다.",
-      "implication": "중동 리스크 지속은 발전용 LNG 도입가격과 연료비 변동으로 이어질 수 있어 모니터링이 필요하다.",
-      "category": "LNG·에너지안보",
-      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261211010004653"
+      "title": "전력거래소, 국내 첫 태양광 단지 제어기 개발·전압제어 원격시험 성공",
+      "summary": "전력거래소가 국내 첫 태양광 단지 제어기를 개발해 계통연계 전압제어 기준 충족 여부를 원격으로 검증하는 데 성공했다는 내용이다.",
+      "implication": "인버터 기반 설비의 계통 전압 유지 능력 검증은 그리드코드 개편 논의와 연계해 살펴볼 수 있다.",
+      "category": "계통·인프라",
+      "url": "https://zdnet.co.kr/view/?no=20261211155411"
     },
     {
-      "id": "N20261211-2534",
+      "id": "N20261211-2542",
       "issue_order": 3,
-      "title": "전력망 지원금으로 태양광 건설…고창 주민 연 13억 소득 첫 사업",
-      "summary": "전력망 건설 지원금을 재원으로 주민협동조합이 태양광 사업을 하고 수익을 나누는 '계통햇빛소득마을' 1호 사업이 고창에서 추진된다는 내용이다.",
-      "implication": "송전망 건설 지연 해소를 위한 정부 대책으로, 계통 확충 속도와 지역 전력 수급 여건 변화를 가늠하는 참고가 된다.",
-      "category": "계통·인프라",
-      "url": "https://www.news1.kr/economy/trend/6383429"
+      "title": "GS건설, 여수 발전소 건설 우협 선정···에너지 플랜트 사업 확대 기회",
+      "summary": "GS건설이 여수 발전소 건설 사업의 우선협상대상자로 선정돼 에너지 플랜트 사업 확대 기회를 맞았다는 내용이다.",
+      "implication": "여수 지역 신규 발전설비 건설 동향으로 향후 지역 전력·열 공급 구도 변화 가능성을 확인할 필요가 있다.",
+      "category": "산업·고객",
+      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750504"
     }
   ]
 }
