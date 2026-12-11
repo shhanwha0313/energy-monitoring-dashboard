@@ -1,32 +1,32 @@
 ﻿{
-  "generated_at": "2026.12.11 07:36:46",
-  "base_date": "2026.12.11",
-  "total_articles": 2104,
-  "today_articles": 36,
-  "archive_articles": 2068,
+  "generated_at": "2026.12.11 21:34:49",
+  "base_date": "2026.12.12",
+  "total_articles": 2117,
+  "today_articles": 29,
+  "archive_articles": 2088,
   "important_articles": 1,
-  "normal_articles": 29,
+  "normal_articles": 22,
   "reference_articles": 6,
   "top_keywords": [
-    "ESS",
-    "재생열",
     "12차 전기본",
+    "송전망",
     "AI 데이터센터",
-    "LMP"
+    "배출권거래제",
+    "원전 공론화"
   ],
   "priority_counts": {
     "중요": 1,
-    "보통": 29,
+    "보통": 22,
     "참고": 6
   },
   "category_counts": {
-    "산업·고객": 3,
-    "계통·인프라": 6,
-    "정책·제도": 9,
-    "AI·데이터센터": 3,
-    "탄소·ESG": 6,
-    "LNG·에너지안보": 6,
-    "전력시장": 3
+    "산업·고객": 6,
+    "탄소·ESG": 4,
+    "전력시장": 3,
+    "정책·제도": 5,
+    "계통·인프라": 4,
+    "AI·데이터센터": 5,
+    "LNG·에너지안보": 2
   },
   "key_issues": [
     {
@@ -39,22 +39,22 @@
       "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892935"
     },
     {
-      "id": "N20261211-2546",
+      "id": "N20261212-2552",
       "issue_order": 2,
-      "title": "전력거래소, 국내 첫 태양광 단지 제어기 개발·전압제어 원격시험 성공",
-      "summary": "전력거래소가 국내 첫 태양광 단지 제어기를 개발해 계통연계 전압제어 기준 충족 여부를 원격으로 검증하는 데 성공했다는 내용이다.",
-      "implication": "인버터 기반 설비의 계통 전압 유지 능력 검증은 그리드코드 개편 논의와 연계해 살펴볼 수 있다.",
-      "category": "계통·인프라",
-      "url": "https://zdnet.co.kr/view/?no=20261211155411"
+      "title": "한국의 환경·에너지 제도가 美 통상 족쇄로…K철강, '배출권 상...",
+      "summary": "미국이 한국 배출권거래제의 무상할당 일부를 상계관세 대상 보조금으로 판단했고, 쟁점은 표준할당 97%와 전량할당 100%의 차액이며 전량할당 기업 504곳이 관련된다는 내용이다.",
+      "implication": "무상할당 제도가 통상 이슈로 번질 경우 배출권 할당 방식 변화 가능성을 점검할 필요가 있다.",
+      "category": "탄소·ESG",
+      "url": "https://www.the-today.com/news/articleView.html?idxno=94970"
     },
     {
-      "id": "N20261211-2542",
+      "id": "N20261212-2554",
       "issue_order": 3,
-      "title": "GS건설, 여수 발전소 건설 우협 선정···에너지 플랜트 사업 확대 기회",
-      "summary": "GS건설이 여수 발전소 건설 사업의 우선협상대상자로 선정돼 에너지 플랜트 사업 확대 기회를 맞았다는 내용이다.",
-      "implication": "여수 지역 신규 발전설비 건설 동향으로 향후 지역 전력·열 공급 구도 변화 가능성을 확인할 필요가 있다.",
-      "category": "산업·고객",
-      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750504"
+      "title": "이례적 겨울 장마에 역대 최장·최대 태양광 공백",
+      "summary": "이례적 겨울 장마로 역대 최장·최대 규모의 태양광 발전 공백이 발생했고, 당국자가 ESS만으로는 한계가 있어 장기 정책 수립 시 다른 대체 공급원이 필요할 수 있다고 언급했다는 내용이다.",
+      "implication": "태양광 공백이 길어질 때 LNG 등 유연성 자원 수요와 SMP 변동 요인이 될 수 있어 참고할 만하다.",
+      "category": "전력시장",
+      "url": "http://www.e2news.com/news/articleView.html?idxno=337059"
     }
   ]
 }
