@@ -23,6 +23,28 @@
     "issue_order": 1
   },
   {
+    "id": "N20261212-2561",
+    "date": "2026.12.12",
+    "datetime": "2026.12.12 10:00",
+    "title": "울산 석화 사업재편은 '내년 하반기'?···샤힌 원가 경쟁력·공급 안정...",
+    "source": "서울파이낸스",
+    "priority": "보통",
+    "category": "산업·고객",
+    "detail_category": "석유화학 구조조정",
+    "summary": "울산 석유화학 사업재편의 구체적 윤곽이 샤힌 프로젝트 상업 가동 이후인 내년 하반기 이후 그려질 것으로 예상되며, 샤힌 제품의 가격 경쟁력과 공급 안정성이 핵심 변수라는 내용이다.",
+    "implication": "여수 재편과 달리 울산은 일정이 지연될 수 있어 석화 업황과 고객사 열·전력 수요 전망 점검 시 비교 참고가 된다.",
+    "tags": [
+      "울산 석화",
+      "사업재편",
+      "샤힌"
+    ],
+    "url": "https://www.seoulfn.com/news/articleView.html?idxno=645469",
+    "is_today": "Y",
+    "display_order": 2,
+    "is_key_issue": "Y",
+    "issue_order": 2
+  },
+  {
     "id": "N20261212-2552",
     "date": "2026.12.12",
     "datetime": "2026.12.12 05:36",
@@ -40,9 +62,9 @@
     ],
     "url": "https://www.the-today.com/news/articleView.html?idxno=94970",
     "is_today": "Y",
-    "display_order": 2,
+    "display_order": 3,
     "is_key_issue": "Y",
-    "issue_order": 2
+    "issue_order": 3
   },
   {
     "id": "N20261212-2554",
@@ -62,9 +84,9 @@
     ],
     "url": "http://www.e2news.com/news/articleView.html?idxno=337059",
     "is_today": "Y",
-    "display_order": 3,
-    "is_key_issue": "Y",
-    "issue_order": 3
+    "display_order": 4,
+    "is_key_issue": "N",
+    "issue_order": 9999
   },
   {
     "id": "N20261211-2549",
@@ -84,7 +106,7 @@
     ],
     "url": "https://www.hankookilbo.com/news/article/A2026121113590004724?did=NA",
     "is_today": "Y",
-    "display_order": 4,
+    "display_order": 5,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -106,7 +128,7 @@
     ],
     "url": "http://www.djtimes.co.kr/news/articleView.html?idxno=114627",
     "is_today": "Y",
-    "display_order": 5,
+    "display_order": 6,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -128,7 +150,7 @@
     ],
     "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230555",
     "is_today": "Y",
-    "display_order": 6,
+    "display_order": 7,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -150,7 +172,7 @@
     ],
     "url": "https://www.donga.com/news/Economy/article/all/20261211/135185196/1",
     "is_today": "Y",
-    "display_order": 7,
+    "display_order": 8,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -172,7 +194,7 @@
     ],
     "url": "https://www.impacton.net/news/articleView.html?idxno=31099",
     "is_today": "Y",
-    "display_order": 8,
+    "display_order": 9,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -194,7 +216,7 @@
     ],
     "url": "https://www.newsway.co.kr/news/view?ud=2026121116394421171",
     "is_today": "Y",
-    "display_order": 9,
+    "display_order": 10,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -216,7 +238,7 @@
     ],
     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1434775",
     "is_today": "Y",
-    "display_order": 10,
+    "display_order": 11,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -238,7 +260,7 @@
     ],
     "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306867",
     "is_today": "Y",
-    "display_order": 11,
+    "display_order": 12,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -261,7 +283,7 @@
     ],
     "url": "https://zdnet.co.kr/view/?no=20261211155411",
     "is_today": "Y",
-    "display_order": 12,
+    "display_order": 13,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -284,7 +306,7 @@
     ],
     "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750504",
     "is_today": "Y",
-    "display_order": 13,
+    "display_order": 14,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -306,7 +328,7 @@
     ],
     "url": "https://www.newspenguin.com/news/articleView.html?idxno=22566",
     "is_today": "Y",
-    "display_order": 14,
+    "display_order": 15,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -328,7 +350,7 @@
     ],
     "url": "https://www.mstoday.co.kr/news/articleView.html?idxno=200762",
     "is_today": "Y",
-    "display_order": 15,
+    "display_order": 16,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -351,7 +373,7 @@
     ],
     "url": "http://www.breaknews.com/1259080",
     "is_today": "Y",
-    "display_order": 16,
+    "display_order": 17,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -373,7 +395,7 @@
     ],
     "url": "https://news.skbroadband.com/news/articleView.html?idxno=245732",
     "is_today": "Y",
-    "display_order": 17,
+    "display_order": 18,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -396,7 +418,7 @@
     ],
     "url": "http://www.e2news.com/news/articleView.html?idxno=337023",
     "is_today": "Y",
-    "display_order": 18,
+    "display_order": 19,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -418,7 +440,7 @@
     ],
     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261211010004653",
     "is_today": "Y",
-    "display_order": 19,
+    "display_order": 20,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -440,7 +462,7 @@
     ],
     "url": "https://www.news1.kr/economy/trend/6383429",
     "is_today": "Y",
-    "display_order": 20,
+    "display_order": 21,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -463,7 +485,7 @@
     ],
     "url": "http://www.kdfnews.com/news/articleView.html?idxno=192119",
     "is_today": "Y",
-    "display_order": 21,
+    "display_order": 22,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -485,7 +507,7 @@
     ],
     "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612090956461550560",
     "is_today": "Y",
-    "display_order": 22,
+    "display_order": 23,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -507,7 +529,51 @@
     ],
     "url": "https://biz.chosun.com/industry/company/2026/12/11/Y7RPOOGQSFH2BGGLPIFBSDBSTI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
     "is_today": "Y",
-    "display_order": 23,
+    "display_order": 24,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261212-2562",
+    "date": "2026.12.12",
+    "datetime": "2026.12.12 09:46",
+    "title": "전남광주, 여수·광양항은 에너지 물류, 목포항은 해상풍력",
+    "source": "한스경제",
+    "priority": "참고",
+    "category": "산업·고객",
+    "detail_category": "여수·광양 산업단지",
+    "summary": "여수·광양항은 여수국가산단과 광양제철소를 배후에 둔 핵심 산업항으로 철강·석유화학·에너지 물류 수요에 대응할 운영체계를 갖춰야 한다고 제언했다는 내용이다.",
+    "implication": "여수 산단 배후 물류·에너지 인프라 논의 동향으로, 지역 산업 및 LNG 물류 환경 변화를 참고할 수 있다.",
+    "tags": [
+      "여수광양항",
+      "에너지 물류",
+      "산업단지"
+    ],
+    "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893326",
+    "is_today": "Y",
+    "display_order": 25,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261212-2563",
+    "date": "2026.12.12",
+    "datetime": "2026.12.12 06:00",
+    "title": "태양광 수출하는 아시아…전력망 확충은 숙제",
+    "source": "이투데이",
+    "priority": "참고",
+    "category": "계통·인프라",
+    "detail_category": "해외 계통 동향",
+    "summary": "아시아 국가의 태양광 발전소가 단기간에 집중 건설되면서 송전망과 전력계통 운영 능력 확충이 과제로 남았다는 내용이다.",
+    "implication": "재생에너지 급증에 따른 계통 부담 사례로, 국내 계통 혼잡·유연성 자원 논의의 참고 자료가 된다.",
+    "tags": [
+      "태양광",
+      "송전망",
+      "계통운영"
+    ],
+    "url": "https://www.etoday.co.kr/news/view/2659794",
+    "is_today": "Y",
+    "display_order": 26,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -529,7 +595,7 @@
     ],
     "url": "https://www.jemin.com/news/articleView.html?idxno=851314",
     "is_today": "Y",
-    "display_order": 24,
+    "display_order": 27,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -551,7 +617,7 @@
     ],
     "url": "https://www.mk.co.kr/article/12232282",
     "is_today": "Y",
-    "display_order": 25,
+    "display_order": 28,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -573,7 +639,7 @@
     ],
     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454302",
     "is_today": "Y",
-    "display_order": 26,
+    "display_order": 29,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -595,7 +661,7 @@
     ],
     "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094026",
     "is_today": "Y",
-    "display_order": 27,
+    "display_order": 30,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -618,7 +684,7 @@
     ],
     "url": "https://www.impacton.net/news/articleView.html?idxno=31088",
     "is_today": "Y",
-    "display_order": 28,
+    "display_order": 31,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -640,7 +706,7 @@
     ],
     "url": "https://biz.heraldcorp.com/article/10966312?ref=naver",
     "is_today": "Y",
-    "display_order": 29,
+    "display_order": 32,
     "is_key_issue": "N",
     "issue_order": 9999
   }
