@@ -1,37 +1,46 @@
 ﻿{
-  "generated_at": "2026.12.13 07:34:04",
-  "base_date": "2026.12.13",
-  "total_articles": 2140,
-  "today_articles": 25,
-  "archive_articles": 2115,
-  "important_articles": 2,
-  "normal_articles": 18,
-  "reference_articles": 5,
+  "generated_at": "2026.12.13 21:34:18",
+  "base_date": "2026.12.14",
+  "total_articles": 2146,
+  "today_articles": 20,
+  "archive_articles": 2126,
+  "important_articles": 3,
+  "normal_articles": 16,
+  "reference_articles": 1,
   "top_keywords": [
     "12차 전기본",
     "ESS",
-    "데이터센터",
-    "무상할당",
-    "사업재편"
+    "사업재편",
+    "원전 공론화",
+    "유연접속"
   ],
   "priority_counts": {
-    "중요": 2,
-    "보통": 18,
-    "참고": 5
+    "중요": 3,
+    "보통": 16,
+    "참고": 1
   },
   "category_counts": {
     "정책·제도": 6,
-    "산업·고객": 5,
-    "AI·데이터센터": 3,
-    "탄소·ESG": 4,
-    "LNG·에너지안보": 2,
+    "산업·고객": 2,
+    "LNG·에너지안보": 3,
+    "탄소·ESG": 3,
     "계통·인프라": 3,
-    "전력시장": 2
+    "AI·데이터센터": 2,
+    "전력시장": 1
   },
   "key_issues": [
     {
-      "id": "N20261213-2581",
+      "id": "N20261213-2584",
       "issue_order": 1,
+      "title": "태양광 RPS 물량 상한 없앤다",
+      "summary": "현행 RPS 체계에서 마지막으로 진행되는 태양광 고정가격계약 경쟁입찰에서 물량 상한을 없앤다는 내용이다.",
+      "implication": "RPS 체계 종료와 후속 제도 전환 절차가 진행되고 있어 당사 바이오매스 REC 수익에 미칠 영향을 점검할 필요가 있다.",
+      "category": "정책·제도",
+      "url": "https://www.namdonews.com/news/articleView.html?idxno=932189"
+    },
+    {
+      "id": "N20261213-2581",
+      "issue_order": 2,
       "title": "LNG 열병합발전소 2년만에 신규 허용…원전 1기 분량 전력",
       "summary": "기후에너지환경부가 집단에너지 분야 신규 LNG 열병합발전소 1.3GW의 사업자 선정 절차에 착수해 2년 만에 신규 진입을 허용하고 내년 1월 입찰을 공고한다는 내용이다.",
       "implication": "집단에너지 사업자의 LNG 열병합 신규 진입 경로가 공식 절차로 열린 만큼 입찰 조건과 당사 참여·경쟁 영향을 검토할 필요가 있다.",
@@ -40,21 +49,12 @@
     },
     {
       "id": "N20261213-2572",
-      "issue_order": 2,
+      "issue_order": 3,
       "title": "여천NCC 3사 통합 시동…\"연 3000억 비용 줄인다\"",
       "summary": "여수국가산단 첫 석유화학 사업재편 프로젝트로, 한화솔루션·DL케미칼·롯데케미칼이 10일 각각 이사회를 열고 내년 4월 통합법인 출범을 목표로 이행 단계에 들어갔다는 내용이다.",
       "implication": "여수 주요 열·전력 고객사인 여천NCC 계열의 통합·설비 재편이 확정 단계에 들어서 증기·전력 수요 변화 여부를 점검할 필요가 있다.",
       "category": "산업·고객",
       "url": "https://www.newstopkorea.com/ko-kr/articles/49669"
-    },
-    {
-      "id": "N20261213-2583",
-      "issue_order": 3,
-      "title": "\"수조원 투자 놓칠 판\"…MS, 한국 대신 일본행 검토",
-      "summary": "MS가 전력계통영향평가를 통과하지 못해 한국 데이터센터 투자가 표류하면서 일본 이전을 검토하고 있다는 내용이다.",
-      "implication": "데이터센터 투자가 계통 병목에 막히는 사례로, 산단 인접 분산형 전력공급 수요 가능성을 가늠하는 참고가 된다.",
-      "category": "AI·데이터센터",
-      "url": "https://www.hankyung.com/article/202612136369i"
     }
   ]
 }

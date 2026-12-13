@@ -1,5 +1,27 @@
 ﻿[
   {
+    "id": "N20261213-2584",
+    "date": "2026.12.13",
+    "datetime": "2026.12.13 18:26",
+    "title": "태양광 RPS 물량 상한 없앤다",
+    "source": "남도일보",
+    "priority": "중요",
+    "category": "정책·제도",
+    "detail_category": "RPS 제도",
+    "summary": "현행 RPS 체계에서 마지막으로 진행되는 태양광 고정가격계약 경쟁입찰에서 물량 상한을 없앤다는 내용이다.",
+    "implication": "RPS 체계 종료와 후속 제도 전환 절차가 진행되고 있어 당사 바이오매스 REC 수익에 미칠 영향을 점검할 필요가 있다.",
+    "tags": [
+      "RPS",
+      "태양광 입찰",
+      "고정가격계약"
+    ],
+    "url": "https://www.namdonews.com/news/articleView.html?idxno=932189",
+    "is_today": "Y",
+    "display_order": 1,
+    "is_key_issue": "Y",
+    "issue_order": 1
+  },
+  {
     "id": "N20261213-2581",
     "date": "2026.12.13",
     "datetime": "2026.12.13 12:00",
@@ -18,9 +40,9 @@
     ],
     "url": "https://www.mt.co.kr/economy/2026/12/13/2026121117133598504",
     "is_today": "Y",
-    "display_order": 1,
+    "display_order": 2,
     "is_key_issue": "Y",
-    "issue_order": 1
+    "issue_order": 2
   },
   {
     "id": "N20261213-2572",
@@ -41,9 +63,119 @@
     ],
     "url": "https://www.newstopkorea.com/ko-kr/articles/49669",
     "is_today": "Y",
-    "display_order": 2,
+    "display_order": 3,
     "is_key_issue": "Y",
-    "issue_order": 2
+    "issue_order": 3
+  },
+  {
+    "id": "N20261214-2585",
+    "date": "2026.12.14",
+    "datetime": "2026.12.14 05:02",
+    "title": "'139만t 감축'의 착시…여수 석화 재편, 실제 감산 효과는 절반 수준",
+    "source": "이투데이",
+    "priority": "보통",
+    "category": "산업·고객",
+    "detail_category": "석유화학 구조조정",
+    "summary": "여수 석화 재편의 139만t 감축 목표는 여천NCC 3공장이 이미 셧다운된 점 등을 감안하면 실질 감산 효과가 53만t 수준이라는 분석이며, 샤힌 프로젝트 가동 임박으로 감산 효과가 상쇄될 우려가 있다는 내용이다.",
+    "implication": "여수 고객사의 실제 설비 가동 수준에 따라 당사 증기·전력 판매량이 달라질 수 있어 재편 이행 상황을 주시할 필요가 있다.",
+    "tags": [
+      "여수 석화",
+      "사업재편",
+      "감산"
+    ],
+    "url": "https://www.etoday.co.kr/news/view/2659795",
+    "is_today": "Y",
+    "display_order": 4,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261214-2588",
+    "date": "2026.12.14",
+    "datetime": "2026.12.14 04:52",
+    "title": "물가 붙잡은 '에너지 3종 세트'…올해 청구서 최소 6조",
+    "source": "이데일리",
+    "priority": "보통",
+    "category": "LNG·에너지안보",
+    "detail_category": "에너지 요금·LNG 도입가",
+    "summary": "LNG 도입 가격이 국제유가를 5~6개월 시차로 반영해 원가 부담이 내년 상반기까지 이어질 수 있고, 에너지 3종 관련 올해 청구서가 최소 6조 원이라는 내용이다.",
+    "implication": "발전용 LNG 원가와 요금 조정 압력이 내년 상반기까지 이어질 수 있어 연료비 전망에 반영할 필요가 있다.",
+    "tags": [
+      "LNG 도입가격",
+      "전기요금",
+      "물가"
+    ],
+    "url": "https://www.edaily.co.kr/News/Read?newsId=01102086645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "is_today": "Y",
+    "display_order": 5,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261213-2586",
+    "date": "2026.12.13",
+    "datetime": "2026.12.13 21:50",
+    "title": "원전 공론화 숙의토론 마무리...17일 권고안 나온다",
+    "source": "에너지신문",
+    "priority": "보통",
+    "category": "정책·제도",
+    "detail_category": "전력수급기본계획",
+    "summary": "원전 공론화 숙의토론이 마무리되며 17일 권고안이 나오고, 2040년 원전 발전 비중을 두고 확대 측과 다른 측의 시각차가 뚜렷했다는 내용이다.",
+    "implication": "권고안이 12차 전기본의 LNG·석탄 전환 역할 설정에 영향을 줄 수 있어 17일 결과를 확인할 필요가 있다.",
+    "tags": [
+      "12차 전기본",
+      "원전 공론화",
+      "2040 원전 비중"
+    ],
+    "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230564",
+    "is_today": "Y",
+    "display_order": 6,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261213-2589",
+    "date": "2026.12.13",
+    "datetime": "2026.12.13 17:34",
+    "title": "정부, 내달 '2045 국가전략' 발표… 5대 중장기 과제 선정",
+    "source": "매일경제",
+    "priority": "보통",
+    "category": "탄소·ESG",
+    "detail_category": "배출권 시장안정화",
+    "summary": "정부가 내달 2045 국가전략을 발표할 예정이며, 한국형 탄소시장 육성 법 제정과 배출권 가격 급등락 시 예비분 방출·경매 물량 축소를 담은 K-MSR 도입이 논의되고 있다는 내용이다.",
+    "implication": "배출권 가격 안정 장치 도입 여부가 당사 배출권 비용 관리에 영향을 줄 수 있어 발표 내용을 확인할 필요가 있다.",
+    "tags": [
+      "2045 국가전략",
+      "배출권",
+      "K-MSR"
+    ],
+    "url": "https://www.mk.co.kr/article/12233055",
+    "is_today": "Y",
+    "display_order": 7,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261213-2587",
+    "date": "2026.12.13",
+    "datetime": "2026.12.13 16:34",
+    "title": "하남 감일동 유관단체장들 “동서울 HVDC 패스트트랙 추진 중단을”",
+    "source": "경인일보",
+    "priority": "보통",
+    "category": "계통·인프라",
+    "detail_category": "송전망·HVDC",
+    "summary": "한전이 동서울 HVDC 증설절차를 연내 추진하겠다고 밝히자 하남 지역 주민들이 패스트트랙 추진 중단을 요구하고 나섰다는 내용이다.",
+    "implication": "송전망 병목 해소가 지연되면 계통 혼잡과 지역별 가격 차이 논의에 영향을 줄 수 있어 진행 상황을 볼 필요가 있다.",
+    "tags": [
+      "동서울 HVDC",
+      "한전",
+      "주민 반발"
+    ],
+    "url": "https://www.kyeongin.com/article/1776552",
+    "is_today": "Y",
+    "display_order": 8,
+    "is_key_issue": "N",
+    "issue_order": 9999
   },
   {
     "id": "N20261213-2583",
@@ -63,9 +195,9 @@
     ],
     "url": "https://www.hankyung.com/article/202612136369i",
     "is_today": "Y",
-    "display_order": 3,
-    "is_key_issue": "Y",
-    "issue_order": 3
+    "display_order": 9,
+    "is_key_issue": "N",
+    "issue_order": 9999
   },
   {
     "id": "N20261213-2582",
@@ -86,7 +218,7 @@
     ],
     "url": "https://www.news1.kr/local/jeonbuk/6385132",
     "is_today": "Y",
-    "display_order": 4,
+    "display_order": 10,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -109,7 +241,7 @@
     ],
     "url": "https://www.etnews.com/20261213000062",
     "is_today": "Y",
-    "display_order": 5,
+    "display_order": 11,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -130,7 +262,7 @@
     ],
     "url": "https://www.lecturernews.com/news/articleView.html?idxno=215326",
     "is_today": "Y",
-    "display_order": 6,
+    "display_order": 12,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -152,7 +284,7 @@
     ],
     "url": "https://kidd.co.kr/news/248465",
     "is_today": "Y",
-    "display_order": 7,
+    "display_order": 13,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -174,7 +306,7 @@
     ],
     "url": "https://www.newsis.com/view/NISX20261211_0003905828",
     "is_today": "Y",
-    "display_order": 8,
+    "display_order": 14,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -197,7 +329,7 @@
     ],
     "url": "https://www.newsis.com/view/NISX20261210_0003903634",
     "is_today": "Y",
-    "display_order": 9,
+    "display_order": 15,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -219,7 +351,7 @@
     ],
     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150089.html",
     "is_today": "Y",
-    "display_order": 10,
+    "display_order": 16,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -242,7 +374,7 @@
     ],
     "url": "https://www.newsis.com/view/NISX20261211_0003904708",
     "is_today": "Y",
-    "display_order": 11,
+    "display_order": 17,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -264,7 +396,7 @@
     ],
     "url": "https://www.ziksir.com/news/articleView.html?idxno=156674",
     "is_today": "Y",
-    "display_order": 12,
+    "display_order": 18,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -286,161 +418,7 @@
     ],
     "url": "https://www.mt.co.kr/economy/2026/12/13/2026121111090317304",
     "is_today": "Y",
-    "display_order": 13,
-    "is_key_issue": "N",
-    "issue_order": 9999
-  },
-  {
-    "id": "N20261212-2567",
-    "date": "2026.12.12",
-    "datetime": "2026.12.12 21:28",
-    "title": "전력수급기본계획 원전 공론화, 시민 토론 13일까지…이달 권고안 제출",
-    "source": "제민일보",
-    "priority": "보통",
-    "category": "정책·제도",
-    "detail_category": "전력수급기본계획",
-    "summary": "제12차 전력수급기본계획에 담을 원전의 역할과 발전 비중을 두고 원전 공론화위원회 시민참여단이 13일까지 숙의 토론을 이어가며, 이달 중 권고안을 제출한다는 내용이다.",
-    "implication": "공론화 권고안이 전기본의 전원 구성 논의에 반영될 수 있어 LNG 역할과 석탄 전환 방향 검토 시 함께 살펴볼 필요가 있다.",
-    "tags": [
-      "12차 전기본",
-      "원전 공론화",
-      "시민참여단"
-    ],
-    "url": "https://www.jemin.com/news/articleView.html?idxno=851458",
-    "is_today": "Y",
-    "display_order": 14,
-    "is_key_issue": "N",
-    "issue_order": 9999
-  },
-  {
-    "id": "N20261212-2570",
-    "date": "2026.12.12",
-    "datetime": "2026.12.12 20:40",
-    "title": "광주 반도체-여수산단 연계...\"공급 전략·교통망 정비 시급\"",
-    "source": "KJ MBC",
-    "priority": "보통",
-    "category": "산업·고객",
-    "detail_category": "여수산단 신규 수요",
-    "summary": "광주 반도체 투자와 여수산단을 연계해 침체된 석유화학업계의 산업 전환과 맞물린 공급망을 구축하고 교통 인프라를 정비해야 한다고 지역 정치권이 촉구했다는 내용이다.",
-    "implication": "여수산단 고객 구조 전환 논의가 구체화될 경우 열·전력 수요 변화 가능성을 지켜볼 필요가 있다.",
-    "tags": [
-      "여수산단",
-      "광주 반도체",
-      "석유화학 전환"
-    ],
-    "url": "https://kjmbc.co.kr/NewsArticle/1549956",
-    "is_today": "Y",
-    "display_order": 15,
-    "is_key_issue": "N",
-    "issue_order": 9999
-  },
-  {
-    "id": "N20261212-2569",
-    "date": "2026.12.12",
-    "datetime": "2026.12.12 18:17",
-    "title": "친환경 설비로 쓰레기 태우는 회사가 '1조짜리'…구리 생산·지역 열공...",
-    "source": "아시아경제",
-    "priority": "보통",
-    "category": "산업·고객",
-    "detail_category": "산업용 스팀·열공급",
-    "summary": "LNG 등 에너지 가격이 오르면 주변 공장들이 자체 보일러를 끄고 코어엔텍 스팀을 찾아 에너지 사업 수익이 늘고, 연료비가 내려가면 반대 효과가 나타난다는 내용이다.",
-    "implication": "연료가격에 따라 외부 스팀 수요가 달라지는 구조는 당사 산업단지 스팀 공급의 경쟁력 점검에 참고할 수 있다.",
-    "tags": [
-      "스팀 판매",
-      "LNG 가격",
-      "지역 열공급"
-    ],
-    "url": "https://view.asiae.co.kr/article/2026121114565801192",
-    "is_today": "Y",
-    "display_order": 16,
-    "is_key_issue": "N",
-    "issue_order": 9999
-  },
-  {
-    "id": "N20261212-2564",
-    "date": "2026.12.12",
-    "datetime": "2026.12.12 13:38",
-    "title": "소각장 증기 팔아 150억 수익…자원순환 주목",
-    "source": "연합뉴스TV",
-    "priority": "보통",
-    "category": "탄소·ESG",
-    "detail_category": "재생열(폐열)",
-    "summary": "울산시가 소각장 폐열 증기를 기업에 판매해 연간 150억 원의 수익을 얻을 수 있고, 기업은 온실가스 감축과 연료 절감 효과를 거둔다는 내용이다.",
-    "implication": "산업단지 대상 폐열 증기 공급 사례로, 당사 증기 공급 시장과의 경합·보완 가능성을 점검할 필요가 있다.",
-    "tags": [
-      "소각장",
-      "폐열 증기",
-      "증기 판매"
-    ],
-    "url": "http://www.yonhapnewstv.co.kr/news/MYH20261212133714cuG",
-    "is_today": "Y",
-    "display_order": 17,
-    "is_key_issue": "N",
-    "issue_order": 9999
-  },
-  {
-    "id": "N20261212-2561",
-    "date": "2026.12.12",
-    "datetime": "2026.12.12 10:00",
-    "title": "울산 석화 사업재편은 '내년 하반기'?···샤힌 원가 경쟁력·공급 안정...",
-    "source": "서울파이낸스",
-    "priority": "보통",
-    "category": "산업·고객",
-    "detail_category": "석유화학 구조조정",
-    "summary": "울산 석유화학 사업재편의 구체적 윤곽이 샤힌 프로젝트 상업 가동 이후인 내년 하반기 이후 그려질 것으로 예상되며, 샤힌 제품의 가격 경쟁력과 공급 안정성이 핵심 변수라는 내용이다.",
-    "implication": "여수 재편과 달리 울산은 일정이 지연될 수 있어 석화 업황과 고객사 열·전력 수요 전망 점검 시 비교 참고가 된다.",
-    "tags": [
-      "울산 석화",
-      "사업재편",
-      "샤힌"
-    ],
-    "url": "https://www.seoulfn.com/news/articleView.html?idxno=645469",
-    "is_today": "Y",
-    "display_order": 18,
-    "is_key_issue": "N",
-    "issue_order": 9999
-  },
-  {
-    "id": "N20261212-2552",
-    "date": "2026.12.12",
-    "datetime": "2026.12.12 05:36",
-    "title": "한국의 환경·에너지 제도가 美 통상 족쇄로…K철강, '배출권 상...",
-    "source": "the-today.com",
-    "priority": "보통",
-    "category": "탄소·ESG",
-    "detail_category": "배출권 무상할당",
-    "summary": "미국이 한국 배출권거래제의 무상할당 일부를 상계관세 대상 보조금으로 판단했고, 쟁점은 표준할당 97%와 전량할당 100%의 차액이며 전량할당 기업 504곳이 관련된다는 내용이다.",
-    "implication": "무상할당 제도가 통상 이슈로 번질 경우 배출권 할당 방식 변화 가능성을 점검할 필요가 있다.",
-    "tags": [
-      "배출권거래제",
-      "무상할당",
-      "상계관세"
-    ],
-    "url": "https://www.the-today.com/news/articleView.html?idxno=94970",
-    "is_today": "Y",
     "display_order": 19,
-    "is_key_issue": "N",
-    "issue_order": 9999
-  },
-  {
-    "id": "N20261212-2554",
-    "date": "2026.12.12",
-    "datetime": "2026.12.12 00:00",
-    "title": "이례적 겨울 장마에 역대 최장·최대 태양광 공백",
-    "source": "이투뉴스",
-    "priority": "보통",
-    "category": "전력시장",
-    "detail_category": "SMP·수급",
-    "summary": "이례적 겨울 장마로 역대 최장·최대 규모의 태양광 발전 공백이 발생했고, 당국자가 ESS만으로는 한계가 있어 장기 정책 수립 시 다른 대체 공급원이 필요할 수 있다고 언급했다는 내용이다.",
-    "implication": "태양광 공백이 길어질 때 LNG 등 유연성 자원 수요와 SMP 변동 요인이 될 수 있어 참고할 만하다.",
-    "tags": [
-      "태양광 공백",
-      "겨울 장마",
-      "대체 공급원"
-    ],
-    "url": "http://www.e2news.com/news/articleView.html?idxno=337059",
-    "is_today": "Y",
-    "display_order": 20,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -462,95 +440,7 @@
     ],
     "url": "https://www.g-enews.com/view.php?ud=202612121802292392bd56fbc3c_1",
     "is_today": "Y",
-    "display_order": 21,
-    "is_key_issue": "N",
-    "issue_order": 9999
-  },
-  {
-    "id": "N20261212-2565",
-    "date": "2026.12.12",
-    "datetime": "2026.12.12 15:56",
-    "title": "독일, 재생에너지 개혁안 의결…보조금 축소, 전력망 건설 가속화",
-    "source": "이투뉴스",
-    "priority": "참고",
-    "category": "정책·제도",
-    "detail_category": "재생에너지 보조제도(해외)",
-    "summary": "독일이 재생에너지 개혁안을 의결해 보조금을 축소하고 전력망 건설을 가속화하며, 시장가격이 기준가격보다 낮으면 정부가 차액을 지급하고 높으면 초과 수익을 환수하는 방식이라는 내용이다.",
-    "implication": "국내 RPS·REC 제도 개편 논의 시 참고할 수 있는 해외 보조제도 사례다.",
-    "tags": [
-      "독일",
-      "재생에너지",
-      "차액정산"
-    ],
-    "url": "http://www.e2news.com/news/articleView.html?idxno=337024",
-    "is_today": "Y",
-    "display_order": 22,
-    "is_key_issue": "N",
-    "issue_order": 9999
-  },
-  {
-    "id": "N20261212-2566",
-    "date": "2026.12.12",
-    "datetime": "2026.12.12 12:00",
-    "title": "AI가 쓰는 전기…누가 비용을 부담해야 하나",
-    "source": "4th.kr",
-    "priority": "참고",
-    "category": "AI·데이터센터",
-    "detail_category": "데이터센터 전력조달",
-    "summary": "AI 데이터센터 전력을 재생에너지, 지열, SMR, 장주기 ESS 등으로 조달하는 방식과 전력 수요 집중 시간대 사용량 조절 방식이 등장하고 있다는 내용이다.",
-    "implication": "데이터센터 전력공급 모델 검토 시 참고할 수 있는 조달·수요조절 방식 동향이다.",
-    "tags": [
-      "데이터센터",
-      "전력조달",
-      "비용 부담"
-    ],
-    "url": "http://www.4th.kr/news/articleView.html?idxno=2124034",
-    "is_today": "Y",
-    "display_order": 23,
-    "is_key_issue": "N",
-    "issue_order": 9999
-  },
-  {
-    "id": "N20261212-2562",
-    "date": "2026.12.12",
-    "datetime": "2026.12.12 09:46",
-    "title": "전남광주, 여수·광양항은 에너지 물류, 목포항은 해상풍력",
-    "source": "한스경제",
-    "priority": "참고",
-    "category": "산업·고객",
-    "detail_category": "여수·광양 산업단지",
-    "summary": "여수·광양항은 여수국가산단과 광양제철소를 배후에 둔 핵심 산업항으로 철강·석유화학·에너지 물류 수요에 대응할 운영체계를 갖춰야 한다고 제언했다는 내용이다.",
-    "implication": "여수 산단 배후 물류·에너지 인프라 논의 동향으로, 지역 산업 및 LNG 물류 환경 변화를 참고할 수 있다.",
-    "tags": [
-      "여수광양항",
-      "에너지 물류",
-      "산업단지"
-    ],
-    "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893326",
-    "is_today": "Y",
-    "display_order": 24,
-    "is_key_issue": "N",
-    "issue_order": 9999
-  },
-  {
-    "id": "N20261212-2563",
-    "date": "2026.12.12",
-    "datetime": "2026.12.12 06:00",
-    "title": "태양광 수출하는 아시아…전력망 확충은 숙제",
-    "source": "이투데이",
-    "priority": "참고",
-    "category": "계통·인프라",
-    "detail_category": "해외 계통 동향",
-    "summary": "아시아 국가의 태양광 발전소가 단기간에 집중 건설되면서 송전망과 전력계통 운영 능력 확충이 과제로 남았다는 내용이다.",
-    "implication": "재생에너지 급증에 따른 계통 부담 사례로, 국내 계통 혼잡·유연성 자원 논의의 참고 자료가 된다.",
-    "tags": [
-      "태양광",
-      "송전망",
-      "계통운영"
-    ],
-    "url": "https://www.etoday.co.kr/news/view/2659794",
-    "is_today": "Y",
-    "display_order": 25,
+    "display_order": 20,
     "is_key_issue": "N",
     "issue_order": 9999
   }
