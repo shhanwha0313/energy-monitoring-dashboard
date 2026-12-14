@@ -1,32 +1,32 @@
 ﻿{
-  "generated_at": "2026.12.13 21:34:18",
+  "generated_at": "2026.12.14 02:35:59",
   "base_date": "2026.12.14",
-  "total_articles": 2146,
-  "today_articles": 20,
+  "total_articles": 2155,
+  "today_articles": 29,
   "archive_articles": 2126,
   "important_articles": 3,
-  "normal_articles": 16,
-  "reference_articles": 1,
+  "normal_articles": 23,
+  "reference_articles": 3,
   "top_keywords": [
     "12차 전기본",
     "ESS",
-    "사업재편",
-    "원전 공론화",
-    "유연접속"
+    "RPS",
+    "반도체 클러스터",
+    "사업재편"
   ],
   "priority_counts": {
     "중요": 3,
-    "보통": 16,
-    "참고": 1
+    "보통": 23,
+    "참고": 3
   },
   "category_counts": {
-    "정책·제도": 6,
-    "산업·고객": 2,
-    "LNG·에너지안보": 3,
-    "탄소·ESG": 3,
+    "정책·제도": 8,
+    "산업·고객": 3,
+    "전력시장": 2,
+    "탄소·ESG": 5,
+    "LNG·에너지안보": 6,
     "계통·인프라": 3,
-    "AI·데이터센터": 2,
-    "전력시장": 1
+    "AI·데이터센터": 2
   },
   "key_issues": [
     {
