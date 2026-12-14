@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-11",
+    "price": 29850,
+    "change": 50,
+    "change_rate": 0.17,
+    "volume": 118393
+  },
+  {
     "date": "2026-12-10",
     "price": 29800,
     "change": 0,
