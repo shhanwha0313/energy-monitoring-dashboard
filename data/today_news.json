@@ -1,5 +1,27 @@
 ﻿[
   {
+    "id": "N20261215-2620",
+    "date": "2026.12.15",
+    "datetime": "2026.12.15 09:32",
+    "title": "2년 지연 열병합발전소 용량입찰, 내년 1월 열린다",
+    "source": "이투뉴스",
+    "priority": "중요",
+    "category": "정책·제도",
+    "detail_category": "집단에너지 LNG 열병합 용량입찰",
+    "summary": "2년 넘게 지연된 집단에너지 분야 신규 LNG 열병합발전소 용량시장 본입찰이 내년 1월 열리며, 규모는 1.3GW라는 내용이다.",
+    "implication": "집단에너지 열병합 신규 진입 용량과 입찰 일정이 공식화된 만큼 당사 LNG 전환·신규 설비 계획과의 연계 검토가 필요하다.",
+    "tags": [
+      "집단에너지",
+      "LNG 열병합",
+      "용량입찰"
+    ],
+    "url": "http://www.e2news.com/news/articleView.html?idxno=337117",
+    "is_today": "Y",
+    "display_order": 1,
+    "is_key_issue": "Y",
+    "issue_order": 1
+  },
+  {
     "id": "N20261215-2609",
     "date": "2026.12.15",
     "datetime": "2026.12.15 05:01",
@@ -17,9 +39,185 @@
     ],
     "url": "https://www.chosun.com/economy/industry-company/2026/12/15/72ABMB25YJA7NPAGIAZAXBUFGQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
     "is_today": "Y",
-    "display_order": 1,
+    "display_order": 2,
     "is_key_issue": "Y",
-    "issue_order": 1
+    "issue_order": 2
+  },
+  {
+    "id": "N20261215-2621",
+    "date": "2026.12.15",
+    "datetime": "2026.12.15 11:30",
+    "title": "2035년 재생에너지 발전 비중 30% 이상… 탈탄소 내건 국가환경계획",
+    "source": "한겨레",
+    "priority": "보통",
+    "category": "탄소·ESG",
+    "detail_category": "국가환경계획·탄소중립",
+    "summary": "정부가 국가환경종합계획 수정안에서 2040년 온실가스를 2018년 대비 최대 80% 감축하고 재생에너지 발전 비중을 2035년 30% 이상으로 높이는 방향을 담았다는 내용이다.",
+    "implication": "중장기 탈탄소·재생에너지 확대 기조는 석탄 전환, 바이오매스, 배출권 부담 검토 시 참고할 정책 방향이다.",
+    "tags": [
+      "국가환경계획",
+      "2040 감축목표",
+      "재생에너지"
+    ],
+    "url": "https://www.hani.co.kr/arti/society/environment/1292041.html",
+    "is_today": "Y",
+    "display_order": 3,
+    "is_key_issue": "Y",
+    "issue_order": 3
+  },
+  {
+    "id": "N20261215-2628",
+    "date": "2026.12.15",
+    "datetime": "2026.12.15 11:30",
+    "title": "여수시, '미래 신산업 육성' 국비 948억 원 확보... 산업구조 대전환 본...",
+    "source": "뉴스워커",
+    "priority": "보통",
+    "category": "산업·고객",
+    "detail_category": "여수산단 신산업",
+    "summary": "여수시가 석유화학 구조 위기에 대응해 미래 신산업 육성 국비 948억 원을 확보했으며 여수산단을 첨단소재·친환경 신산업 중심으로 재편하려 한다는 내용이다.",
+    "implication": "여수산단의 신산업 전환 투자는 중장기 열·전력 수요 구조와 신규 고객 발굴 가능성에 연결된다.",
+    "tags": [
+      "여수산단",
+      "국비",
+      "첨단소재"
+    ],
+    "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=519730",
+    "is_today": "Y",
+    "display_order": 4,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261215-2623",
+    "date": "2026.12.15",
+    "datetime": "2026.12.15 11:20",
+    "title": "호남권 7.5GW 전력 수요 대응…켄텍, 가상송전선로 개발",
+    "source": "전남일보",
+    "priority": "보통",
+    "category": "계통·인프라",
+    "detail_category": "ESS·가상송전선로",
+    "summary": "켄텍이 ESS를 활용해 송전선로 신설 없이 송전망의 전력 공급 능력을 높이는 가상송전선로 기술 개발에 나서며, 호남권 7.5GW 전력 수요에 대응한다는 내용이다.",
+    "implication": "호남권 계통 혼잡 완화 수단이 구체화되면 지역 SMP·LMP와 당사 발전 여건에 영향을 줄 수 있다.",
+    "tags": [
+      "가상송전선로",
+      "ESS",
+      "호남권"
+    ],
+    "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000093553",
+    "is_today": "Y",
+    "display_order": 5,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261215-2627",
+    "date": "2026.12.15",
+    "datetime": "2026.12.15 11:10",
+    "title": "도시가스산업, 판매 부진에 제도개선도 제자...",
+    "source": "가스신문",
+    "priority": "보통",
+    "category": "LNG·에너지안보",
+    "detail_category": "도시가스 요금",
+    "summary": "올해 산업용 도시가스 요금이 LNG 원료비 이상으로 여러 차례 인상되며 가격경쟁력이 악화됐고, 판매량 둔화와 제도개선 지연이 겹쳤다는 내용이다.",
+    "implication": "산업용 가스 요금 경쟁력 약화는 고객사의 열·전력 조달 선택과 LNG 연료비 부담 검토에 참고할 수 있다.",
+    "tags": [
+      "도시가스",
+      "산업용 요금",
+      "LNG 원료비"
+    ],
+    "url": "https://www.gasnews.com/news/articleView.html?idxno=128181",
+    "is_today": "Y",
+    "display_order": 6,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261215-2622",
+    "date": "2026.12.15",
+    "datetime": "2026.12.15 11:00",
+    "title": "지분은 똑같이, 배당은 차등···여수 석화 3사의 복잡한 셈법",
+    "source": "서울파이낸스",
+    "priority": "보통",
+    "category": "산업·고객",
+    "detail_category": "여수 석유화학 재편",
+    "summary": "롯데·한화·DL그룹이 여수국가산단 내 석유화학 사업을 하나로 통합하고 공동경영에 나서며, 지분은 같게 하되 배당은 차등을 두는 구조라는 내용이다.",
+    "implication": "여수 주요 고객사의 통합 구조와 설비 운영 방향에 따라 증기·전력 수요가 달라질 수 있어 모니터링이 필요하다.",
+    "tags": [
+      "여수산단",
+      "석화 재편",
+      "롯데·한화·DL"
+    ],
+    "url": "https://www.seoulfn.com/news/articleView.html?idxno=645810",
+    "is_today": "Y",
+    "display_order": 7,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261215-2625",
+    "date": "2026.12.15",
+    "datetime": "2026.12.15 11:00",
+    "title": "AIDC, 경쟁력은 전력 수요 조절",
+    "source": "IT데일리",
+    "priority": "보통",
+    "category": "AI·데이터센터",
+    "detail_category": "데이터센터 수요관리",
+    "summary": "데이터센터도 냉각설비와 ESS로 전력 수요를 조절할 수 있으나 현행 평가제도는 ESS 설치 출력에만 점수를 주고 실제 계통 기여도는 검증·보상하지 않는다는 지적이다.",
+    "implication": "데이터센터 전력공급 모델 검토 시 수요조절·ESS 연계와 계통 기여 보상 방향을 참고할 수 있다.",
+    "tags": [
+      "AIDC",
+      "수요조절",
+      "ESS"
+    ],
+    "url": "https://www.itdaily.kr/news/articleView.html?idxno=243680",
+    "is_today": "Y",
+    "display_order": 8,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261215-2626",
+    "date": "2026.12.15",
+    "datetime": "2026.12.15 10:26",
+    "title": "육상풍력 보급 확대 발목 잡는 '준공기한' 현실화 필요",
+    "source": "epj.co.kr",
+    "priority": "보통",
+    "category": "탄소·ESG",
+    "detail_category": "RPS 규칙",
+    "summary": "RPS 규칙상 설치기간을 연장한 사업은 낙찰가격이 감액되는 구조여서 육상풍력 보급 확대를 위해 준공기한 현실화가 필요하다는 내용이다.",
+    "implication": "RPS 규칙 운영 방식과 감액 기준은 바이오매스 등 당사 RPS·REC 수익 검토 시 참고할 사항이다.",
+    "tags": [
+      "RPS",
+      "육상풍력",
+      "준공기한"
+    ],
+    "url": "http://www.epj.co.kr/news/articleView.html?idxno=40023",
+    "is_today": "Y",
+    "display_order": 9,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261215-2624",
+    "date": "2026.12.15",
+    "datetime": "2026.12.15 08:02",
+    "title": "'나프타' 수출 접는 S-OIL…샤힌 가동 속 정유에서 석유화학 '방향 선회...",
+    "source": "청년일보",
+    "priority": "보통",
+    "category": "산업·고객",
+    "detail_category": "석유화학 업황",
+    "summary": "S-OIL이 아람코 공급계약 품목에서 나프타를 제외하고 경유를 추가하며, 샤힌 프로젝트가 내년 1월부터 순차 가동에 들어가 석유화학 제품 비중이 12%에서 25%로 늘어난다는 내용이다.",
+    "implication": "샤힌 가동에 따른 공급 확대는 여수 석화 고객사의 업황과 감산 효과에 영향을 줄 수 있다.",
+    "tags": [
+      "샤힌",
+      "나프타",
+      "석유화학"
+    ],
+    "url": "https://www.youthdaily.co.kr/news/article.html?no=231128",
+    "is_today": "Y",
+    "display_order": 10,
+    "is_key_issue": "N",
+    "issue_order": 9999
   },
   {
     "id": "N20261215-2615",
@@ -39,9 +237,9 @@
     ],
     "url": "https://www.hankyung.com/article/2026121493201",
     "is_today": "Y",
-    "display_order": 2,
-    "is_key_issue": "Y",
-    "issue_order": 2
+    "display_order": 11,
+    "is_key_issue": "N",
+    "issue_order": 9999
   },
   {
     "id": "N20261214-2616",
@@ -61,9 +259,9 @@
     ],
     "url": "https://www.bzeronews.com/news/articleView.html?idxno=826770",
     "is_today": "Y",
-    "display_order": 3,
-    "is_key_issue": "Y",
-    "issue_order": 3
+    "display_order": 12,
+    "is_key_issue": "N",
+    "issue_order": 9999
   },
   {
     "id": "N20261214-2611",
@@ -83,7 +281,7 @@
     ],
     "url": "https://www.ikbc.co.kr/article/view/kbc202612140078",
     "is_today": "Y",
-    "display_order": 4,
+    "display_order": 13,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -105,7 +303,7 @@
     ],
     "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2504212",
     "is_today": "Y",
-    "display_order": 5,
+    "display_order": 14,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -127,7 +325,7 @@
     ],
     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514030",
     "is_today": "Y",
-    "display_order": 6,
+    "display_order": 15,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -149,7 +347,7 @@
     ],
     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005677",
     "is_today": "Y",
-    "display_order": 7,
+    "display_order": 16,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -171,7 +369,7 @@
     ],
     "url": "https://www.hankookilbo.com/news/article/A2026121315470000586?did=NA",
     "is_today": "Y",
-    "display_order": 8,
+    "display_order": 17,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -193,7 +391,7 @@
     ],
     "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17760",
     "is_today": "Y",
-    "display_order": 9,
+    "display_order": 18,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -215,7 +413,7 @@
     ],
     "url": "https://www.electimes.com/news/articleView.html?idxno=376030",
     "is_today": "Y",
-    "display_order": 10,
+    "display_order": 19,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -237,7 +435,7 @@
     ],
     "url": "https://www.hankyung.com/article/202612148795i",
     "is_today": "Y",
-    "display_order": 11,
+    "display_order": 20,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -258,7 +456,7 @@
     ],
     "url": "https://www.newstree.kr/article/view/ntr202612140015",
     "is_today": "Y",
-    "display_order": 12,
+    "display_order": 21,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -279,7 +477,7 @@
     ],
     "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721792",
     "is_today": "Y",
-    "display_order": 13,
+    "display_order": 22,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -301,7 +499,7 @@
     ],
     "url": "http://www.newstomato.com/ReadNews.aspx?no=1324080&inflow=N",
     "is_today": "Y",
-    "display_order": 14,
+    "display_order": 23,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -322,7 +520,7 @@
     ],
     "url": "http://www.e-platform.net/news/articleView.html?idxno=107872",
     "is_today": "Y",
-    "display_order": 15,
+    "display_order": 24,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -344,7 +542,7 @@
     ],
     "url": "https://www.ekn.kr/web/view.php?key=20261214021492832",
     "is_today": "Y",
-    "display_order": 16,
+    "display_order": 25,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -366,7 +564,7 @@
     ],
     "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244993",
     "is_today": "Y",
-    "display_order": 17,
+    "display_order": 26,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -388,7 +586,7 @@
     ],
     "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230589",
     "is_today": "Y",
-    "display_order": 18,
+    "display_order": 27,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -410,7 +608,7 @@
     ],
     "url": "https://www.dailian.co.kr/news/view/1726919/?sc=Naver",
     "is_today": "Y",
-    "display_order": 19,
+    "display_order": 28,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -432,7 +630,7 @@
     ],
     "url": "https://biz.heraldcorp.com/article/10968689?ref=naver",
     "is_today": "Y",
-    "display_order": 20,
+    "display_order": 29,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -454,7 +652,7 @@
     ],
     "url": "https://view.asiae.co.kr/article/2026121410345476018",
     "is_today": "Y",
-    "display_order": 21,
+    "display_order": 30,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -476,7 +674,7 @@
     ],
     "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230581",
     "is_today": "Y",
-    "display_order": 22,
+    "display_order": 31,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -498,7 +696,7 @@
     ],
     "url": "http://www.epj.co.kr/news/articleView.html?idxno=40010",
     "is_today": "Y",
-    "display_order": 23,
+    "display_order": 32,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -520,7 +718,7 @@
     ],
     "url": "https://www.news1.kr/world/usa-canada/6385440",
     "is_today": "Y",
-    "display_order": 24,
+    "display_order": 33,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -542,7 +740,7 @@
     ],
     "url": "https://www.news2day.co.kr/article/20261211500264",
     "is_today": "Y",
-    "display_order": 25,
+    "display_order": 34,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -564,7 +762,7 @@
     ],
     "url": "https://www.the-today.com/news/articleView.html?idxno=95041",
     "is_today": "Y",
-    "display_order": 26,
+    "display_order": 35,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -586,7 +784,7 @@
     ],
     "url": "https://www.etoday.co.kr/news/view/2659795",
     "is_today": "Y",
-    "display_order": 27,
+    "display_order": 36,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -608,7 +806,29 @@
     ],
     "url": "https://www.edaily.co.kr/News/Read?newsId=01102086645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
     "is_today": "Y",
-    "display_order": 28,
+    "display_order": 37,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261215-2629",
+    "date": "2026.12.15",
+    "datetime": "2026.12.15 10:14",
+    "title": "한화오션, 한전기술과 '바다 위 원전' 공동개발···2028년 기본설계 완...",
+    "source": "스마트비즈니스",
+    "priority": "참고",
+    "category": "기타",
+    "detail_category": "한화 계열 해양 SMR",
+    "summary": "한화오션과 한전기술이 해양 SMR '반디'를 탑재한 부유식 원자력 발전선 공동개발 협약을 맺었고 2028년 기본설계 완료를 목표로 한다는 내용이다.",
+    "implication": "한화 계열사의 에너지 신사업 동향으로 보관 가치가 있으나 당사 사업과의 직접 연관은 제한적이다.",
+    "tags": [
+      "한화오션",
+      "한전기술",
+      "해양 SMR"
+    ],
+    "url": "https://www.smartbizn.com/news/articleView.html?idxno=162486",
+    "is_today": "Y",
+    "display_order": 38,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -630,7 +850,7 @@
     ],
     "url": "https://news.knn.co.kr/news/article/195784",
     "is_today": "Y",
-    "display_order": 29,
+    "display_order": 39,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -652,7 +872,7 @@
     ],
     "url": "https://www.nocutnews.co.kr/news/6621327?utm_source=naver&utm_medium=article&utm_campaign=20261214144702",
     "is_today": "Y",
-    "display_order": 30,
+    "display_order": 40,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -674,7 +894,7 @@
     ],
     "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97544",
     "is_today": "Y",
-    "display_order": 31,
+    "display_order": 41,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -696,7 +916,7 @@
     ],
     "url": "https://www.g-enews.com/view.php?ud=20261214095545709627fa31d75c_1",
     "is_today": "Y",
-    "display_order": 32,
+    "display_order": 42,
     "is_key_issue": "N",
     "issue_order": 9999
   }
