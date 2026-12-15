@@ -1,38 +1,47 @@
 ﻿{
-  "generated_at": "2026.12.15 02:36:04",
-  "base_date": "2026.12.15",
-  "total_articles": 2186,
-  "today_articles": 42,
-  "archive_articles": 2144,
-  "important_articles": 2,
-  "normal_articles": 35,
-  "reference_articles": 5,
+  "generated_at": "2026.12.15 21:36:56",
+  "base_date": "2026.12.16",
+  "total_articles": 2200,
+  "today_articles": 26,
+  "archive_articles": 2174,
+  "important_articles": 3,
+  "normal_articles": 21,
+  "reference_articles": 2,
   "top_keywords": [
-    "전기요금",
-    "12차 전기본",
-    "여수산단",
-    "CCUS",
-    "ESS"
+    "ESS",
+    "LNG 열병합",
+    "데이터센터",
+    "배출권거래제",
+    "여수산단"
   ],
   "priority_counts": {
-    "중요": 2,
-    "보통": 35,
-    "참고": 5
+    "중요": 3,
+    "보통": 21,
+    "참고": 2
   },
   "category_counts": {
-    "정책·제도": 8,
-    "탄소·ESG": 9,
-    "산업·고객": 8,
+    "탄소·ESG": 4,
+    "정책·제도": 5,
+    "AI·데이터센터": 3,
+    "LNG·에너지안보": 4,
+    "산업·고객": 6,
+    "전력시장": 1,
     "계통·인프라": 2,
-    "LNG·에너지안보": 6,
-    "AI·데이터센터": 4,
-    "전력시장": 4,
     "기타": 1
   },
   "key_issues": [
     {
-      "id": "N20261215-2620",
+      "id": "N20261215-2630",
       "issue_order": 1,
+      "title": "韓, 탄소포집활용 기술 세계최초로 인정",
+      "summary": "한국이 CCU 기술로 저감한 탄소 감축량을 공식적으로 배출권거래제 시장에서 인정하기로 했다는 내용이다.",
+      "implication": "군산 바이오매스 발전소 CCU(CO₂·탄산 판매) 추진 시 감축분의 배출권 인정 가능성을 검토할 필요가 있다.",
+      "category": "탄소·ESG",
+      "url": "https://www.mk.co.kr/article/12234865"
+    },
+    {
+      "id": "N20261215-2620",
+      "issue_order": 2,
       "title": "2년 지연 열병합발전소 용량입찰, 내년 1월 열린다",
       "summary": "2년 넘게 지연된 집단에너지 분야 신규 LNG 열병합발전소 용량시장 본입찰이 내년 1월 열리며, 규모는 1.3GW라는 내용이다.",
       "implication": "집단에너지 열병합 신규 진입 용량과 입찰 일정이 공식화된 만큼 당사 LNG 전환·신규 설비 계획과의 연계 검토가 필요하다.",
@@ -41,21 +50,12 @@
     },
     {
       "id": "N20261215-2609",
-      "issue_order": 2,
+      "issue_order": 3,
       "title": "이달 말 문 닫으려던 태안화력 2호기, 15개월 더 돌린다",
       "summary": "이달 말 가동 중단 예정이던 태안화력 2호기가 중동 전쟁 이후 석탄 사용 증가 등으로 15개월 더 가동된다는 내용이다.",
       "implication": "석탄 폐지 일정이 연기되는 흐름이 12차 전기본의 석탄 폐지·LNG 전환 논의와 당사 여수 LNG 전환 검토에 영향을 줄 수 있다.",
       "category": "정책·제도",
       "url": "https://www.chosun.com/economy/industry-company/2026/12/15/72ABMB25YJA7NPAGIAZAXBUFGQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
-    },
-    {
-      "id": "N20261215-2621",
-      "issue_order": 3,
-      "title": "2035년 재생에너지 발전 비중 30% 이상… 탈탄소 내건 국가환경계획",
-      "summary": "정부가 국가환경종합계획 수정안에서 2040년 온실가스를 2018년 대비 최대 80% 감축하고 재생에너지 발전 비중을 2035년 30% 이상으로 높이는 방향을 담았다는 내용이다.",
-      "implication": "중장기 탈탄소·재생에너지 확대 기조는 석탄 전환, 바이오매스, 배출권 부담 검토 시 참고할 정책 방향이다.",
-      "category": "탄소·ESG",
-      "url": "https://www.hani.co.kr/arti/society/environment/1292041.html"
     }
   ]
 }
