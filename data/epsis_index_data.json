@@ -1,11 +1,43 @@
 [
   {
-    "date": "2026-12-17",
-    "smp": 149.77,
+    "date": "2026-12-21",
+    "smp": 129.87,
     "max_power": null,
     "min_power": null,
     "reserve_power": null,
     "reserve_ratio": null
+  },
+  {
+    "date": "2026-12-20",
+    "smp": 101.69,
+    "max_power": 69204.0,
+    "min_power": 53637.0,
+    "reserve_power": 30842.0,
+    "reserve_ratio": 44.6
+  },
+  {
+    "date": "2026-12-19",
+    "smp": 110.64,
+    "max_power": 69263.0,
+    "min_power": 53658.0,
+    "reserve_power": 32106.0,
+    "reserve_ratio": 46.4
+  },
+  {
+    "date": "2026-12-18",
+    "smp": 140.29,
+    "max_power": 79535.0,
+    "min_power": 60699.0,
+    "reserve_power": 27169.0,
+    "reserve_ratio": 34.2
+  },
+  {
+    "date": "2026-12-17",
+    "smp": 149.77,
+    "max_power": 81015.0,
+    "min_power": 59906.0,
+    "reserve_power": 24513.0,
+    "reserve_ratio": 30.3
   },
   {
     "date": "2026-12-16",
@@ -2894,37 +2926,5 @@
     "min_power": 49574.0,
     "reserve_power": 34746.0,
     "reserve_ratio": 52.2
-  },
-  {
-    "date": "2025-12-20",
-    "smp": 71.46,
-    "max_power": 64243.0,
-    "min_power": 57087.0,
-    "reserve_power": 32340.0,
-    "reserve_ratio": 50.3
-  },
-  {
-    "date": "2025-12-19",
-    "smp": 94.35,
-    "max_power": 81098.0,
-    "min_power": 60410.0,
-    "reserve_power": 21892.0,
-    "reserve_ratio": 27.0
-  },
-  {
-    "date": "2025-12-18",
-    "smp": 92.49,
-    "max_power": 79780.0,
-    "min_power": 60153.0,
-    "reserve_power": 22686.0,
-    "reserve_ratio": 28.4
-  },
-  {
-    "date": "2025-12-17",
-    "smp": 96.9,
-    "max_power": 77799.0,
-    "min_power": 58813.0,
-    "reserve_power": 22113.0,
-    "reserve_ratio": 28.4
   }
 ]

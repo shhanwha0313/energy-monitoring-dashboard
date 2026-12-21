@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-18",
+    "price": 30200,
+    "change": 100,
+    "change_rate": 0.33,
+    "volume": 55775
+  },
+  {
+    "date": "2026-12-17",
+    "price": 30100,
+    "change": 150,
+    "change_rate": 0.5,
+    "volume": 97064
+  },
+  {
+    "date": "2026-12-16",
+    "price": 29950,
+    "change": -100,
+    "change_rate": -0.33,
+    "volume": 207478
+  },
+  {
     "date": "2026-12-15",
     "price": 30050,
     "change": 50,
