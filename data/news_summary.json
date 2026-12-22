@@ -1,37 +1,46 @@
 ﻿{
-  "generated_at": "2026.12.22 06:02:54",
+  "generated_at": "2026.12.22 06:07:35",
   "base_date": "2026.12.22",
-  "total_articles": 2225,
-  "today_articles": 14,
+  "total_articles": 2234,
+  "today_articles": 23,
   "archive_articles": 2211,
-  "important_articles": 4,
-  "normal_articles": 9,
-  "reference_articles": 1,
+  "important_articles": 5,
+  "normal_articles": 16,
+  "reference_articles": 2,
   "top_keywords": [
+    "전기요금",
+    "ESS",
+    "LNG",
     "경쟁입찰",
-    "2040 온실가스",
-    "AI 데이터센터",
-    "AI데이터센터 특별법",
-    "ESS"
+    "발전용 LNG"
   ],
   "priority_counts": {
-    "중요": 4,
-    "보통": 9,
-    "참고": 1
+    "중요": 5,
+    "보통": 16,
+    "참고": 2
   },
   "category_counts": {
-    "정책·제도": 3,
-    "LNG·에너지안보": 3,
-    "전력시장": 1,
-    "산업·고객": 2,
-    "AI·데이터센터": 2,
-    "계통·인프라": 2,
+    "전력시장": 3,
+    "정책·제도": 5,
+    "LNG·에너지안보": 4,
+    "산업·고객": 4,
+    "계통·인프라": 3,
+    "AI·데이터센터": 3,
     "탄소·ESG": 1
   },
   "key_issues": [
     {
-      "id": "N20261222-2657",
+      "id": "N20261222-2669",
       "issue_order": 1,
+      "title": "내년 4월 산업용 전기요금 지역별 차등…남부권 최대 16.4원↓(종합)",
+      "summary": "정부가 내년 4월 1일부터 산업용 전기요금을 지역별로 차등 적용해 남부권은 kWh당 최대 16.4원 인하하고, 전력시장 지역가격제(LMP)도 함께 도입한다는 내용이다.",
+      "implication": "LMP 도입으로 지역별 SMP 체계가 바뀌는 만큼 여수·군산 사업장의 손익과 고객사 요금 변화를 함께 점검할 필요가 있다.",
+      "category": "전력시장",
+      "url": "https://www.yna.co.kr/view/AKR20261222064151530?input=1195m"
+    },
+    {
+      "id": "N20261222-2657",
+      "issue_order": 2,
       "title": "재생에너지 1.4조 투입 50GW 달성 목표…전기차 보조금...",
       "summary": "정부가 RPS 제도를 폐지하고 장기고정가격 기반 경쟁입찰시장을 확대해 재생에너지 발전단가를 낮추겠다는 계획을 내놨다는 내용이다.",
       "implication": "RPS 폐지와 입찰시장 전환은 군산 바이오매스 REC 수익 구조에 직결되므로 세부 제도 설계를 면밀히 추적해야 한다.",
@@ -40,21 +49,12 @@
     },
     {
       "id": "N20261222-2656",
-      "issue_order": 2,
+      "issue_order": 3,
       "title": "석유 최고가격제 내년 단계적 해제…유가 안정 땐 연초부터 검토",
       "summary": "정부가 석유 최고가격제를 내년 단계적으로 해제하고, 발전용 LNG 개별소비세 15% 감면을 내년 6월까지 연장한다는 내용이다.",
       "implication": "발전용 LNG 세율 감면 연장은 LNG 전환을 추진하는 여수 발전 연료비 전망에 직접 반영할 사안이다.",
       "category": "LNG·에너지안보",
       "url": "https://www.news1.kr/economy/trend/6394075"
-    },
-    {
-      "id": "N20261222-2658",
-      "issue_order": 3,
-      "title": "정부, 마지막 육상풍력 경쟁입찰 공고…300MW 규모",
-      "summary": "정부가 RPS 제도에 따른 마지막 육상풍력 고정가격계약 경쟁입찰(300MW)을 공고했고 내년 2월 2일까지 접수한다는 내용이다.",
-      "implication": "RPS 고정가격계약의 마지막 입찰이라는 점에서 제도 전환 흐름을 확인할 수 있어 바이오매스 계약 환경 검토에 참고된다.",
-      "category": "정책·제도",
-      "url": "https://www.tjb.co.kr/news05/bodo/view/id/107506"
     }
   ]
 }

@@ -1,5 +1,27 @@
 ﻿[
   {
+    "id": "N20261222-2669",
+    "date": "2026.12.22",
+    "datetime": "2026.12.22 13:47",
+    "title": "내년 4월 산업용 전기요금 지역별 차등…남부권 최대 16.4원↓(종합)",
+    "source": "연합뉴스",
+    "priority": "중요",
+    "category": "전력시장",
+    "detail_category": "산업용 지역요금제·LMP",
+    "summary": "정부가 내년 4월 1일부터 산업용 전기요금을 지역별로 차등 적용해 남부권은 kWh당 최대 16.4원 인하하고, 전력시장 지역가격제(LMP)도 함께 도입한다는 내용이다.",
+    "implication": "LMP 도입으로 지역별 SMP 체계가 바뀌는 만큼 여수·군산 사업장의 손익과 고객사 요금 변화를 함께 점검할 필요가 있다.",
+    "tags": [
+      "지역요금제",
+      "LMP",
+      "산업용 전기요금"
+    ],
+    "url": "https://www.yna.co.kr/view/AKR20261222064151530?input=1195m",
+    "is_today": "Y",
+    "display_order": 1,
+    "is_key_issue": "Y",
+    "issue_order": 1
+  },
+  {
     "id": "N20261222-2657",
     "date": "2026.12.22",
     "datetime": "2026.12.22 10:31",
@@ -17,9 +39,9 @@
     ],
     "url": "https://www.newspim.com/news/view/20261221001050",
     "is_today": "Y",
-    "display_order": 1,
+    "display_order": 2,
     "is_key_issue": "Y",
-    "issue_order": 1
+    "issue_order": 2
   },
   {
     "id": "N20261222-2656",
@@ -39,9 +61,9 @@
     ],
     "url": "https://www.news1.kr/economy/trend/6394075",
     "is_today": "Y",
-    "display_order": 2,
+    "display_order": 3,
     "is_key_issue": "Y",
-    "issue_order": 2
+    "issue_order": 3
   },
   {
     "id": "N20261222-2658",
@@ -61,9 +83,9 @@
     ],
     "url": "https://www.tjb.co.kr/news05/bodo/view/id/107506",
     "is_today": "Y",
-    "display_order": 3,
-    "is_key_issue": "Y",
-    "issue_order": 3
+    "display_order": 4,
+    "is_key_issue": "N",
+    "issue_order": 9999
   },
   {
     "id": "N20261222-2655",
@@ -83,7 +105,161 @@
     ],
     "url": "https://www.newsis.com/view/NISX20261221_0003917577",
     "is_today": "Y",
-    "display_order": 4,
+    "display_order": 5,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261222-2673",
+    "date": "2026.12.22",
+    "datetime": "2026.12.22 15:00",
+    "title": "정부, 전기요금 연료비조정단가 상·하한 확대 검토 공식화",
+    "source": "전기신문",
+    "priority": "보통",
+    "category": "전력시장",
+    "detail_category": "연료비조정단가",
+    "summary": "정부가 전기요금 연료비조정단가 상·하한 확대 검토를 공식화했으며, LNG 가격 상승이 필요 조정단가를 끌어올렸다는 내용이다.",
+    "implication": "연료비 연동 폭이 커지면 LNG 가격이 요금과 한전 재무에 더 크게 반영될 수 있다.",
+    "tags": [
+      "연료비조정단가",
+      "LNG",
+      "전기요금"
+    ],
+    "url": "https://www.electimes.com/news/articleView.html?idxno=376393",
+    "is_today": "Y",
+    "display_order": 6,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261222-2671",
+    "date": "2026.12.22",
+    "datetime": "2026.12.22 14:43",
+    "title": "산단 산업전기요금 ㎾h당 14.4원 인하…여수상의 \"환영\"",
+    "source": "뉴시스",
+    "priority": "보통",
+    "category": "산업·고객",
+    "detail_category": "여수산단 전기요금",
+    "summary": "여수국가산단 산업용 전기요금이 내년 4월부터 kWh당 14.4원 인하되며, 여수상의는 입주기업 전력비가 연간 최대 2000억원 줄 것으로 예상한다는 내용이다.",
+    "implication": "여수 석유화학 고객사의 전력비 부담이 줄어 자가발전·열 공급 대비 한전 수전 경쟁력이 달라질 수 있다.",
+    "tags": [
+      "여수국가산단",
+      "산업용 전기요금",
+      "여수상의"
+    ],
+    "url": "https://www.newsis.com/view/NISX20261222_0003919421",
+    "is_today": "Y",
+    "display_order": 7,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261222-2674",
+    "date": "2026.12.22",
+    "datetime": "2026.12.22 14:26",
+    "title": "가스·석유공사 통합, \"재무·정책 타당성 검증해야\"",
+    "source": "에너지신문",
+    "priority": "보통",
+    "category": "LNG·에너지안보",
+    "detail_category": "가스·석유공사 통합",
+    "summary": "가스공사·석유공사 통합과 공공 LNG 도입체계 개편에 대해 재무·정책 타당성 검증이 필요하다는 논의가 나왔고, 발전용 LNG 가격과 SMP에 영향을 줄 수 있다는 내용이다.",
+    "implication": "공공 LNG 도입체계 개편은 발전용 가스 가격 구조에 영향을 줄 수 있어 동향 모니터링이 필요하다.",
+    "tags": [
+      "가스공사",
+      "석유공사 통합",
+      "발전용 LNG"
+    ],
+    "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230791",
+    "is_today": "Y",
+    "display_order": 8,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261222-2676",
+    "date": "2026.12.22",
+    "datetime": "2026.12.22 14:14",
+    "title": "(2027산업전망③중후장대)‘전쟁 특수’ 걷히는 2027년…‘본업 체력’...",
+    "source": "뉴스토마토",
+    "priority": "보통",
+    "category": "산업·고객",
+    "detail_category": "석유화학 업황",
+    "summary": "전쟁 특수가 잦아드는 내년에는 석유화학 등 중후장대 업종에 공급과잉과 경쟁 심화가 나타날 것이라는 내용이다.",
+    "implication": "여수 석유화학 고객사 업황 약화는 증기·전력 수요에 영향을 줄 수 있다.",
+    "tags": [
+      "석유화학",
+      "2027 전망",
+      "공급과잉"
+    ],
+    "url": "http://www.newstomato.com/ReadNews.aspx?no=1325031&inflow=N",
+    "is_today": "Y",
+    "display_order": 9,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261222-2670",
+    "date": "2026.12.22",
+    "datetime": "2026.12.22 13:54",
+    "title": "한전 이사회, 지역별 차등요금제 공급약관 개정 의결…노조 주장 반영",
+    "source": "e-플랫폼",
+    "priority": "보통",
+    "category": "정책·제도",
+    "detail_category": "지역별 차등요금 약관",
+    "summary": "한전 이사회가 지역별 차등요금제 도입을 위한 공급약관 개정안을 의결했다는 내용이다.",
+    "implication": "지역요금제 시행을 위한 약관 절차가 진행되어 고객사 적용 요금 구조 확인이 필요하다.",
+    "tags": [
+      "한전 이사회",
+      "공급약관",
+      "지역별 차등요금"
+    ],
+    "url": "http://www.e-platform.net/news/articleView.html?idxno=108139",
+    "is_today": "Y",
+    "display_order": 10,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261222-2672",
+    "date": "2026.12.22",
+    "datetime": "2026.12.22 13:31",
+    "title": "기후장관 \"용도별 전기요금 단계적으로 현실화\"…주택용 등 인상 시사",
+    "source": "머니투데이",
+    "priority": "보통",
+    "category": "정책·제도",
+    "detail_category": "전기요금 현실화",
+    "summary": "기후부 장관이 용도별 전기요금을 단계적으로 현실화하겠다며 주택용 등의 인상 가능성을 시사했다는 내용이다.",
+    "implication": "산업용 요금 인하와 별개로 중장기 요금 인상 기조가 확인되어 요금 전망 점검이 필요하다.",
+    "tags": [
+      "전기요금",
+      "단계적 현실화",
+      "한전 재무"
+    ],
+    "url": "https://www.mt.co.kr/economy/2026/12/22/2026122211132065862",
+    "is_today": "Y",
+    "display_order": 11,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261222-2675",
+    "date": "2026.12.22",
+    "datetime": "2026.12.22 12:00",
+    "title": "\"ESS 보안이 곧 전력망 안전\"…기후부, 민관 보안 점검회의",
+    "source": "뉴시스",
+    "priority": "보통",
+    "category": "계통·인프라",
+    "detail_category": "ESS 보안",
+    "summary": "기후부가 ESS 보급 확대에 대비해 배터리 생산부터 전력망 연계까지 보안체계를 점검하는 민관 회의를 23일 연다는 내용이다.",
+    "implication": "ESS·유연성 자원 규제가 강화될 수 있어 당사 ESS 활용 검토 시 보안 요건을 고려해야 한다.",
+    "tags": [
+      "ESS",
+      "보안",
+      "전력망"
+    ],
+    "url": "https://www.newsis.com/view/NISX20261222_0003918772",
+    "is_today": "Y",
+    "display_order": 12,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -105,7 +281,7 @@
     ],
     "url": "https://www.namdonews.com/news/articleView.html?idxno=932959",
     "is_today": "Y",
-    "display_order": 5,
+    "display_order": 13,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -127,7 +303,7 @@
     ],
     "url": "http://www.yonhapnewstv.co.kr/news/AKR20261222104950unG",
     "is_today": "Y",
-    "display_order": 6,
+    "display_order": 14,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -149,7 +325,7 @@
     ],
     "url": "https://view.asiae.co.kr/article/2026122210454370018",
     "is_today": "Y",
-    "display_order": 7,
+    "display_order": 15,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -171,7 +347,7 @@
     ],
     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261222010008948",
     "is_today": "Y",
-    "display_order": 8,
+    "display_order": 16,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -193,7 +369,7 @@
     ],
     "url": "https://www.m-economynews.com/news/article.html?no=74689",
     "is_today": "Y",
-    "display_order": 9,
+    "display_order": 17,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -215,7 +391,7 @@
     ],
     "url": "https://www.ajunews.com/view/20261222090338888",
     "is_today": "Y",
-    "display_order": 10,
+    "display_order": 18,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -237,7 +413,7 @@
     ],
     "url": "https://www.epnc.co.kr/news/articleView.html?idxno=411545",
     "is_today": "Y",
-    "display_order": 11,
+    "display_order": 19,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -259,7 +435,7 @@
     ],
     "url": "http://www.ferrotimes.com/news/articleView.html?idxno=52188",
     "is_today": "Y",
-    "display_order": 12,
+    "display_order": 20,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -281,7 +457,29 @@
     ],
     "url": "http://www.breaknews.com/1262535",
     "is_today": "Y",
-    "display_order": 13,
+    "display_order": 21,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261222-2677",
+    "date": "2026.12.22",
+    "datetime": "2026.12.22 12:13",
+    "title": "AI 전력난 현실화하나…美 최대 전력망 \"내년 여름 순환정전 우려\"",
+    "source": "뉴시스",
+    "priority": "참고",
+    "category": "AI·데이터센터",
+    "detail_category": "해외 전력수급",
+    "summary": "미국 PJM이 내년 여름 6500MW의 공급 부족과 순환정전 가능성을 우려했다는 내용이다.",
+    "implication": "데이터센터발 전력수요 증가가 해외 계통 안정성에 미치는 영향을 보여주는 사례다.",
+    "tags": [
+      "PJM",
+      "데이터센터",
+      "전력난"
+    ],
+    "url": "https://www.newsis.com/view/NISX20261222_0003918986",
+    "is_today": "Y",
+    "display_order": 22,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -302,7 +500,7 @@
     ],
     "url": "https://www.hellot.net/news/article.html?no=117337",
     "is_today": "Y",
-    "display_order": 14,
+    "display_order": 23,
     "is_key_issue": "N",
     "issue_order": 9999
   }
