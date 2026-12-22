@@ -110,6 +110,28 @@
     "issue_order": 9999
   },
   {
+    "id": "N20261222-2680",
+    "date": "2026.12.22",
+    "datetime": "2026.12.22 15:26",
+    "title": "“LNG 남아돈다더니”…5년간 빗나간 전망, 이번엔 맞을까",
+    "source": "에너지경제",
+    "priority": "보통",
+    "category": "LNG·에너지안보",
+    "detail_category": "LNG 수급 전망",
+    "summary": "중동 전쟁으로 LNG 공급난이 심화하고 있지만 LNG 수출시설에 428조원 규모 투자가 이뤄지고 있어 공급 과잉 전망이 이번에는 현실화할지 주목된다는 내용이다.",
+    "implication": "발전용 LNG 가격 전망은 연료비조정단가와 SMP에 영향을 주므로 LNG 수급 전망의 변화를 모니터링할 필요가 있다.",
+    "tags": [
+      "LNG",
+      "공급과잉",
+      "중동"
+    ],
+    "url": "https://www.ekn.kr/web/view.php?key=20261222021546740",
+    "is_today": "Y",
+    "display_order": 6,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
     "id": "N20261222-2673",
     "date": "2026.12.22",
     "datetime": "2026.12.22 15:00",
@@ -127,7 +149,30 @@
     ],
     "url": "https://www.electimes.com/news/articleView.html?idxno=376393",
     "is_today": "Y",
-    "display_order": 6,
+    "display_order": 7,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261222-2679",
+    "date": "2026.12.22",
+    "datetime": "2026.12.22 14:58",
+    "title": "이 대통령 \"필요하면 태양전력공사 만들어라\"",
+    "source": "중소기업신문",
+    "priority": "보통",
+    "category": "계통·인프라",
+    "detail_category": "배전망 ESS·태양광 연계",
+    "summary": "이 대통령이 필요하면 태양전력공사를 만들라고 언급했고, 2030년까지 배전망·변전소에 ESS를 설치해 태양광 4.6GW를 추가 연계하는 계획이 소개됐다는 내용이다.",
+    "implication": "배전망 ESS 확대는 계통 혼잡과 지역 재생에너지 연계 여건을 바꿀 수 있어 SMP·LMP 영향 관점에서 참고할 만하다.",
+    "tags": [
+      "ESS",
+      "배전망",
+      "태양광",
+      "햇빛소득마을"
+    ],
+    "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367902",
+    "is_today": "Y",
+    "display_order": 8,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -149,7 +194,29 @@
     ],
     "url": "https://www.newsis.com/view/NISX20261222_0003919421",
     "is_today": "Y",
-    "display_order": 7,
+    "display_order": 9,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261222-2678",
+    "date": "2026.12.22",
+    "datetime": "2026.12.22 14:32",
+    "title": "산업 지역별 전기료·LMP 내년 4월 도입…한전 재무대책 상반기 발표",
+    "source": "에너지경제",
+    "priority": "보통",
+    "category": "전력시장",
+    "detail_category": "한전 재무·지역요금제",
+    "summary": "산업용 지역별 전기요금과 LMP를 내년 4월 도입하며, 한전 재무 부담을 덜기 위해 한전 출자 5000억원·취약계층 요금 지원 3500억원·송배전망 ESS 구축비 5700억원을 예산에 반영했고 재무대책은 상반기에 발표한다는 내용이다.",
+    "implication": "LMP 도입에 따른 한전 보전 방식과 상반기 재무대책 내용이 향후 전기요금·도매가격 정책 변화로 이어질 수 있어 추적이 필요하다.",
+    "tags": [
+      "지역요금제",
+      "LMP",
+      "한전 재무"
+    ],
+    "url": "https://www.ekn.kr/web/view.php?key=20261222024436676",
+    "is_today": "Y",
+    "display_order": 10,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -171,7 +238,7 @@
     ],
     "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230791",
     "is_today": "Y",
-    "display_order": 8,
+    "display_order": 11,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -193,7 +260,7 @@
     ],
     "url": "http://www.newstomato.com/ReadNews.aspx?no=1325031&inflow=N",
     "is_today": "Y",
-    "display_order": 9,
+    "display_order": 12,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -215,7 +282,29 @@
     ],
     "url": "http://www.e-platform.net/news/articleView.html?idxno=108139",
     "is_today": "Y",
-    "display_order": 10,
+    "display_order": 13,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261222-2681",
+    "date": "2026.12.22",
+    "datetime": "2026.12.22 13:41",
+    "title": "\"고객사 없는데 착공식?\" 당진 AI 데이터센터 향한 의문",
+    "source": "오마이뉴스",
+    "priority": "보통",
+    "category": "AI·데이터센터",
+    "detail_category": "데이터센터 전력공급",
+    "summary": "당진 AI 데이터센터 착공식을 두고 고객사 부재 논란이 제기됐고, 토론에서는 재생에너지만으로는 데이터센터 전력수요를 충족하기 어려워 SMR·초소형원전까지 거론된다는 내용이다.",
+    "implication": "데이터센터 전력공급 방식 논의가 진행 중이어서 당사의 데이터센터 전력공급 검토 시 수요 확실성과 공급원 구성을 함께 살펴볼 필요가 있다.",
+    "tags": [
+      "데이터센터",
+      "전력공급",
+      "SMR"
+    ],
+    "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296334&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+    "is_today": "Y",
+    "display_order": 14,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -237,7 +326,7 @@
     ],
     "url": "https://www.mt.co.kr/economy/2026/12/22/2026122211132065862",
     "is_today": "Y",
-    "display_order": 11,
+    "display_order": 15,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -259,7 +348,7 @@
     ],
     "url": "https://www.newsis.com/view/NISX20261222_0003918772",
     "is_today": "Y",
-    "display_order": 12,
+    "display_order": 16,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -281,7 +370,7 @@
     ],
     "url": "https://www.namdonews.com/news/articleView.html?idxno=932959",
     "is_today": "Y",
-    "display_order": 13,
+    "display_order": 17,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -303,7 +392,7 @@
     ],
     "url": "http://www.yonhapnewstv.co.kr/news/AKR20261222104950unG",
     "is_today": "Y",
-    "display_order": 14,
+    "display_order": 18,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -325,7 +414,7 @@
     ],
     "url": "https://view.asiae.co.kr/article/2026122210454370018",
     "is_today": "Y",
-    "display_order": 15,
+    "display_order": 19,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -347,7 +436,7 @@
     ],
     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261222010008948",
     "is_today": "Y",
-    "display_order": 16,
+    "display_order": 20,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -369,7 +458,7 @@
     ],
     "url": "https://www.m-economynews.com/news/article.html?no=74689",
     "is_today": "Y",
-    "display_order": 17,
+    "display_order": 21,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -391,7 +480,7 @@
     ],
     "url": "https://www.ajunews.com/view/20261222090338888",
     "is_today": "Y",
-    "display_order": 18,
+    "display_order": 22,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -413,7 +502,7 @@
     ],
     "url": "https://www.epnc.co.kr/news/articleView.html?idxno=411545",
     "is_today": "Y",
-    "display_order": 19,
+    "display_order": 23,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -435,7 +524,7 @@
     ],
     "url": "http://www.ferrotimes.com/news/articleView.html?idxno=52188",
     "is_today": "Y",
-    "display_order": 20,
+    "display_order": 24,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -457,7 +546,73 @@
     ],
     "url": "http://www.breaknews.com/1262535",
     "is_today": "Y",
-    "display_order": 21,
+    "display_order": 25,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261222-2684",
+    "date": "2026.12.22",
+    "datetime": "2026.12.22 15:58",
+    "title": "캐나다, 온타리오 탄소포집·지중저장 투자 세액공제 확대",
+    "source": "비건뉴스",
+    "priority": "참고",
+    "category": "탄소·ESG",
+    "detail_category": "CCUS 지원제도",
+    "summary": "캐나다 온타리오가 탄소포집·지중저장(CCUS) 투자에 대한 환급형 세액공제를 확대한다는 내용이다.",
+    "implication": "해외 CCUS 지원제도 사례로, 군산 바이오매스 CCU 추진 시 지원방식 검토에 참고할 수 있다.",
+    "tags": [
+      "CCUS",
+      "세액공제",
+      "캐나다"
+    ],
+    "url": "https://www.vegannews.co.kr/news/article.html?no=427829",
+    "is_today": "Y",
+    "display_order": 26,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261222-2683",
+    "date": "2026.12.22",
+    "datetime": "2026.12.22 15:04",
+    "title": "유럽도 녹색전환 후퇴…전기차·수소·CCS 정책까지 '흔들'",
+    "source": "ESG경제",
+    "priority": "참고",
+    "category": "탄소·ESG",
+    "detail_category": "EU 배출권 개편",
+    "summary": "EU 환경장관들이 배출권거래제 개편안을 논의했으나 합의에 실패했고, 유럽의 녹색전환 정책이 전기차·수소·CCS 분야에서도 흔들리고 있다는 내용이다.",
+    "implication": "EU 배출권제도 개편 난항은 국제 탄소가격 흐름과 CCU·CCS 정책 환경을 가늠하는 참고 자료가 된다.",
+    "tags": [
+      "EU ETS",
+      "배출권",
+      "CCS"
+    ],
+    "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17845",
+    "is_today": "Y",
+    "display_order": 27,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261222-2682",
+    "date": "2026.12.22",
+    "datetime": "2026.12.22 12:41",
+    "title": "‘유럽이 러시아 가스 끊으면, AI가 신음한다고?’",
+    "source": "KBS",
+    "priority": "참고",
+    "category": "LNG·에너지안보",
+    "detail_category": "유럽 LNG 공급망",
+    "summary": "유럽이 새해 첫날부터 러시아산 LNG 수입을 완전히 중단하기로 했으며, 한겨울에 비축량도 많지 않다는 내용이다.",
+    "implication": "유럽의 LNG 대체 수요 확대는 글로벌 LNG 가격과 국내 도입 여건에 영향을 줄 수 있다.",
+    "tags": [
+      "러시아 LNG",
+      "유럽",
+      "공급망"
+    ],
+    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745235&ref=A",
+    "is_today": "Y",
+    "display_order": 28,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -479,7 +634,7 @@
     ],
     "url": "https://www.newsis.com/view/NISX20261222_0003918986",
     "is_today": "Y",
-    "display_order": 22,
+    "display_order": 29,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -500,7 +655,7 @@
     ],
     "url": "https://www.hellot.net/news/article.html?no=117337",
     "is_today": "Y",
-    "display_order": 23,
+    "display_order": 30,
     "is_key_issue": "N",
     "issue_order": 9999
   }

@@ -1,32 +1,32 @@
 ﻿{
-  "generated_at": "2026.12.22 06:07:35",
+  "generated_at": "2026.12.22 07:34:11",
   "base_date": "2026.12.22",
-  "total_articles": 2234,
-  "today_articles": 23,
+  "total_articles": 2241,
+  "today_articles": 30,
   "archive_articles": 2211,
   "important_articles": 5,
-  "normal_articles": 16,
-  "reference_articles": 2,
+  "normal_articles": 20,
+  "reference_articles": 5,
   "top_keywords": [
-    "전기요금",
     "ESS",
     "LNG",
-    "경쟁입찰",
-    "발전용 LNG"
+    "전기요금",
+    "LMP",
+    "경쟁입찰"
   ],
   "priority_counts": {
     "중요": 5,
-    "보통": 16,
-    "참고": 2
+    "보통": 20,
+    "참고": 5
   },
   "category_counts": {
-    "전력시장": 3,
+    "전력시장": 4,
     "정책·제도": 5,
-    "LNG·에너지안보": 4,
+    "LNG·에너지안보": 6,
+    "계통·인프라": 4,
     "산업·고객": 4,
-    "계통·인프라": 3,
-    "AI·데이터센터": 3,
-    "탄소·ESG": 1
+    "AI·데이터센터": 4,
+    "탄소·ESG": 3
   },
   "key_issues": [
     {
