@@ -1,32 +1,33 @@
 ﻿{
-  "generated_at": "2026.12.22 21:36:33",
+  "generated_at": "2026.12.23 02:37:07",
   "base_date": "2026.12.23",
-  "total_articles": 2253,
-  "today_articles": 42,
+  "total_articles": 2260,
+  "today_articles": 49,
   "archive_articles": 2211,
   "important_articles": 6,
-  "normal_articles": 31,
-  "reference_articles": 5,
+  "normal_articles": 36,
+  "reference_articles": 7,
   "top_keywords": [
     "석유화학",
     "ESS",
     "LMP",
     "LNG",
-    "전기요금"
+    "데이터센터"
   ],
   "priority_counts": {
     "중요": 6,
-    "보통": 31,
-    "참고": 5
+    "보통": 36,
+    "참고": 7
   },
   "category_counts": {
-    "정책·제도": 9,
+    "정책·제도": 10,
     "전력시장": 5,
-    "LNG·에너지안보": 8,
-    "산업·고객": 6,
-    "계통·인프라": 5,
+    "LNG·에너지안보": 9,
+    "산업·고객": 8,
+    "기타": 1,
+    "계통·인프라": 6,
     "AI·데이터센터": 6,
-    "탄소·ESG": 3
+    "탄소·ESG": 4
   },
   "key_issues": [
     {
