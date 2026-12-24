@@ -1,61 +1,61 @@
 ﻿{
-  "generated_at": "2026.12.24 07:34:06",
-  "base_date": "2026.12.24",
-  "total_articles": 2295,
-  "today_articles": 46,
-  "archive_articles": 2249,
-  "important_articles": 2,
-  "normal_articles": 33,
-  "reference_articles": 11,
+  "generated_at": "2026.12.24 21:33:57",
+  "base_date": "2026.12.25",
+  "total_articles": 2303,
+  "today_articles": 26,
+  "archive_articles": 2277,
+  "important_articles": 1,
+  "normal_articles": 18,
+  "reference_articles": 7,
   "top_keywords": [
     "데이터센터",
-    "ESS",
+    "LMP",
     "LNG",
-    "지역난방공사",
-    "12차 전기본"
+    "RPS",
+    "산업용 전기요금"
   ],
   "priority_counts": {
-    "중요": 2,
-    "보통": 33,
-    "참고": 11
+    "중요": 1,
+    "보통": 18,
+    "참고": 7
   },
   "category_counts": {
-    "정책·제도": 10,
-    "전력시장": 9,
-    "기타": 3,
-    "LNG·에너지안보": 6,
-    "계통·인프라": 4,
-    "AI·데이터센터": 5,
-    "산업·고객": 5,
-    "탄소·ESG": 4
+    "정책·제도": 7,
+    "전력시장": 7,
+    "탄소·ESG": 1,
+    "산업·고객": 3,
+    "기타": 2,
+    "LNG·에너지안보": 1,
+    "계통·인프라": 1,
+    "AI·데이터센터": 4
   },
   "key_issues": [
     {
-      "id": "N20261223-2716",
+      "id": "N20261224-2739",
       "issue_order": 1,
-      "title": "LNG 용량시장 본입찰, '열 탈탄소' 문턱 높여…가격은 상한가 기준",
-      "summary": "기후에너지환경부가 LNG 용량시장 정규사업 설명회를 열어 본입찰에서 열 부문 탈탄소 평가를 강화하고 가격평가를 최저가 기준에서 상한가 기준으로 바꾼다고 밝혔다는 내용이다.",
-      "implication": "여수 LNG 전환 설비와 집단에너지 열병합의 입찰 참여 시 열 부문 비가격 배점과 상한가 기준이 수익성에 영향을 줄 수 있어 평가 항목 검토가 필요하다.",
+      "title": "한전 이사회, 산업용 할인 의결하며 '요금 정상화' 명시… 연료비...",
+      "summary": "한전 이사회가 산업용 전기요금 할인 약관 변경안을 의결하면서 '요금 정상화'를 명시했고, 노조는 LMP 도입을 요금 할인과 동시에 추진하라고 요구했다는 내용이다.",
+      "implication": "산업용 지역별 요금 약관이 확정 단계에 들어서 LMP 도입 논의와 함께 당사 고객사 전기요금 및 SMP 환경 변화를 점검할 필요가 있다.",
       "category": "정책·제도",
-      "url": "https://www.electimes.com/news/articleView.html?idxno=376549"
+      "url": "https://www.hankookilbo.com/news/article/A2026122415010005739?did=NA"
     },
     {
-      "id": "N20261223-2715",
+      "id": "N20261225-2744",
       "issue_order": 2,
-      "title": "산업용 전기요금 지역별 인하…여수·광양 혜택↑",
-      "summary": "정부가 내년 4월 1일부터 제주를 제외한 전국을 4개 광역권과 지방우대지수 기반 권역으로 나눠 산업용 전기요금을 지역별로 차등 적용하는 추진계획을 확정했고, 여수·광양 등 전남광주 지역이 인하 혜택을 받는다는 내용이다.",
-      "implication": "여수 석유화학 고객사의 전기요금 부담이 낮아지는 만큼 고객사의 증기·전력 선택과 당사 열·전력 공급 경쟁력에 미치는 영향을 점검할 필요가 있다.",
+      "title": "전력거래소, 소형 발전 묶는 VPP 사업자와 현안 논의",
+      "summary": "전력거래소가 소규모 발전설비를 묶는 VPP 사업자와 만나 시장 예측 가능성과 참여 여건 개선 방안을 논의했다는 내용이다.",
+      "implication": "분산자원 시장 참여 제도 변화가 당사 설비의 유연성 자원 활용 가능성과 연결될 수 있다.",
       "category": "전력시장",
-      "url": "http://news.lghellovision.net/news/articleView.html?idxno=567239"
+      "url": "https://www.vegannews.co.kr/news/article.html?no=429619"
     },
     {
-      "id": "N20261224-2733",
+      "id": "N20261224-2743",
       "issue_order": 3,
-      "title": "석탄 대체에 재생e 투자까지…‘두 짐’ 진 발전공기업",
-      "summary": "정부가 RPS 개편 방향으로 재생에너지원별 보급 물량을 정하고 경쟁입찰로 사업자를 선정하는 계약시장 제도 도입을 공개했다는 내용이다.",
-      "implication": "RPS·REC 제도 전환은 군산 바이오매스 발전의 수익 구조와 직결되므로 세부 입찰 방식과 바이오매스 처리를 계속 확인할 필요가 있다.",
-      "category": "정책·제도",
-      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261224010010221"
+      "title": "배출권 가격표만 손본다고 감축투자 늘까",
+      "summary": "배출권 가격 조정만으로 기업의 감축투자가 늘어날지 의문을 제기하며 배출권거래제 작동 문제를 짚은 내용이다.",
+      "implication": "배출권 시장안정화 논의가 당사 배출권 비용 부담에 미칠 영향을 살펴볼 필요가 있다.",
+      "category": "탄소·ESG",
+      "url": "https://www.khan.co.kr/article/202612242013005"
     }
   ]
 }
