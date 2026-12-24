@@ -1,32 +1,32 @@
 ﻿{
-  "generated_at": "2026.12.23 21:36:38",
+  "generated_at": "2026.12.24 02:35:55",
   "base_date": "2026.12.24",
-  "total_articles": 2280,
-  "today_articles": 31,
+  "total_articles": 2288,
+  "today_articles": 39,
   "archive_articles": 2249,
   "important_articles": 2,
-  "normal_articles": 22,
-  "reference_articles": 7,
+  "normal_articles": 28,
+  "reference_articles": 9,
   "top_keywords": [
-    "ESS",
     "데이터센터",
+    "ESS",
     "12차 전기본",
     "BESS",
-    "LNG 전환"
+    "LNG"
   ],
   "priority_counts": {
     "중요": 2,
-    "보통": 22,
-    "참고": 7
+    "보통": 28,
+    "참고": 9
   },
   "category_counts": {
-    "정책·제도": 7,
-    "전력시장": 6,
-    "AI·데이터센터": 2,
-    "계통·인프라": 3,
+    "정책·제도": 8,
+    "전력시장": 7,
+    "계통·인프라": 4,
+    "AI·데이터센터": 5,
+    "산업·고객": 5,
     "탄소·ESG": 4,
     "LNG·에너지안보": 5,
-    "산업·고객": 3,
     "기타": 1
   },
   "key_issues": [
@@ -49,13 +49,13 @@
       "url": "http://news.lghellovision.net/news/articleView.html?idxno=567239"
     },
     {
-      "id": "N20261224-2719",
+      "id": "N20261224-2725",
       "issue_order": 3,
-      "title": "'발전소 옆'이 AI 데이터센터 명당",
-      "summary": "울산 AI 데이터센터가 SK멀티유틸리티의 LNG·LPG 열병합발전소 등 인근 전력 인프라를 활용할 계획이라는 내용이다.",
-      "implication": "발전소 인접 입지의 데이터센터 전력공급 모델은 당사 데이터센터 전력공급 검토에 참고할 수 있다.",
-      "category": "AI·데이터센터",
-      "url": "https://www.sidae.com/article/2026122214170282040"
+      "title": "송전망 지연에 조기폐지까지...동해안 석탄발전, 합리적인 보상방안 절...",
+      "summary": "500kV 동해안-신가평 HVDC 1단계(4GW) 준공이 수차례 연기되는 가운데 동해안 석탄발전의 조기폐지에 대한 합리적 보상방안이 필요하다는 내용이다.",
+      "implication": "송전망 지연과 석탄 조기폐지 보상 논의는 지역별 가격제(LMP)와 석탄 전환 사업 검토의 배경 정보가 된다.",
+      "category": "계통·인프라",
+      "url": "https://www.ajunews.com/view/20261224112019838"
     }
   ]
 }
