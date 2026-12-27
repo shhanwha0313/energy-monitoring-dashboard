@@ -10,10 +10,10 @@
   {
     "date": "2026-12-26",
     "smp": 105.72,
-    "max_power": null,
-    "min_power": null,
-    "reserve_power": null,
-    "reserve_ratio": null
+    "max_power": 73190.0,
+    "min_power": 57097.0,
+    "reserve_power": 27420.0,
+    "reserve_ratio": 37.5
   },
   {
     "date": "2026-12-25",
