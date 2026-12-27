@@ -1,37 +1,46 @@
 ﻿{
-  "generated_at": "2026.12.27 02:33:56",
+  "generated_at": "2026.12.27 07:33:22",
   "base_date": "2026.12.27",
-  "total_articles": 2336,
-  "today_articles": 22,
+  "total_articles": 2344,
+  "today_articles": 30,
   "archive_articles": 2314,
-  "important_articles": 2,
-  "normal_articles": 16,
-  "reference_articles": 4,
+  "important_articles": 3,
+  "normal_articles": 20,
+  "reference_articles": 7,
   "top_keywords": [
     "전기요금",
+    "AIDC",
+    "ESS",
     "EU",
-    "LNG",
-    "데이터센터",
-    "러시아 LNG"
+    "LNG"
   ],
   "priority_counts": {
-    "중요": 2,
-    "보통": 16,
-    "참고": 4
+    "중요": 3,
+    "보통": 20,
+    "참고": 7
   },
   "category_counts": {
+    "탄소·ESG": 6,
     "정책·제도": 5,
-    "탄소·ESG": 4,
+    "전력시장": 3,
+    "계통·인프라": 4,
     "LNG·에너지안보": 5,
-    "AI·데이터센터": 3,
-    "산업·고객": 2,
-    "전력시장": 1,
-    "계통·인프라": 2
+    "AI·데이터센터": 5,
+    "산업·고객": 2
   },
   "key_issues": [
     {
-      "id": "N20261227-2772",
+      "id": "N20261227-2780",
       "issue_order": 1,
+      "title": "K-재생에너지, 15년 만의 대전환…보급 확대·원가 혁신 '양날개'",
+      "summary": "내년 1월 1일부터 2012년 도입된 RPS를 단계적으로 폐지하고 장기고정가격계약 방식의 경쟁입찰시장으로 일원화한다는 내용이다.",
+      "implication": "군산 바이오매스 발전의 REC 수익 구조에 직접 영향을 주는 제도 전환이므로 입찰·계약 조건을 점검할 필요가 있다.",
+      "category": "탄소·ESG",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2035222"
+    },
+    {
+      "id": "N20261227-2772",
+      "issue_order": 2,
       "title": "5분 거리 평택·아산, 공장 전기료는 달라진다… 내년 4월부터 지역별 ...",
       "summary": "제주를 제외한 228개 시군구를 11개 권역으로 나눠 내년 4월부터 산업용 전기요금을 차등 적용하며, 전국 평균 단가는 kWh당 181.9원에서 172.9원으로 낮아진다는 내용이다.",
       "implication": "여수·군산 권역의 요금 구간과 고객사 전기요금 변화를 확인해 자가발전 대비 열·전력 공급 경쟁력과 LMP 손익 영향 검토에 반영할 필요가 있다.",
@@ -40,21 +49,12 @@
     },
     {
       "id": "N20261226-2767",
-      "issue_order": 2,
+      "issue_order": 3,
       "title": "RPS 체제 마지막 육상풍력 입찰 300MW 공고…최근 2년 응찰량은 매번 목...",
       "summary": "RPS 체제 마지막 육상풍력 입찰로 약 300MW(공공트랙 70MW, 일반트랙 230MW)가 공고됐다는 내용이다.",
       "implication": "RPS가 계약시장·경쟁입찰 체제로 전환되는 과정의 공식 절차이므로 당사 바이오매스 REC 수익에 미칠 영향을 점검할 필요가 있다.",
       "category": "탄소·ESG",
       "url": "https://www.dailyt.co.kr/article/view/dlt202612260005"
-    },
-    {
-      "id": "N20261227-2777",
-      "issue_order": 3,
-      "title": "충북도, 분산에너지 특화지역 선정",
-      "summary": "충북도가 분산에너지 특화지역에 선정돼 충주 운동장 태양광·ESS와 진천 산업단지형 모델 등을 추진한다는 내용이다.",
-      "implication": "특화지역에서 전력시장을 거치지 않는 직접거래가 확산되면 집단에너지 사업자의 고객 확보 구도에 영향을 줄 수 있다.",
-      "category": "정책·제도",
-      "url": "https://www.ggilbo.com/news/articleView.html?idxno=1201688"
     }
   ]
 }
