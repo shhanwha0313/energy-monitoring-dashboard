@@ -68,6 +68,72 @@
     "issue_order": 3
   },
   {
+    "id": "N20261229-2828",
+    "date": "2026.12.29",
+    "datetime": "2026.12.29 14:02",
+    "title": "유가 진정세…아시아 LNG 가격은 두 배 육박",
+    "source": "전자신문",
+    "priority": "보통",
+    "category": "LNG·에너지안보",
+    "detail_category": "LNG 가격",
+    "summary": "중동전쟁 이후 치솟았던 국제유가는 3월보다 내려왔지만 아시아 LNG 가격 지표인 JKM은 오히려 더 올랐다는 산업통상부 일일 브리핑 내용이다.",
+    "implication": "유가와 LNG 가격 흐름이 엇갈리고 있어 LNG 전환을 추진 중인 여수 설비의 연료비 전망 점검 시 LNG 가격 기준으로 판단할 필요가 있다.",
+    "tags": [
+      "LNG",
+      "JKM",
+      "중동전쟁"
+    ],
+    "url": "https://www.etnews.com/20261229000308",
+    "is_today": "Y",
+    "display_order": 4,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261229-2827",
+    "date": "2026.12.29",
+    "datetime": "2026.12.29 13:10",
+    "title": "가스가격 반등에 한파·폭설까지…내년 1월 전력시장 고비",
+    "source": "에너지경제",
+    "priority": "보통",
+    "category": "전력시장",
+    "detail_category": "SMP",
+    "summary": "겨울철에는 발전단가가 높은 LNG 발전기가 SMP를 주로 결정하는 가운데 가스가격 반등과 한파·폭설이 겹쳐 내년 1월 전력시장이 고비를 맞을 수 있다는 내용이다.",
+    "implication": "LNG가 한계가격을 결정하는 동절기 SMP 상승 여부가 당사 LNG 복합발전의 전력판매 수익과 연료비 부담에 영향을 줄 수 있어 모니터링이 필요하다.",
+    "tags": [
+      "SMP",
+      "LNG",
+      "겨울철 전력수급"
+    ],
+    "url": "https://www.ekn.kr/web/view.php?key=20261229024139059",
+    "is_today": "Y",
+    "display_order": 5,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
+    "id": "N20261229-2829",
+    "date": "2026.12.29",
+    "datetime": "2026.12.29 12:37",
+    "title": "'숙제' 많았던 기후부, 조직 확대개편…1실 2국 4과 신설·56명 증원",
+    "source": "뉴스핌",
+    "priority": "보통",
+    "category": "정책·제도",
+    "detail_category": "기후부 조직개편",
+    "summary": "기후에너지환경부가 1실 2국 4과를 신설하고 56명을 증원하며, 메가프로젝트 전력공급 총괄·조정, 전기요금·전력시장 제도 개편, 계통접속 지원 등에 인력 9명을 보강한다는 내용이다.",
+    "implication": "전기요금·전력시장 제도 개편 전담 인력이 늘어 LMP·지역별 요금 등 개편 작업의 추진 속도가 빨라질 가능성을 염두에 둘 필요가 있다.",
+    "tags": [
+      "기후에너지환경부",
+      "전기요금·전력시장",
+      "계통접속"
+    ],
+    "url": "https://www.newspim.com/news/view/20261229000029",
+    "is_today": "Y",
+    "display_order": 6,
+    "is_key_issue": "N",
+    "issue_order": 9999
+  },
+  {
     "id": "N20261229-2825",
     "date": "2026.12.29",
     "datetime": "2026.12.29 11:30",
@@ -85,7 +151,7 @@
     ],
     "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127600",
     "is_today": "Y",
-    "display_order": 4,
+    "display_order": 7,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -107,7 +173,7 @@
     ],
     "url": "https://www.segye.com/newsView/20261229504909?OutUrl=naver",
     "is_today": "Y",
-    "display_order": 5,
+    "display_order": 8,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -129,7 +195,7 @@
     ],
     "url": "https://biz.chosun.com/industry/company/2026/12/29/JWNIIC5SARB57HBQ7JU7W22TEQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
     "is_today": "Y",
-    "display_order": 6,
+    "display_order": 9,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -151,7 +217,7 @@
     ],
     "url": "https://www.ajunews.com/view/20261229092334632",
     "is_today": "Y",
-    "display_order": 7,
+    "display_order": 10,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -173,7 +239,7 @@
     ],
     "url": "https://www.electimes.com/news/articleView.html?idxno=376701",
     "is_today": "Y",
-    "display_order": 8,
+    "display_order": 11,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -195,7 +261,7 @@
     ],
     "url": "http://www.newstown.co.kr/news/articleView.html?idxno=726968",
     "is_today": "Y",
-    "display_order": 9,
+    "display_order": 12,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -217,7 +283,7 @@
     ],
     "url": "https://www.busan.com/view/busan/view.php?code=2026122817522048450",
     "is_today": "Y",
-    "display_order": 10,
+    "display_order": 13,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -239,7 +305,7 @@
     ],
     "url": "https://www.sidae.com/article/2026122814135956380",
     "is_today": "Y",
-    "display_order": 11,
+    "display_order": 14,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -261,7 +327,7 @@
     ],
     "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230939",
     "is_today": "Y",
-    "display_order": 12,
+    "display_order": 15,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -282,7 +348,7 @@
     ],
     "url": "https://www.fntimes.com/html/view.php?ud=2026122817124793619bdb80fab5_18",
     "is_today": "Y",
-    "display_order": 13,
+    "display_order": 16,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -304,7 +370,7 @@
     ],
     "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230935",
     "is_today": "Y",
-    "display_order": 14,
+    "display_order": 17,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -326,7 +392,7 @@
     ],
     "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230934",
     "is_today": "Y",
-    "display_order": 15,
+    "display_order": 18,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -348,7 +414,7 @@
     ],
     "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230936",
     "is_today": "Y",
-    "display_order": 16,
+    "display_order": 19,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -370,7 +436,7 @@
     ],
     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261228010011050",
     "is_today": "Y",
-    "display_order": 17,
+    "display_order": 20,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -392,7 +458,7 @@
     ],
     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318706",
     "is_today": "Y",
-    "display_order": 18,
+    "display_order": 21,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -414,7 +480,7 @@
     ],
     "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206570",
     "is_today": "Y",
-    "display_order": 19,
+    "display_order": 22,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -437,7 +503,7 @@
     ],
     "url": "https://www.pressian.com/pages/articles/2026122814380645791?utm_source=naver&utm_medium=search",
     "is_today": "Y",
-    "display_order": 20,
+    "display_order": 23,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -459,7 +525,7 @@
     ],
     "url": "https://www.segye.com/newsView/20261228505639?OutUrl=naver",
     "is_today": "Y",
-    "display_order": 21,
+    "display_order": 24,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -481,7 +547,7 @@
     ],
     "url": "https://www.greened.kr/news/articleView.html?idxno=358713",
     "is_today": "Y",
-    "display_order": 22,
+    "display_order": 25,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -503,7 +569,7 @@
     ],
     "url": "http://www.e-platform.net/news/articleView.html?idxno=108247",
     "is_today": "Y",
-    "display_order": 23,
+    "display_order": 26,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -525,7 +591,7 @@
     ],
     "url": "https://sateconomy.co.kr/news/view/1065575117697752",
     "is_today": "Y",
-    "display_order": 24,
+    "display_order": 27,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -548,7 +614,7 @@
     ],
     "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307533",
     "is_today": "Y",
-    "display_order": 25,
+    "display_order": 28,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -570,7 +636,7 @@
     ],
     "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307535",
     "is_today": "Y",
-    "display_order": 26,
+    "display_order": 29,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -592,7 +658,7 @@
     ],
     "url": "http://www.epj.co.kr/news/articleView.html?idxno=40113",
     "is_today": "Y",
-    "display_order": 27,
+    "display_order": 30,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -615,7 +681,7 @@
     ],
     "url": "https://www.mk.co.kr/article/12243508",
     "is_today": "Y",
-    "display_order": 28,
+    "display_order": 31,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -637,7 +703,7 @@
     ],
     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749288&ref=A",
     "is_today": "Y",
-    "display_order": 29,
+    "display_order": 32,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -660,7 +726,7 @@
     ],
     "url": "http://www.inews24.com/view/2039152",
     "is_today": "Y",
-    "display_order": 30,
+    "display_order": 33,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -682,7 +748,7 @@
     ],
     "url": "https://www.g-enews.com/view.php?ud=20261227174521510fbbec65dfb_1",
     "is_today": "Y",
-    "display_order": 31,
+    "display_order": 34,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -704,7 +770,7 @@
     ],
     "url": "https://www.ekn.kr/web/view.php?key=20261229027291391",
     "is_today": "Y",
-    "display_order": 32,
+    "display_order": 35,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -726,7 +792,7 @@
     ],
     "url": "https://www.g-enews.com/view.php?ud=2026122818203848919a1f309431_1",
     "is_today": "Y",
-    "display_order": 33,
+    "display_order": 36,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -748,7 +814,7 @@
     ],
     "url": "https://biz.heraldcorp.com/article/10981783?ref=naver",
     "is_today": "Y",
-    "display_order": 34,
+    "display_order": 37,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -770,7 +836,7 @@
     ],
     "url": "https://www.etoday.co.kr/news/view/2662782",
     "is_today": "Y",
-    "display_order": 35,
+    "display_order": 38,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -793,7 +859,7 @@
     ],
     "url": "https://www.etoday.co.kr/news/view/2665691",
     "is_today": "Y",
-    "display_order": 36,
+    "display_order": 39,
     "is_key_issue": "N",
     "issue_order": 9999
   },
@@ -816,7 +882,7 @@
     ],
     "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94561",
     "is_today": "Y",
-    "display_order": 37,
+    "display_order": 40,
     "is_key_issue": "N",
     "issue_order": 9999
   }

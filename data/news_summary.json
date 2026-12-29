@@ -1,29 +1,29 @@
 ﻿{
-  "generated_at": "2026.12.29 02:35:07",
+  "generated_at": "2026.12.29 07:35:33",
   "base_date": "2026.12.29",
-  "total_articles": 2383,
-  "today_articles": 37,
+  "total_articles": 2386,
+  "today_articles": 40,
   "archive_articles": 2346,
   "important_articles": 3,
-  "normal_articles": 28,
+  "normal_articles": 31,
   "reference_articles": 6,
   "top_keywords": [
-    "ESS",
     "LNG",
+    "ESS",
     "분산에너지",
     "사업재편",
     "데이터센터"
   ],
   "priority_counts": {
     "중요": 3,
-    "보통": 28,
+    "보통": 31,
     "참고": 6
   },
   "category_counts": {
-    "정책·제도": 8,
+    "정책·제도": 9,
     "탄소·ESG": 6,
-    "전력시장": 5,
-    "LNG·에너지안보": 9,
+    "전력시장": 6,
+    "LNG·에너지안보": 10,
     "산업·고객": 4,
     "계통·인프라": 3,
     "AI·데이터센터": 2
