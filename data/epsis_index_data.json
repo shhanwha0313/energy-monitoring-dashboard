@@ -1,5 +1,13 @@
 [
   {
+    "date": "2027-01-01",
+    "smp": 99.95,
+    "max_power": null,
+    "min_power": null,
+    "reserve_power": null,
+    "reserve_ratio": null
+  },
+  {
     "date": "2026-12-31",
     "smp": 142.84,
     "max_power": null,
@@ -2918,13 +2926,5 @@
     "min_power": 52508.0,
     "reserve_power": 32307.0,
     "reserve_ratio": 46.7
-  },
-  {
-    "date": "2025-12-31",
-    "smp": 88.44,
-    "max_power": 79488.0,
-    "min_power": 60555.0,
-    "reserve_power": 27136.0,
-    "reserve_ratio": 34.1
   }
 ]
